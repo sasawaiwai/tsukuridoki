@@ -3,16 +3,18 @@
 export interface NavLink {
   label: string;
   href: string;
+  /** 幅が足りず2行に折れるときの区切り（ヘッダーのナビ用。つなげると label と同じ） */
+  parts?: string[];
 }
 
 export const SEARCH_HREF = '/dojin/fairs/';
 
 export const HEADER_LINKS: NavLink[] = [
-  { label: 'フェアを探す', href: '/dojin/' },
+  { label: 'フェアを探す', href: '/dojin/', parts: ['フェアを', '探す'] },
   // 2026-12-04 追加（仕様書64-5）
-  { label: '加工・特典', href: '/dojin/category/' },
-  { label: '印刷所一覧', href: '/dojin/printer/' },
-  { label: 'このサイトについて', href: '/about/' },
+  { label: '加工・特典', href: '/dojin/category/', parts: ['加工・', '特典'] },
+  { label: '印刷所一覧', href: '/dojin/printer/', parts: ['印刷所', '一覧'] },
+  { label: 'このサイトについて', href: '/about/', parts: ['このサイト', 'について'] },
 ];
 
 export const FOOTER_LINKS: NavLink[] = [
