@@ -1,7 +1,7 @@
 /* ツクリドキ！ デザイントークンと基本スタイル（仕様書64章 デザイン刷新 2026-12-04。52章・phase1.5-design.md より優先） */
 
-/* トップのキャッチコピー専用：M PLUS Rounded 1c（SIL OFL）からコピーの文字だけを抜き出したもの。
-   コピーの文言を変えたら public/fonts/catchcopy.woff2 も作り直す */
+/* トップのキャッチコピー専用：M PLUS Rounded 1c ExtraBold（SIL OFL）からコピーの文字だけを抜き出したもの。
+   2026-12-05 に新しいコピー「つくるなら、今がその時。」で作り直した（仕様書64-3）。文言を変えたら作り直す */
 @font-face {
   font-family: 'Catchcopy';
   src: url('/fonts/catchcopy.woff2') format('woff2');
