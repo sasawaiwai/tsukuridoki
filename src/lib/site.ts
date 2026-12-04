@@ -15,7 +15,7 @@ export const SITE = {
   noindex: false,
   // OGP画像（1200×630px）。運営者が public/ に置いたらパスを設定する（例：'/og-default.png'）
   ogImage: '/og-default.jpg' as string | null,
-  // トップページのヒーロー画像（装飾ビジュアル。2:1・推奨2400×1200px・透過PNG/WebP）。置いたらパスを設定する
+  // トップページのヒーロー画像（装飾ビジュアル）。2026-12-04 のデザイン刷新（仕様書64-3）でヒーローはチケット型になり、今は使っていない
   heroImage: '/hero.webp' as string | null,
   // ヒーロー画像の説明（読み上げ用）。装飾だけの画像なら空のままでよい
   heroImageAlt: '',

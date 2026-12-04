@@ -1,9 +1,13 @@
 ---
-// トップの「加工・特典カテゴリ別の一覧」（仕様書40-2）。カードは使わず、1件を1行（長いときは折り返す）で全件出す。
-// 上にカテゴリへの移動（ジャンプ）、カテゴリごとに見出し（左の色線・件数・横の罫線）と行を並べる。
+// トップの「加工・特典カテゴリ別の一覧」（仕様書40-2・64-2）。カードは使わず、1件を1行（長いときは折り返す）で全件出す。
+// 上にカテゴリへの移動、カテゴリごとに開閉できる見出し（色帯・カラーの図柄・件数）と行を並べる。
+// 開閉は details/summary（JavaScript なしでも開閉できる）。最初の状態はスマホ（768px未満）で閉じ、PC・タブレットで開く。
+// 移動リンクで飛んだ先のカテゴリは開く。旧カテゴリ（角丸・型抜き・小口）のアンカーは、分割後の最初の見出しに残す。
 // 行が数百になるので、スタイルは :global でまとめて各要素に属性を付けない（HTMLを軽くする）
 import type { CategoryGroup } from '../lib/categories.ts';
+import { legacyAnchorHosts } from '../lib/categories.ts';
 import type { CardModel } from '../lib/fair-display.ts';
+import CategoryIcon from './CategoryIcon.astro';
 import StatusLabel from './StatusLabel.astro';
 
 interface Props {
@@ -13,6 +17,7 @@ interface Props {
 
 const { groups, emptyText = '今は該当するフェアがありません。' } = Astro.props;
 const anchor = (key: string) => `cat-${key}`;
+const legacy = legacyAnchorHosts(groups.map((g) => g.category.key));
 ---
 
 {
@@ -24,7 +29,7 @@ const anchor = (key: string) => `cat-${key}`;
         <ul>
           {groups.map(({ category, items }) => (
             <li>
-              <a href={`#${anchor(category.key)}`}>
+              <a href={`#${anchor(category.key)}`} data-cat={category.key}>
                 <span class="fair-list__jump-label">{category.label}</span>
                 <span class="fair-list__jump-count">
                   {items.length}
@@ -37,33 +42,76 @@ const anchor = (key: string) => `cat-${key}`;
       </nav>
 
       {groups.map(({ category, items }) => (
-        <section class="fair-list__cat" data-category={category.color}>
-          <h3 class="fair-list__heading" id={anchor(category.key)}>
-            <span>{category.label}</span>
-            <span class="fair-list__count">{items.length}件</span>
-          </h3>
-          <ul class="fair-list__rows">
-            {items.map((card) => (
-              <li class="fair-row">
-                <span class="fair-row__period">
-                  {card.deadline}
-                  {card.label && <StatusLabel {...card.label} />}
-                </span>
-                <span class="fair-row__main">
-                  <a class="fair-row__name" href={card.href}>
-                    {card.name}
-                  </a>
-                  {card.benefit && <span class="fair-row__benefit">{card.benefit}</span>}
-                </span>
-                <span class="fair-row__printer">{card.printer}</span>
-              </li>
-            ))}
-          </ul>
+        <section class="fair-list__cat" data-cat={category.key}>
+          {legacy.has(category.key) && <span class="fair-list__anchor" id={anchor(legacy.get(category.key)!)} />}
+          <details class="fair-list__details" open>
+            <summary class="fair-list__heading" id={anchor(category.key)}>
+              <CategoryIcon category={category.key} size={28} class="fair-list__icon" />
+              <span class="fair-list__label">{category.label}</span>
+              <span class="fair-list__count">{items.length}件</span>
+            </summary>
+            <ul class="fair-list__rows">
+              {items.map((card) => (
+                <li class="fair-row">
+                  <span class="fair-row__period">
+                    {card.deadline}
+                    {card.label && <StatusLabel {...card.label} />}
+                  </span>
+                  <span class="fair-row__main">
+                    <a class="fair-row__name" href={card.href}>
+                      {card.name}
+                    </a>
+                    {card.benefit && <span class="fair-row__benefit">{card.benefit}</span>}
+                  </span>
+                  <span class="fair-row__printer">{card.printer}</span>
+                </li>
+              ))}
+            </ul>
+          </details>
         </section>
       ))}
     </div>
   )
 }
+
+<script>
+  // 開閉の最初の状態と、移動リンク・アンカーで飛んだ先を開く処理（仕様書40-2）。
+  // タブを切り替えて一覧が差し替わったときも同じ処理をする（ViewTabs が fairlist:render を出す）
+  const mobile = window.matchMedia('(max-width: 767px)');
+
+  function initialState(root: ParentNode) {
+    if (!mobile.matches) return;
+    for (const d of root.querySelectorAll<HTMLDetailsElement>('[data-fair-list] .fair-list__details')) d.open = false;
+  }
+
+  function openTarget(id: string) {
+    if (!id) return;
+    const target = document.getElementById(id);
+    const details = target?.closest('.fair-list__cat')?.querySelector<HTMLDetailsElement>('.fair-list__details');
+    if (!target || !details) return;
+    details.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+
+  initialState(document);
+  openTarget(decodeURIComponent(location.hash.slice(1)));
+
+  document.addEventListener('fairlist:render', () => initialState(document));
+  window.addEventListener('hashchange', () => openTarget(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener('click', (event) => {
+    const link = (event.target as Element).closest<HTMLAnchorElement>('a[href^="#cat-"]');
+    if (!link) return;
+    const id = link.getAttribute('href')!.slice(1);
+    // 同じアンカーをもう一度押したとき（hashchange が起きない）も開く
+    if (location.hash === `#${id}`) {
+      event.preventDefault();
+      openTarget(id);
+    } else {
+      const target = document.getElementById(id);
+      target?.closest('.fair-list__cat')?.querySelector<HTMLDetailsElement>('.fair-list__details')?.setAttribute('open', '');
+    }
+  });
+</script>
 
 <style is:global>
   /* カテゴリへの移動・「タブ・カテゴリへ」の移動をなめらかに（動きを減らす設定のときはしない） */
@@ -77,11 +125,11 @@ const anchor = (key: string) => `cat-${key}`;
     color: var(--color-text-muted);
   }
 
-  /* ---- カテゴリへの移動：テキストリンクを折り返して並べる ---- */
+  /* ---- カテゴリへの移動：左にカテゴリの色帯を付けた小さな札を折り返して並べる（64-2） ---- */
   .fair-list__jump ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 0 var(--space-4);
+    gap: var(--space-2);
     margin: 0;
     padding: 0;
     list-style: none;
@@ -91,7 +139,12 @@ const anchor = (key: string) => `cat-${key}`;
     display: inline-flex;
     align-items: center;
     gap: 0.35em;
-    min-height: 44px;
+    min-height: 36px;
+    padding: 2px 8px;
+    border: var(--line);
+    border-left: 5px solid var(--cat-color);
+    border-radius: 3px;
+    background: var(--color-surface);
     color: var(--color-text);
     font-size: var(--fs-sm);
     text-decoration: none;
@@ -99,7 +152,7 @@ const anchor = (key: string) => `cat-${key}`;
 
   .fair-list__jump a:hover,
   .fair-list__jump a:focus-visible {
-    color: var(--color-primary-strong);
+    color: var(--color-text);
   }
 
   /*
@@ -124,18 +177,50 @@ const anchor = (key: string) => `cat-${key}`;
    * カテゴリへの移動が数千pxずれて止まる。要素数は2,000程度で、使わなくても表示は軽い
    */
   .fair-list__cat {
-    margin-top: var(--space-7);
+    margin-top: var(--space-4);
+    border: var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--color-surface);
   }
 
+  .fair-list__jump + .fair-list__cat {
+    margin-top: var(--space-5);
+  }
+
+  .fair-list__anchor {
+    display: block;
+    scroll-margin-top: var(--space-4);
+  }
+
+  /* 見出し：左にカテゴリの色帯、カラーの図柄・名前・件数、右に開閉の記号（＋／−） */
   .fair-list__heading {
     display: flex;
-    align-items: baseline;
-    gap: var(--space-3);
-    padding-left: var(--space-3);
-    border-left: 4px solid var(--category-color);
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 48px;
+    padding: var(--space-2) var(--space-3);
+    border-left: 6px solid var(--cat-color);
     font-size: var(--fs-lg);
+    font-weight: 700;
     line-height: 1.4;
+    list-style: none;
+    cursor: pointer;
     scroll-margin-top: var(--space-4);
+  }
+
+  .fair-list__heading::-webkit-details-marker {
+    display: none;
+  }
+
+  .fair-list__heading:hover .fair-list__label {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .fair-list__icon {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
   }
 
   .fair-list__count {
@@ -145,17 +230,18 @@ const anchor = (key: string) => `cat-${key}`;
     font-weight: 400;
   }
 
-  /* 件数の右に、横の細い罫線 */
   .fair-list__heading::after {
-    content: '';
-    flex: 1;
-    align-self: center;
-    min-width: var(--space-4);
-    border-top: 1px solid var(--color-border-strong);
+    content: '＋';
+    margin-left: auto;
+    font-weight: 700;
+  }
+
+  .fair-list__details[open] > .fair-list__heading::after {
+    content: '−';
   }
 
   .fair-list__rows {
-    margin: var(--space-3) 0 0;
+    margin: 0;
     padding: 0;
     list-style: none;
   }
@@ -176,8 +262,8 @@ const anchor = (key: string) => `cat-${key}`;
     position: relative;
     display: grid;
     gap: 2px;
-    padding: var(--space-3) var(--space-2);
-    border-bottom: 1px solid var(--color-border);
+    padding: var(--space-3);
+    border-top: 1px dashed #a7b8c5;
   }
 
   .fair-row:hover {
@@ -219,8 +305,8 @@ const anchor = (key: string) => `cat-${key}`;
   }
 
   .fair-row__name:focus-visible::after {
-    outline: 2px solid var(--color-primary-strong);
-    outline-offset: -2px;
+    outline: 3px solid var(--navy);
+    outline-offset: -3px;
   }
 
   .fair-row__benefit {

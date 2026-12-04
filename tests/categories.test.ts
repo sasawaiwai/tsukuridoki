@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { Fair } from '../src/lib/types.ts';
-import { FAIR_CATEGORIES, groupByCategory, OTHER_CATEGORY } from '../src/lib/categories.ts';
+import { categoriesOf, FAIR_CATEGORIES, groupByCategory, legacyAnchorHosts, OTHER_CATEGORY, representativeCategory } from '../src/lib/categories.ts';
 import { listPages } from '../src/lib/lists.ts';
 import { TAB_VIEWS, LIST_PAGES } from '../src/lib/nav.ts';
 
@@ -103,4 +103,52 @@ test('トップのタブ：開催中が最初（初期表示）、新着が2番�
   assert.deepEqual([...TAB_VIEWS], ['now', 'new', 'this-month', 'next-month', 'this-year', 'ongoing']);
   assert.equal(LIST_PAGES.now.label, '開催中');
   assert.equal(listPages('2026-10-07').find((p) => p.slug === 'now')!.title, '開催中のフェア');
+});
+
+// ---- 2026-12-04 デザイン刷新：16種への分割・代表カテゴリ・旧アンカー（仕様書40-2・64-2） ----
+
+test('16種：旧「角丸・型抜き・小口」は 角丸／型抜き・その他（ミシン目・穴あけ含む）／小口 に分かれる', () => {
+  assert.equal(FAIR_CATEGORIES.length + 1, 16);
+  const cases: [string, string][] = [
+    ['round_corner', 'round-corner'],
+    ['die_cut', 'die-cut-other'],
+    ['perforation', 'die-cut-other'],
+    ['hole_punch', 'die-cut-other'],
+    ['edge_dyeing', 'book-edge'],
+    ['edge_printing', 'book-edge'],
+  ];
+  for (const [process, key] of cases) {
+    assert.deepEqual(keysOf([fair('x', { processes: [process] })]).map(([k]) => k), [key], process);
+  }
+  // 旧カテゴリのキーはもう使わない
+  assert.equal([...FAIR_CATEGORIES, OTHER_CATEGORY].some((c) => c.key === 'cutting-edge'), false);
+});
+
+test('16種：分割した3つの複数該当は、当たるものすべてに出る（漏れない）', () => {
+  const f = fair('all3', { processes: ['round_corner', 'die_cut', 'edge_dyeing'] });
+  assert.deepEqual(keysOf([f]).map(([k]) => k), ['round-corner', 'die-cut-other', 'book-edge']);
+});
+
+test('旧分類の対象だった加工は、分割後の3つのどれかに必ず入る', () => {
+  for (const p of ['round_corner', 'die_cut', 'edge_dyeing', 'edge_printing', 'perforation', 'hole_punch']) {
+    const keys = categoriesOf(fair('x', { processes: [p] })).map((c) => c.key);
+    assert.equal(keys.length, 1, p);
+    assert.ok(['round-corner', 'die-cut-other', 'book-edge'].includes(keys[0]), p);
+  }
+});
+
+test('代表カテゴリ：加工を優先し、加工の中では表示順。加工がなければ特典の表示順。どれでもなければその他', () => {
+  assert.equal(representativeCategory(fair('a', { processes: ['special_paper', 'foil'], benefit_types: ['discount'] })).key, 'foil');
+  assert.equal(representativeCategory(fair('b', { processes: ['edge_dyeing', 'round_corner'] })).key, 'round-corner');
+  assert.equal(representativeCategory(fair('c', { benefit_types: ['novelty', 'discount'] })).key, 'discount');
+  assert.equal(representativeCategory(fair('d', {})).key, 'other');
+  // カテゴリ別ページではそのカテゴリを優先（当たるときだけ）
+  assert.equal(representativeCategory(fair('e', { processes: ['foil'], benefit_types: ['discount'] }), 'discount').key, 'discount');
+  assert.equal(representativeCategory(fair('f', { processes: ['foil'] }), 'discount').key, 'foil');
+});
+
+test('旧アンカー #cat-cutting-edge：分割後の3つのうち、最初に表示される見出しに置く。どれもなければ置かない', () => {
+  assert.deepEqual([...legacyAnchorHosts(['foil', 'round-corner', 'book-edge'])], [['round-corner', 'cutting-edge']]);
+  assert.deepEqual([...legacyAnchorHosts(['foil', 'book-edge', 'discount'])], [['book-edge', 'cutting-edge']]);
+  assert.deepEqual([...legacyAnchorHosts(['foil', 'discount'])], []);
 });

@@ -4,7 +4,9 @@
 // 読み込んで、この場で表示を切り替える。読み込みに失敗したら普通にリンク先へ移動する。
 // HTML に入れる一覧は、最初に開いているタブ（開催中）の全件だけ。中身はカテゴリ別の一覧（FairList）
 import FairList from './FairList.astro';
+import FairTickets from './FairTickets.astro';
 import type { CategoryGroup } from '../lib/categories.ts';
+import type { TicketModel } from '../lib/tickets.ts';
 import type { CardModel } from '../lib/fair-display.ts';
 import { FAIRS_SECTION_ID } from '../lib/nav.ts';
 
@@ -25,9 +27,12 @@ interface Props {
   groups: CategoryGroup<CardModel>[];
   /** 最初に開いているタブのフェアの件数（重複なし） */
   total: number;
+  /** 最初に開いているタブのチケット（仕様書64-4）。なければ出さない */
+  tickets?: TicketModel[];
+  ticketHeading?: string;
 }
 
-const { tabs, groups, total } = Astro.props;
+const { tabs, groups, total, tickets = [], ticketHeading = '' } = Astro.props;
 ---
 
 <div class="view-tabs" data-view-tabs>
@@ -49,6 +54,7 @@ const { tabs, groups, total } = Astro.props;
   </p>
 
   <div class="view-tabs__panel" data-tab-panel>
+    <FairTickets tickets={tickets} heading={ticketHeading} />
     <FairList groups={groups} />
   </div>
 
@@ -96,6 +102,8 @@ const { tabs, groups, total } = Astro.props;
           return;
         }
         panel.innerHTML = entry.html;
+        // 差し替えた一覧の開閉の最初の状態を整える（FairList）
+        document.dispatchEvent(new CustomEvent('fairlist:render'));
         for (const t of tabs) t.toggleAttribute('aria-current', t === tab);
         tab.setAttribute('aria-current', 'true');
         title.textContent = tab.dataset.title!;
@@ -121,14 +129,15 @@ const { tabs, groups, total } = Astro.props;
     list-style: none;
   }
 
+  /* 仕様書64-1：輪郭線の四角いボタン。選んでいるタブは黄色 */
   .view-tabs__tab {
     display: flex;
     align-items: center;
     justify-content: center;
     min-height: 44px;
     padding: 0 var(--space-2);
-    border: 1px solid var(--color-border-strong);
-    border-radius: 999px;
+    border: var(--line);
+    border-radius: var(--radius-sm);
     background: var(--color-surface);
     color: var(--color-text);
     font-size: var(--fs-sm);
@@ -138,42 +147,23 @@ const { tabs, groups, total } = Astro.props;
   }
 
   .view-tabs__tab:hover {
-    border-color: var(--color-primary);
+    background: var(--warm);
   }
 
   .view-tabs__tab[aria-current='true'] {
-    border-color: var(--color-primary-strong);
-    background: var(--color-primary-strong);
-    color: #fff;
+    background: var(--yellow);
+    color: var(--navy);
+    box-shadow: 2px 2px 0 var(--navy);
   }
 
-  /* タブレット・PC：下線のタブ */
+  /* タブレット・PC：6つを1行に並べる */
   @media (min-width: 768px) {
     .view-tabs__list {
-      display: flex;
-      gap: var(--space-2);
-      border-bottom: 1px solid var(--color-border);
+      grid-template-columns: repeat(6, minmax(0, 1fr));
     }
 
     .view-tabs__tab {
-      padding: 0 var(--space-4);
-      border: 0;
-      border-bottom: 3px solid transparent;
-      border-radius: var(--radius) var(--radius) 0 0;
-      background: none;
-      color: var(--color-text-muted);
       font-size: var(--fs-base);
-    }
-
-    .view-tabs__tab:hover {
-      color: var(--color-text);
-      background: var(--color-surface-sunken);
-    }
-
-    .view-tabs__tab[aria-current='true'] {
-      border-bottom-color: var(--color-primary);
-      background: none;
-      color: var(--color-primary-strong);
     }
   }
 
@@ -209,10 +199,10 @@ const { tabs, groups, total } = Astro.props;
     gap: 0.3em;
     width: 44px;
     height: 44px;
-    border: 1px solid var(--color-border-strong);
+    border: var(--line);
     border-radius: 999px;
     background: var(--color-surface);
-    box-shadow: var(--shadow-card);
+    box-shadow: 2px 2px 0 var(--navy);
     color: var(--color-text);
     font-size: var(--fs-base);
     text-decoration: none;
@@ -246,7 +236,7 @@ const { tabs, groups, total } = Astro.props;
   }
 
   .view-tabs__back a:hover {
-    border-color: var(--color-primary-strong);
-    color: var(--color-primary-strong);
+    background: var(--warm);
+    color: var(--navy);
   }
 </style>

@@ -1,0 +1,276 @@
+---
+// トップのチケット（仕様書64-4）。タブの一覧の上に最大4件。PC・タブレットは2列×2段、スマホは1列。
+// 左に代表カテゴリの色帯・小さいカラーの図柄・大きい単色の透かし、右に期間の半券。境目は破線で、上下を半円に切り欠く。
+// タブの部品ページ（/dojin/tab/）でも使い、トップに差し込むため、スタイルは :global でまとめる
+import CategoryIcon from './CategoryIcon.astro';
+import StatusLabel from './StatusLabel.astro';
+import type { TicketModel } from '../lib/tickets.ts';
+import type { CardLabelKind } from '../lib/period.ts';
+
+interface Props {
+  tickets: TicketModel[];
+  heading: string;
+}
+
+const { tickets, heading } = Astro.props;
+---
+
+{
+  tickets.length > 0 && (
+    <section class="tickets" aria-label={heading}>
+      <p class="tickets__heading">{heading}</p>
+      <ul class="tickets__grid">
+        {tickets.map((t) => (
+          <li>
+            <a class="ticket" href={t.href} data-cat={t.category.key}>
+              <span class="ticket__body">
+                <span class="ticket__main">
+                  <CategoryIcon category={t.category.key} mono size={128} class="ticket__watermark" />
+                  <CategoryIcon category={t.category.key} size={42} class="ticket__pic" />
+                  <span class="ticket__text">
+                    <span class="ticket__printer">
+                      {t.printer}
+                      {t.label && <StatusLabel kind={t.label.kind as CardLabelKind} text={t.label.text} />}
+                    </span>
+                    <span class="ticket__name">{t.name}</span>
+                    {t.benefit && <span class="ticket__benefit">{t.benefit}</span>}
+                    <span class="ticket__tags">
+                      {t.tags.map((tag) => (
+                        <span class="ticket__tag">{tag}</span>
+                      ))}
+                      {t.hiddenTagCount > 0 && <span class="ticket__tag">+{t.hiddenTagCount}</span>}
+                    </span>
+                  </span>
+                </span>
+                <span class="ticket__stub">
+                  <span class="ticket__stub-label">{t.stubLabel}</span>
+                  <span class="ticket__stub-value">{t.stubValue}</span>
+                  <span class="ticket__more" aria-hidden="true">
+                    詳細 →
+                  </span>
+                </span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+<style is:global>
+  .tickets {
+    display: grid;
+    gap: var(--space-2);
+    margin-bottom: var(--space-5);
+  }
+
+  .tickets__heading {
+    font-size: var(--fs-xs);
+    font-weight: 700;
+  }
+
+  .tickets__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (min-width: 768px) {
+    .tickets__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  /*
+   * 影は外側の a に drop-shadow で付ける（切り欠きの形に沿う）。
+   * 本体は mask で半券の境目の上下を半円にくり抜き、くり抜いた縁に沿って線を描く（::before・::after）
+   */
+  .ticket {
+    --stub: 84px;
+    --bw: 1.5px;
+    --notch: 7px;
+    display: block;
+    height: 100%;
+    color: var(--navy);
+    text-decoration: none;
+    filter: drop-shadow(3px 3px 0 var(--navy));
+  }
+
+  .ticket:hover {
+    filter: drop-shadow(1px 1px 0 var(--navy));
+  }
+
+  .ticket:hover .ticket__name {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .ticket__body {
+    --cut: calc(100% - var(--bw) - var(--stub));
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--stub);
+    height: 100%;
+    min-height: 118px;
+    border: var(--bw) solid var(--navy);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    /* くり抜きの縁の線（半券の ::before・::after）のうち、チケットの外にはみ出す半分を見せない */
+    overflow: hidden;
+    -webkit-mask:
+      radial-gradient(circle var(--notch) at var(--cut) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+      radial-gradient(circle var(--notch) at var(--cut) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+    mask:
+      radial-gradient(circle var(--notch) at var(--cut) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+      radial-gradient(circle var(--notch) at var(--cut) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+  }
+
+  .ticket__main {
+    position: relative;
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: var(--space-2);
+    align-items: start;
+    padding: var(--space-3) var(--space-2) var(--space-3) var(--space-3);
+    border-left: 7px solid var(--cat-color);
+    border-radius: calc(var(--radius-lg) - 2px) 0 0 calc(var(--radius-lg) - 2px);
+    overflow: hidden;
+  }
+
+  .ticket__watermark {
+    position: absolute;
+    right: -6px;
+    top: -10px;
+    width: 128px;
+    height: 128px;
+    transform: rotate(12deg);
+    opacity: 0.07;
+    pointer-events: none;
+  }
+
+  .ticket__pic {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    margin-top: 4px;
+  }
+
+  .ticket__text {
+    position: relative;
+    display: grid;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  .ticket__printer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1) var(--space-2);
+    font-size: var(--fs-xs);
+  }
+
+  .ticket__name {
+    font-size: var(--fs-base);
+    font-weight: 800;
+    line-height: 1.4;
+  }
+
+  .ticket__benefit {
+    font-size: var(--fs-xs);
+    line-height: 1.6;
+  }
+
+  .ticket__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+    margin-top: 2px;
+  }
+
+  .ticket__tag {
+    padding: 0 5px;
+    border: 1px solid #8ba9b7;
+    border-radius: 3px;
+    background: var(--color-surface-sunken);
+    font-size: 0.6875rem;
+    line-height: 1.6;
+    white-space: nowrap;
+  }
+
+  .ticket__stub {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: var(--space-2) 4px;
+    border-left: var(--bw) dashed var(--navy);
+    background: var(--paper);
+    border-radius: 0 calc(var(--radius-lg) - 2px) calc(var(--radius-lg) - 2px) 0;
+    text-align: center;
+  }
+
+  /* くり抜いた半円の縁の線（上と下）。半円の外側は mask で消える */
+  .ticket__stub::before,
+  .ticket__stub::after {
+    content: '';
+    position: absolute;
+    left: calc(-1 * var(--bw) - var(--notch) - var(--bw));
+    width: calc(2 * (var(--notch) + var(--bw)));
+    height: calc(2 * (var(--notch) + var(--bw)));
+    border: var(--bw) solid var(--navy);
+    border-radius: 50%;
+    box-sizing: border-box;
+  }
+
+  .ticket__stub::before {
+    top: calc(-1 * var(--bw) - var(--notch) - var(--bw));
+  }
+
+  .ticket__stub::after {
+    bottom: calc(-1 * var(--bw) - var(--notch) - var(--bw));
+  }
+
+  .ticket__stub-label {
+    font-size: var(--fs-xs);
+  }
+
+  .ticket__stub-value {
+    font-size: 1.3rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+  }
+
+  .ticket__more {
+    margin-top: var(--space-1);
+    font-size: var(--fs-xs);
+    font-weight: 700;
+  }
+
+  @media (max-width: 380px) {
+    .ticket {
+      --stub: 68px;
+    }
+
+    .ticket__main {
+      grid-template-columns: 32px minmax(0, 1fr);
+      padding-left: var(--space-2);
+    }
+
+    .ticket__pic {
+      width: 32px;
+      height: 32px;
+    }
+
+    .ticket__stub-value {
+      font-size: 1.1rem;
+    }
+  }
+</style>
