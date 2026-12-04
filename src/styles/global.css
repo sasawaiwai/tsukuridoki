@@ -1,4 +1,4 @@
-/* ツクリドキ！ デザイントークンと基本スタイル（phase1.5-design.md・仕様書52章） */
+/* ツクリドキ！ デザイントークンと基本スタイル（仕様書64章 デザイン刷新 2026-12-04。52章・phase1.5-design.md より優先） */
 
 /* トップのキャッチコピー専用：M PLUS Rounded 1c（SIL OFL）からコピーの文字だけを抜き出したもの。
    コピーの文言を変えたら public/fonts/catchcopy.woff2 も作り直す */
@@ -10,19 +10,33 @@
 }
 
 :root {
-  /* 基本色：印刷見本帳タイプ */
-  --color-bg: #fbf7f1;
-  --color-surface: #ffffff;
-  --color-surface-sunken: #f4eee6;
-  --color-text: #292522;
-  --color-text-muted: #716962; /* 薄いベージュの背景（#f4eee6）でもコントラスト比4.5以上（4.67） */
-  --color-border: #e7ddd3;
-  --color-border-strong: #d6c9bc;
+  /* 刷新の基本色（64-1） */
+  --navy: #294866;
+  --yellow: #f5c744;
+  --blue: #b9dce5;
+  --coral: #f08d80;
+  --paper: #fffcf5;
+  --warm: #fff0be;
+  --grid: #dcebed;
 
-  /* ブランド色：#f05a32 は色帯・大見出し・装飾用。文字・ボタンは --color-primary-strong（コントラスト比5.2） */
-  --color-primary: #f05a32;
-  --color-primary-dark: #d94824;
-  --color-primary-strong: #c2401e;
+  /* 基本色（既存の部品はこの名前で参照する） */
+  --color-bg: var(--paper);
+  --color-surface: #ffffff;
+  --color-surface-sunken: #e7f2f4;
+  --color-text: var(--navy);
+  --color-text-muted: #4d6378; /* 白・紙色・水色・暖色の上でコントラスト比4.5以上（5.4〜6.2）。黄色の上では使わない */
+  --color-border: #b9c5ce;
+  --color-border-strong: var(--navy);
+
+  /* ブランド色：濃紺が文字・線・リンク、黄色が強調・装飾（64-1） */
+  --color-primary: var(--navy);
+  --color-primary-dark: #1b3249;
+  --color-primary-strong: var(--navy);
+  --color-accent: var(--yellow);
+
+  /* 線・影：輪郭1〜2px、ぼかしのない右下の影 */
+  --line: 1.5px solid var(--navy);
+  --shadow-hard: 3px 3px 0 var(--navy);
 
   /* カード上部の色（52-3） */
   --cat-foil: #b8862b;
@@ -42,9 +56,27 @@
   --cat-deal-text: #c2401e;
   --cat-other-text: #6b635c;
 
+  /* 加工・特典カテゴリ16種の色（64-2・tsukuridoki-design/categories.json）。色帯・図柄用で、文字色には使わない */
+  --cat16-foil: #f5c744;
+  --cat16-special-paper: #baacd8;
+  --cat16-pp: #83c7c8;
+  --cat16-endpaper: #b8d29a;
+  --cat16-round-corner: #b8d29a;
+  --cat16-die-cut-other: #e5b3ca;
+  --cat16-book-edge: #f08d80;
+  --cat16-color-printing: #9cb9e4;
+  --cat16-free-process: #e8ad69;
+  --cat16-free-option: #e5b3ca;
+  --cat16-free-paper: #c9c68d;
+  --cat16-discount: #eb8575;
+  --cat16-points: #e8cb76;
+  --cat16-novelty: #b9dce5;
+  --cat16-limited: #a9a6d0;
+  --cat16-other: #bdb8b0;
+
   /* 状態ラベル */
   --label-update: #2b62a3;
-  --label-ended: #6b635c;
+  --label-ended: #4d6378;
 
   /* 文字 */
   --font-sans: system-ui, -apple-system, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI',
@@ -70,15 +102,15 @@
   --space-7: 48px;
   --space-8: 64px;
 
-  /* レイアウト */
-  --content-max: 1320px;
+  /* レイアウト：サイト全体を紙の枠（最大1080px）に収める（64-1） */
+  --content-max: 1080px;
   --gutter: 16px;
 
-  /* 角丸・影：控えめに */
+  /* 角丸・影：角丸4〜8px、影はぼかさない */
   --radius-sm: 4px;
-  --radius: 8px;
-  --radius-lg: 12px;
-  --shadow-card: 0 1px 2px rgba(41, 37, 34, 0.06);
+  --radius: 5px;
+  --radius-lg: 8px;
+  --shadow-card: var(--shadow-hard);
 }
 
 @media (min-width: 768px) {
@@ -105,12 +137,12 @@ html {
 
 body {
   margin: 0;
-  /* 生成りの紙に、ほんのり暖かい光がさす程度の背景 */
-  background:
-    radial-gradient(1200px 600px at 10% -10%, rgba(240, 90, 50, 0.07), transparent 70%),
-    radial-gradient(900px 500px at 100% 0%, rgba(184, 134, 43, 0.06), transparent 70%),
-    var(--color-bg);
-  background-repeat: no-repeat;
+  /* 方眼紙（15pxの目。CSSの平らな線だけで描く） */
+  background-color: var(--grid);
+  background-image:
+    linear-gradient(90deg, rgba(41, 72, 102, 0.07) 1px, transparent 1px),
+    linear-gradient(rgba(41, 72, 102, 0.07) 1px, transparent 1px);
+  background-size: 15px 15px;
   color: var(--color-text);
   font-family: var(--font-sans);
   font-size: var(--fs-base);
@@ -153,8 +185,24 @@ a:hover {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-primary-strong);
+  outline: 3px solid var(--navy);
   outline-offset: 2px;
+}
+
+/* サイト全体の紙の枠（BaseLayout）。方眼の上に置く */
+.site-frame {
+  max-width: var(--content-max);
+  margin: var(--space-3) 7px var(--space-5);
+  border: 2px solid var(--navy);
+  background: var(--paper);
+  box-shadow: 5px 5px 0 var(--navy);
+}
+
+@media (min-width: 768px) {
+  .site-frame {
+    margin: var(--space-4) auto var(--space-6);
+    width: calc(100% - 2 * var(--gutter));
+  }
 }
 
 img {
@@ -191,6 +239,24 @@ img {
 [data-category='craft'] { --category-color: var(--cat-craft); --category-text: var(--cat-craft-text); }
 [data-category='deal'] { --category-color: var(--cat-deal); --category-text: var(--cat-deal-text); }
 [data-category='other'] { --category-color: var(--cat-other); --category-text: var(--cat-other-text); }
+
+/* 加工・特典カテゴリ16種の色（64-2）。data-cat に categories.ts のキーを入れる */
+[data-cat='foil'] { --cat-color: var(--cat16-foil); }
+[data-cat='special-paper'] { --cat-color: var(--cat16-special-paper); }
+[data-cat='pp'] { --cat-color: var(--cat16-pp); }
+[data-cat='endpaper'] { --cat-color: var(--cat16-endpaper); }
+[data-cat='round-corner'] { --cat-color: var(--cat16-round-corner); }
+[data-cat='die-cut-other'] { --cat-color: var(--cat16-die-cut-other); }
+[data-cat='book-edge'] { --cat-color: var(--cat16-book-edge); }
+[data-cat='color-printing'] { --cat-color: var(--cat16-color-printing); }
+[data-cat='free-process'] { --cat-color: var(--cat16-free-process); }
+[data-cat='free-option'] { --cat-color: var(--cat16-free-option); }
+[data-cat='free-paper'] { --cat-color: var(--cat16-free-paper); }
+[data-cat='discount'] { --cat-color: var(--cat16-discount); }
+[data-cat='points'] { --cat-color: var(--cat16-points); }
+[data-cat='novelty'] { --cat-color: var(--cat16-novelty); }
+[data-cat='limited'] { --cat-color: var(--cat16-limited); }
+[data-cat='other'] { --cat-color: var(--cat16-other); }
 
 /* 日付が変わったのに再公開がまだのときの注意（BaseLayout の dated）。ふだんは hidden */
 .date-notice {

@@ -22,9 +22,9 @@ const Tag = href ? 'a' : 'span';
     display: inline-flex;
     align-items: center;
     padding: 0 8px;
-    border: 1px solid var(--color-border-strong);
-    border-radius: var(--radius-sm);
-    background: var(--color-surface);
+    border: 1px solid #8ba9b7;
+    border-radius: 3px;
+    background: var(--color-surface-sunken);
     color: var(--color-text);
     font-size: var(--fs-xs);
     line-height: 1.8;
@@ -45,6 +45,7 @@ const Tag = href ? 'a' : 'span';
   }
 
   .chip--link:hover {
-    border-color: var(--category-color, var(--color-text-muted));
+    border-color: var(--navy);
+    text-decoration: underline;
   }
 </style>

@@ -13,40 +13,43 @@ const { kind, text } = Astro.props;
 <span class={`status-label status-label--${kind}`}>{text}</span>
 
 <style>
+  /* 仕様書52-2（種類と優先順位）。色は64-1：NEWは黄色に濃紺の枠、急ぎはコーラル系の濃い色 */
   .status-label {
     display: inline-block;
-    padding: 0 8px;
-    border: 1px solid transparent;
-    border-radius: var(--radius-sm);
+    padding: 0 6px;
+    border: 1px solid var(--navy);
+    border-radius: 3px;
     font-size: var(--fs-xs);
-    font-weight: 700;
+    font-weight: 800;
     line-height: 1.6;
     letter-spacing: 0.02em;
     white-space: nowrap;
   }
 
   .status-label--urgent {
-    background: var(--color-primary-strong);
+    border-color: #a8352a;
+    background: #a8352a;
     color: #fff;
   }
 
   .status-label--update {
+    border-color: var(--label-update);
     background: var(--label-update);
     color: #fff;
   }
 
   .status-label--new {
-    background: var(--color-primary-strong);
-    color: #fff;
+    background: var(--yellow);
+    color: var(--navy);
   }
 
   .status-label--soon {
-    border-color: var(--color-border-strong);
-    color: var(--color-text);
+    color: var(--navy);
     background: var(--color-surface);
   }
 
   .status-label--ended {
+    border-color: var(--label-ended);
     background: var(--label-ended);
     color: #fff;
   }

@@ -20,12 +20,25 @@ const { title, lead, moreHref, moreLabel = 'すべて見る', id } = Astro.props
 </div>
 
 <style>
+  /* 仕様書64-1：見出しの左に黄色の短い帯、下に濃紺の線 */
   .section-header {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
     gap: var(--space-4);
     margin-bottom: var(--space-4);
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--navy);
+  }
+
+  .section-header h2::before {
+    content: '';
+    display: inline-block;
+    width: 7px;
+    height: 0.9em;
+    margin-right: 8px;
+    background: var(--yellow);
+    vertical-align: -0.1em;
   }
 
   .section-header__lead {

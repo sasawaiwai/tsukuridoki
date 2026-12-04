@@ -1,5 +1,5 @@
 ---
-// ヘッダー（phase1.5-design.md 17章・参考画像）。生成りの背景になじませ、常にコンパクトに
+// ヘッダー（仕様書64-1。もとは phase1.5-design.md 17章）。紙の枠の上端に置き、下を濃紺の線で区切る
 // PC：ロゴ＋ナビ＋検索／スマホ：ロゴ＋検索＋メニュー
 import { SITE } from '../lib/site.ts';
 import { HEADER_LINKS, SEARCH_HREF } from '../lib/nav.ts';
@@ -57,6 +57,7 @@ const isCurrent = (href: string) => current.startsWith(href);
   .site-header {
     position: relative;
     z-index: 5;
+    border-bottom: 2px solid var(--navy);
   }
 
   .site-header__inner {
@@ -74,12 +75,17 @@ const isCurrent = (href: string) => current.startsWith(href);
     text-decoration: none;
   }
 
+  /* ロゴ：濃紺の太字に黄色の太い下線 */
   .site-header__name {
-    color: var(--color-primary);
-    font-size: 1.6rem;
-    font-weight: 800;
-    letter-spacing: 0.03em;
-    line-height: 1.15;
+    color: var(--navy);
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+    text-decoration: underline;
+    text-decoration-color: var(--yellow);
+    text-decoration-thickness: 6px;
+    text-underline-offset: 1px;
   }
 
   .site-header__subtitle {
@@ -115,7 +121,10 @@ const isCurrent = (href: string) => current.startsWith(href);
 
   .site-header__nav a:hover,
   .site-header__nav a[aria-current='page'] {
-    color: var(--color-primary-strong);
+    color: var(--navy);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
   }
 
   .site-header__icon-button {
@@ -130,7 +139,7 @@ const isCurrent = (href: string) => current.startsWith(href);
   }
 
   .site-header__icon-button:hover {
-    background: rgba(41, 37, 34, 0.05);
+    background: var(--warm);
     color: var(--color-text);
   }
 
@@ -148,10 +157,10 @@ const isCurrent = (href: string) => current.startsWith(href);
     left: var(--gutter);
     right: var(--gutter);
     padding: var(--space-2) var(--space-4);
-    border: 1px solid var(--color-border);
+    border: var(--line);
     border-radius: var(--radius);
     background: var(--color-surface);
-    box-shadow: 0 6px 16px rgba(41, 37, 34, 0.08);
+    box-shadow: var(--shadow-hard);
   }
 
   .site-header__menu li + li a {
@@ -170,7 +179,7 @@ const isCurrent = (href: string) => current.startsWith(href);
     }
 
     .site-header__name {
-      font-size: 1.85rem;
+      font-size: 1.65rem;
     }
 
     .site-header__nav {

@@ -1,5 +1,5 @@
 ---
-// フッター（phase1.5-design.md 18章）
+// フッター（phase1.5-design.md 18章。見た目は仕様書64-1）。文言・リンク・バージョン表示は従来どおり
 import { SITE } from '../lib/site.ts';
 import { FOOTER_LINKS } from '../lib/nav.ts';
 import pkg from '../../package.json';
@@ -39,8 +39,8 @@ import pkg from '../../package.json';
 <style>
   .site-footer {
     margin-top: var(--space-8);
-    border-top: 1px solid var(--color-border);
-    background: var(--color-surface);
+    border-top: var(--line);
+    background: var(--paper);
     font-size: var(--fs-sm);
   }
 
@@ -51,10 +51,13 @@ import pkg from '../../package.json';
   }
 
   .site-footer__logo {
-    color: var(--color-primary);
+    color: var(--navy);
     font-size: var(--fs-lg);
-    font-weight: 800;
-    text-decoration: none;
+    font-weight: 900;
+    text-decoration: underline;
+    text-decoration-color: var(--yellow);
+    text-decoration-thickness: 4px;
+    text-underline-offset: 1px;
   }
 
   .site-footer__tagline {
@@ -85,7 +88,7 @@ import pkg from '../../package.json';
   }
 
   .site-footer ul a:hover {
-    color: var(--color-primary-strong);
+    color: var(--navy);
     text-decoration: underline;
   }
 
@@ -93,7 +96,7 @@ import pkg from '../../package.json';
     display: flex;
     justify-content: space-between;
     padding-block: var(--space-3);
-    border-top: 1px solid var(--color-border);
+    border-top: 1px dashed var(--navy);
     color: var(--color-text-muted);
   }
 
