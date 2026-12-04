@@ -1,0 +1,151 @@
+---
+// 加工・特典から探す（仕様書64-5）。16種の正方形に近いカード（上に色帯・カラーの図柄・名前・件数）。
+// 件数は開催中・開催前。0件のカードも出すが、リンクにせず「いまはありません」と表示する
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CategoryIcon from '../../../components/CategoryIcon.astro';
+import { loadSiteData } from '../../../lib/data.ts';
+import { categoryEntries, categoryHref } from '../../../lib/category-pages.ts';
+import { todayJST } from '../../../lib/period.ts';
+import { SEARCH_HREF } from '../../../lib/nav.ts';
+
+const today = todayJST();
+const data = loadSiteData();
+const entries = categoryEntries(data.fairs, today);
+---
+
+<BaseLayout dated title="加工・特典から探す" description="箔押し・特殊紙・PP加工・遊び紙などの加工や、割引・ノベルティなどの特典から、同人誌印刷所のフェアを探せます。">
+  <div class="container cat-index">
+    <header class="cat-index__header">
+      <h1>加工・特典から探す</h1>
+      <p class="cat-index__lead">作りたい本の加工や、うれしい特典から選べます。数字は開催中・開催前のフェアの件数です。</p>
+    </header>
+
+    <ul class="cat-index__grid">
+      {
+        entries.map(({ category, openCount }) => (
+          <li>
+            {openCount > 0 ? (
+              <a class="cat-card" href={categoryHref(category.key)} data-cat={category.key}>
+                <CategoryIcon category={category.key} size={56} class="cat-card__icon" />
+                <span class="cat-card__name">{category.label}</span>
+                <span class="cat-card__count">
+                  <strong>{openCount}</strong>件
+                </span>
+              </a>
+            ) : (
+              <div class="cat-card cat-card--empty" data-cat={category.key}>
+                <CategoryIcon category={category.key} size={56} class="cat-card__icon" />
+                <span class="cat-card__name">{category.label}</span>
+                <span class="cat-card__count">いまはありません</span>
+              </div>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+
+    <p class="cat-index__more"><a href={SEARCH_HREF}>条件を組み合わせて探す →</a></p>
+  </div>
+</BaseLayout>
+
+<style>
+  .cat-index {
+    display: grid;
+    gap: var(--space-5);
+    padding-top: var(--space-5);
+  }
+
+  .cat-index__header {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .cat-index__lead {
+    color: var(--color-text-muted);
+    font-size: var(--fs-sm);
+  }
+
+  .cat-index__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (min-width: 768px) {
+    .cat-index__grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  /* 正方形に近いカード：上に色帯、輪郭線とぼかしのない影 */
+  .cat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    height: 100%;
+    /* 正方形に近い形。中身が多いときは高さが伸びる（幅は列に合わせる） */
+    aspect-ratio: 1 / 0.9;
+    padding: var(--space-4) var(--space-2) var(--space-3);
+    border: var(--line);
+    border-top: 6px solid var(--cat-color);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-hard);
+    color: var(--navy);
+    text-align: center;
+    text-decoration: none;
+  }
+
+  a.cat-card:hover {
+    box-shadow: 1px 1px 0 var(--navy);
+  }
+
+  a.cat-card:hover .cat-card__name {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .cat-card :global(.cat-card__icon) {
+    width: 56px;
+    height: 56px;
+  }
+
+  .cat-card__name {
+    font-weight: 800;
+    line-height: 1.4;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+
+  .cat-card__count {
+    font-size: var(--fs-sm);
+  }
+
+  .cat-card__count strong {
+    font-size: var(--fs-lg);
+  }
+
+  /* 0件：リンクにせず、少し控えめに */
+  .cat-card--empty {
+    background: var(--color-surface-sunken);
+    box-shadow: none;
+  }
+
+  .cat-card--empty :global(.cat-card__icon) {
+    opacity: 0.55;
+  }
+
+  .cat-card--empty .cat-card__count {
+    color: var(--color-text-muted);
+    font-size: var(--fs-xs);
+  }
+
+  .cat-index__more {
+    font-size: var(--fs-sm);
+  }
+</style>

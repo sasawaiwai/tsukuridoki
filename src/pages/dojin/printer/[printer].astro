@@ -32,6 +32,7 @@ const past = fairs.filter((f) => isExpired(f, today)).sort(byUntilDesc);
   pastCards={past.map(toCard)}
   searchHref={`${SEARCH_HREF}?printer=${printer.printer_id}`}
   emptyText="現在、ツクリドキ！に掲載しているフェアはありません。"
+  kicker="PRINTER INFORMATION"
 >
   {printer.service_suspended && <p slot="header">※公式サイトで、サービスの休止が案内されています。再開や最新の状況は公式サイトでご確認ください。</p>}
   <p slot="header">

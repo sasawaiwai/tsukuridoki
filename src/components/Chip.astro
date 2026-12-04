@@ -1,19 +1,17 @@
 ---
-// タグ／チップ。category を渡すと加工の色で薄く色分けする（必要最小限）
-import type { CardCategory } from '../lib/fair-display.ts';
-
+// タグ／チップ。cat（加工・特典カテゴリ16種のキー）を渡すと、そのカテゴリの色で薄く色分けする（仕様書64-2）
 interface Props {
   label: string;
-  category?: CardCategory;
+  cat?: string;
   href?: string;
   size?: 'sm' | 'md';
 }
 
-const { label, category, href, size = 'sm' } = Astro.props;
+const { label, cat, href, size = 'sm' } = Astro.props;
 const Tag = href ? 'a' : 'span';
 ---
 
-<Tag href={href} class:list={['chip', `chip--${size}`, { 'chip--tinted': category, 'chip--link': href }]} data-category={category}>
+<Tag href={href} class:list={['chip', `chip--${size}`, { 'chip--tinted': cat, 'chip--link': href }]} data-cat={cat}>
   {label}
 </Tag>
 
@@ -37,10 +35,11 @@ const Tag = href ? 'a' : 'span';
     font-size: var(--fs-sm);
   }
 
+  /* 色は背景だけに薄く使い、文字は濃紺のまま（16色は文字色にしない） */
   .chip--tinted {
-    border-color: transparent;
-    background: color-mix(in srgb, var(--category-color) 18%, white);
-    color: var(--category-text);
+    border-color: color-mix(in srgb, var(--cat-color) 70%, var(--navy));
+    background: color-mix(in srgb, var(--cat-color) 35%, white);
+    color: var(--navy);
     font-weight: 700;
   }
 

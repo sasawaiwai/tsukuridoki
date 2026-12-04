@@ -5,14 +5,27 @@
 import type { BenefitType, Fair } from './types.ts';
 
 export interface FairCategory {
-  /** アンカー（#cat-{key}）・色（data-cat）・図柄（public/icons/categories/{key}.svg）に使う */
+  /** アンカー（#cat-{key}）・色（data-cat）・図柄（public/icons/categories/{key}.svg）・ページ（/dojin/category/{key}/）に使う */
   key: string;
   label: string;
+  /** 判定に使う加工・特典の値（検索ページへのリンクにも使う）。「その他」はどちらもなし */
+  processes?: string[];
+  benefits?: BenefitType[];
   match: (fair: Fair) => boolean;
 }
 
-const hasProcess = (...ids: string[]) => (fair: Fair) => (fair.processes ?? []).some((p) => ids.includes(p));
-const hasBenefit = (...types: BenefitType[]) => (fair: Fair) => (fair.benefit_types ?? []).some((b) => types.includes(b));
+const byProcess = (key: string, label: string, processes: string[]): FairCategory => ({
+  key,
+  label,
+  processes,
+  match: (fair) => (fair.processes ?? []).some((p) => processes.includes(p)),
+});
+const byBenefit = (key: string, label: string, benefits: BenefitType[]): FairCategory => ({
+  key,
+  label,
+  benefits,
+  match: (fair) => (fair.benefit_types ?? []).some((b) => benefits.includes(b)),
+});
 
 /**
  * カテゴリの順番：加工 → 特典。最後に「その他」（OTHER_CATEGORY）。
@@ -20,22 +33,22 @@ const hasBenefit = (...types: BenefitType[]) => (fair: Fair) => (fair.benefit_ty
  * color_modes・rgb_supported は「RGB入稿もできる」という本の条件・対応可否で、フェアの中身ではないため使わない
  */
 export const FAIR_CATEGORIES: FairCategory[] = [
-  { key: 'foil', label: '箔押し', match: hasProcess('foil', 'blind_emboss', 'emboss', 'deboss') },
-  { key: 'special-paper', label: '特殊紙', match: hasProcess('special_paper') },
-  { key: 'pp', label: 'PP加工', match: hasProcess('pp', 'matte_pp', 'hologram_pp', 'special_pp') },
-  { key: 'endpaper', label: '遊び紙', match: hasProcess('endpaper') },
+  byProcess('foil', '箔押し', ['foil', 'blind_emboss', 'emboss', 'deboss']),
+  byProcess('special-paper', '特殊紙', ['special_paper']),
+  byProcess('pp', 'PP加工', ['pp', 'matte_pp', 'hologram_pp', 'special_pp']),
+  byProcess('endpaper', '遊び紙', ['endpaper']),
   // 2026-12-04：旧「角丸・型抜き・小口」（cutting-edge）を3つに分けた（仕様書40-2・64-2）
-  { key: 'round-corner', label: '角丸', match: hasProcess('round_corner') },
-  { key: 'die-cut-other', label: '型抜き・その他', match: hasProcess('die_cut', 'perforation', 'hole_punch') },
-  { key: 'book-edge', label: '小口', match: hasProcess('edge_dyeing', 'edge_printing') },
-  { key: 'color-printing', label: '特色・カラー・RGB印刷', match: hasProcess('spot_color_printing', 'color_body') },
-  { key: 'free-process', label: '加工無料', match: hasBenefit('free_process') },
-  { key: 'free-option', label: 'オプション無料', match: hasBenefit('free_option') },
-  { key: 'free-paper', label: '用紙変更無料', match: hasBenefit('free_paper_upgrade') },
-  { key: 'discount', label: '割引', match: hasBenefit('discount') },
-  { key: 'points', label: 'ポイント', match: hasBenefit('points') },
-  { key: 'novelty', label: 'ノベルティ', match: hasBenefit('novelty') },
-  { key: 'limited', label: '限定商品・セット', match: hasBenefit('limited_product', 'limited_set') },
+  byProcess('round-corner', '角丸', ['round_corner']),
+  byProcess('die-cut-other', '型抜き・その他', ['die_cut', 'perforation', 'hole_punch']),
+  byProcess('book-edge', '小口', ['edge_dyeing', 'edge_printing']),
+  byProcess('color-printing', '特色・カラー・RGB印刷', ['spot_color_printing', 'color_body']),
+  byBenefit('free-process', '加工無料', ['free_process']),
+  byBenefit('free-option', 'オプション無料', ['free_option']),
+  byBenefit('free-paper', '用紙変更無料', ['free_paper_upgrade']),
+  byBenefit('discount', '割引', ['discount']),
+  byBenefit('points', 'ポイント', ['points']),
+  byBenefit('novelty', 'ノベルティ', ['novelty']),
+  byBenefit('limited', '限定商品・セット', ['limited_product', 'limited_set']),
 ];
 
 /** どのカテゴリにも当たらないフェアだけの受け皿 */
@@ -93,4 +106,19 @@ export function groupByCategory<T>(fairs: Fair[], toItem: (fair: Fair) => T): Ca
   return [...FAIR_CATEGORIES, OTHER_CATEGORY]
     .map((category) => ({ category, items: unique.filter(category.match).map(toItem) }))
     .filter((group) => group.items.length > 0);
+}
+
+/** 全16種（定義の順＋その他） */
+export const ALL_CATEGORIES: FairCategory[] = [...FAIR_CATEGORIES, OTHER_CATEGORY];
+
+/** 1つの加工が属するカテゴリのキー（加工チップの色。仕様書64-2）。どれにも属さなければ other */
+export function processCategoryKey(processId: string): string {
+  return FAIR_CATEGORIES.find((c) => c.processes?.includes(processId))?.key ?? OTHER_CATEGORY.key;
+}
+
+/** カテゴリの条件で絞った検索ページのクエリ（「条件を組み合わせて探す」用）。その他は条件なし */
+export function categorySearchQuery(category: FairCategory): string {
+  if (category.processes) return `?process=${category.processes.join(',')}`;
+  if (category.benefits) return `?benefit=${category.benefits.join(',')}`;
+  return '';
 }

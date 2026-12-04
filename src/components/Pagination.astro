@@ -41,8 +41,11 @@ const numbers = Array.from({ length: page.lastPage }, (_, i) => i + 1);
     flex-wrap: wrap;
   }
 
+  /* ページ数が多いとスマホの幅（枠の内側）に収まらないので折り返す */
   .pagination__numbers {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: var(--space-2);
     list-style: none;
     margin: 0;
@@ -61,18 +64,21 @@ const numbers = Array.from({ length: page.lastPage }, (_, i) => i + 1);
   }
 
   .pagination a {
-    border: 1px solid var(--color-border-strong);
-    color: var(--color-text);
+    border: var(--line);
+    background: var(--color-surface);
+    color: var(--navy);
     text-decoration: none;
   }
 
   .pagination a:hover {
-    border-color: var(--color-primary);
+    background: var(--warm);
   }
 
+  /* 今のページ：黄色（仕様書64-1） */
   .pagination__current {
-    background: var(--color-primary-strong);
-    color: #fff;
+    border: var(--line);
+    background: var(--yellow);
+    color: var(--navy);
     font-weight: 700;
   }
 

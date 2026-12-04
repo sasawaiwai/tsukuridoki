@@ -10,7 +10,7 @@ import PopularProcesses from '../../../components/PopularProcesses.astro';
 import ViewTabs, { type ViewTab } from '../../../components/ViewTabs.astro';
 import Pagination from '../../../components/Pagination.astro';
 import { LIST_PAGES, TAB_VIEWS, tabFragmentHref } from '../../../lib/nav.ts';
-import { groupByCategory } from '../../../lib/categories.ts';
+import { ALL_CATEGORIES, groupByCategory } from '../../../lib/categories.ts';
 import { listPages } from '../../../lib/lists.ts';
 import ImagePlaceholder from '../../../components/ImagePlaceholder.astro';
 import { cardBuilder } from '../../../lib/cards.ts';
@@ -42,11 +42,12 @@ const edgeCases: CardModel[] = [
     name: 'とても長いフェア名の場合の表示確認用サンプル・秋冬の特殊加工まとめて応援キャンペーン',
     printer: 'さんぷる印刷（架空）',
     category: 'paper',
+    cat: 'special-paper',
     label: { kind: 'update', text: 'UPDATE' },
     benefit: '対象の特殊紙すべてで表紙用紙の変更が無料、さらに遊び紙も1枚無料で追加できるうえ、早期入稿で5%引き',
     chips: [
-      { label: '特殊紙', category: 'paper' },
-      { label: '遊び紙', category: 'craft' },
+      { label: '特殊紙', cat: 'special-paper' },
+      { label: '遊び紙', cat: 'endpaper' },
       { label: 'A6' },
       { label: '文庫' },
       { label: 'オンデマンド' },
@@ -59,6 +60,7 @@ const edgeCases: CardModel[] = [
     name: 'ラベル・特典・チップなし',
     printer: 'みほん堂（架空）',
     category: 'other',
+    cat: 'other',
     label: null,
     benefit: '',
     chips: [],
@@ -79,15 +81,8 @@ const colors = [
   ['--color-primary-strong', 'リンク・ボタン'],
 ];
 
-const categories = [
-  ['foil', '箔押し'],
-  ['paper', '特殊紙'],
-  ['rgb', 'RGB印刷'],
-  ['surface', 'PP・表面加工'],
-  ['craft', '遊び紙・紙加工'],
-  ['deal', '割引・価格系'],
-  ['other', 'その他'],
-] as const;
+// 加工・特典カテゴリ16種の色（仕様書64-2）
+const categories = ALL_CATEGORIES.map((c) => [c.key, c.label] as const);
 ---
 
 <BaseLayout title="スタイルガイド" noindex>
@@ -112,12 +107,12 @@ const categories = [
           ))
         }
       </ul>
-      <h3 class="guide__sub">カード上部の色（加工カテゴリ）</h3>
+      <h3 class="guide__sub">加工・特典カテゴリの色（16種。カード上部・チケット・見出し）</h3>
       <ul class="swatches">
         {
           categories.map(([key, name]) => (
-            <li data-category={key}>
-              <span class="swatch" style="background: var(--category-color)" />
+            <li data-cat={key}>
+              <span class="swatch" style="background: var(--cat-color)" />
               <span>
                 {name}
                 <code>{key}</code>

@@ -20,15 +20,18 @@ interface Props {
   archiveYears?: string[];
   /** 開催中・開催前のフェアがないときの文（印刷所別では「掲載していない」と「開催していない」を混同しない言い方にする） */
   emptyText?: string;
+  /** 見出しを案内状の形（暖色の枠）にするときの小見出し（印刷所別ページ。仕様書64-6） */
+  kicker?: string;
 }
 
-const { title, description, cards, pastCards = [], total = cards.length, searchHref = SEARCH_HREF, archiveYears = [], emptyText } = Astro.props;
+const { title, description, cards, pastCards = [], total = cards.length, searchHref = SEARCH_HREF, archiveYears = [], emptyText, kicker } = Astro.props;
 const showPast = cards.length === 0 && pastCards.length > 0;
 ---
 
 <BaseLayout dated title={title} description={description}>
   <div class="container list-page">
-    <header class="list-page__header">
+    <header class:list={['list-page__header', { 'list-page__header--card': kicker }]}>
+      {kicker && <p class="list-page__kicker">{kicker}</p>}
       <h1>{title}</h1>
       <p class="list-page__lead">{description}</p>
       <slot name="header" />
@@ -91,13 +94,28 @@ const showPast = cards.length === 0 && pastCards.length > 0;
     font-size: var(--fs-sm);
   }
 
+  /* 案内状の形：暖色の紙に輪郭線と影 */
+  .list-page__header--card {
+    padding: var(--space-5);
+    border: var(--line);
+    border-radius: var(--radius);
+    background: var(--warm);
+    box-shadow: var(--shadow-hard);
+  }
+
+  .list-page__kicker {
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+
   .list-page__count {
     font-size: var(--fs-sm);
   }
 
   .list-page__empty {
     padding: var(--space-5);
-    border: 1px dashed var(--color-border-strong);
+    border: 1.5px dashed var(--navy);
     border-radius: var(--radius);
     color: var(--color-text-muted);
     text-align: center;
@@ -112,7 +130,7 @@ const showPast = cards.length === 0 && pastCards.length > 0;
     display: grid;
     gap: var(--space-4);
     padding-top: var(--space-5);
-    border-top: 1px solid var(--color-border);
+    border-top: 1.5px dashed var(--navy);
     font-size: var(--fs-sm);
   }
 

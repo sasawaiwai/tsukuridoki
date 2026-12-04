@@ -153,8 +153,8 @@ const openCount = fairs.filter((f) => !isExpired(f, today)).length;
   .search__bar select {
     min-height: 36px;
     padding: 4px 8px;
-    border: 1px solid var(--color-border-strong);
-    border-radius: var(--radius);
+    border: var(--line);
+    border-radius: var(--radius-sm);
     background: var(--color-surface);
     color: var(--color-text);
     font: inherit;
@@ -162,7 +162,7 @@ const openCount = fairs.filter((f) => !isExpired(f, today)).length;
 
   .search__empty {
     padding: var(--space-5);
-    border: 1px dashed var(--color-border-strong);
+    border: 1.5px dashed var(--navy);
     border-radius: var(--radius);
     color: var(--color-text-muted);
     text-align: center;

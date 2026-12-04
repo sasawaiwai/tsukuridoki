@@ -9,6 +9,8 @@ export const SEARCH_HREF = '/dojin/fairs/';
 
 export const HEADER_LINKS: NavLink[] = [
   { label: 'フェアを探す', href: '/dojin/' },
+  // 2026-12-04 追加（仕様書64-5）
+  { label: '加工・特典', href: '/dojin/category/' },
   { label: '印刷所一覧', href: '/dojin/printer/' },
   { label: 'このサイトについて', href: '/about/' },
 ];

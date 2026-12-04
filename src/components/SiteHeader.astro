@@ -6,7 +6,11 @@ import { HEADER_LINKS, SEARCH_HREF } from '../lib/nav.ts';
 import Icon from './Icon.astro';
 
 const current = Astro.url.pathname;
-const isCurrent = (href: string) => current.startsWith(href);
+// 今いるページに当てはまるリンクのうち、いちばん詳しいもの（/dojin/category/ では「フェアを探す」ではなく「加工・特典」）
+const currentHref = HEADER_LINKS.map((l) => l.href)
+  .filter((href) => current.startsWith(href))
+  .sort((a, b) => b.length - a.length)[0];
+const isCurrent = (href: string) => href === currentHref;
 ---
 
 <header class="site-header">
@@ -108,7 +112,7 @@ const isCurrent = (href: string) => current.startsWith(href);
 
   .site-header__nav ul {
     display: flex;
-    gap: var(--space-6);
+    gap: var(--space-5);
   }
 
   .site-header__nav a,
