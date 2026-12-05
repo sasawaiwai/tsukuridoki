@@ -34,13 +34,15 @@ const printers = data.printers
               <a href={`/dojin/printer/${printer.printer_id}/`}>{printer.name}</a>
               {printer.service_suspended && <span class="printers__suspended">※休止中</span>}
             </h2>
-            <p class="printers__count">
-              ツクリドキ！掲載中のフェア：開催中 <strong>{active}</strong>件{upcoming > 0 && `（開催前 ${upcoming}件）`}
-            </p>
-            <p class="printers__links">
-              <a href={`/dojin/printer/${printer.printer_id}/`}>フェア一覧</a>
-              <a href={printer.official_url} target="_blank" rel="noopener">公式サイト</a>
-            </p>
+            <div class="printers__body">
+              <p class="printers__count">
+                ツクリドキ！掲載中のフェア：開催中 <strong>{active}</strong>件{upcoming > 0 && `（開催前 ${upcoming}件）`}
+              </p>
+              <p class="printers__links">
+                <a href={`/dojin/printer/${printer.printer_id}/`}>フェア一覧</a>
+                <a href={printer.official_url} target="_blank" rel="noopener">公式サイト</a>
+              </p>
+            </div>
           </li>
         ))
       }
@@ -94,27 +96,36 @@ const printers = data.printers
     }
   }
 
+  /* 暖色の見出しのカード（仕様書64-6） */
   .printers__item {
-    display: grid;
-    gap: var(--space-2);
-    padding: var(--space-4);
-    border: 1px solid var(--color-border);
+    overflow: hidden;
+    border: var(--line);
     border-radius: var(--radius);
     background: var(--color-surface);
-    box-shadow: var(--shadow-card);
+    box-shadow: var(--shadow-hard);
   }
 
   .printers__name {
+    padding: var(--space-3) var(--space-4);
+    border-bottom: var(--line);
+    background: var(--warm);
     font-size: var(--fs-lg);
   }
 
   .printers__name a {
-    color: var(--color-text);
+    color: var(--navy);
     text-decoration: none;
   }
 
   .printers__name a:hover {
-    color: var(--color-primary-strong);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .printers__body {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-4) var(--space-4);
   }
 
   .printers__suspended {
@@ -140,8 +151,9 @@ const printers = data.printers
     gap: var(--space-2);
     max-width: 760px;
     padding: var(--space-5);
+    border: 1.5px dashed var(--navy);
     border-radius: var(--radius);
-    background: var(--color-surface-sunken);
+    background: var(--color-surface);
     font-size: var(--fs-sm);
   }
 

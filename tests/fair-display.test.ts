@@ -76,7 +76,9 @@ test('チップ：最大5個、残りは件数で返す', () => {
   );
   assert.deepEqual(model.chips.map((c) => c.label), ['箔押し', '特殊紙', 'A6', 'A5', 'B5']);
   assert.equal(model.hiddenChipCount, 2); // オンデマンド・RGB対応（CMYKは表示しない）
-  assert.equal(model.chips[0].category, 'foil');
+  assert.equal(model.chips[0].cat, 'foil');
+  assert.equal(model.chips[1].cat, 'special-paper');
+  assert.equal(model.cat, 'foil'); // 代表カテゴリ（加工優先・表示順）
   assert.equal(model.href, '/dojin/fairs/test-fair/');
 });
 

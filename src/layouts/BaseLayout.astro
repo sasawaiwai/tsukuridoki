@@ -37,7 +37,7 @@ const gaId = import.meta.env.PROD && !noindex ? SITE.gaMeasurementId : null;
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#fbf7f1" />
+    <meta name="theme-color" content="#dcebed" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.name} />
@@ -67,11 +67,14 @@ const gaId = import.meta.env.PROD && !noindex ? SITE.gaMeasurementId : null;
     }
   </head>
   <body>
-    <SiteHeader />
-    {dated && <DateNotice />}
-    <main>
-      <slot />
-    </main>
-    <SiteFooter />
+    <!-- サイト全体を方眼の上の紙の枠に収める（仕様書64-1） -->
+    <div class="site-frame">
+      <SiteHeader />
+      {dated && <DateNotice />}
+      <main>
+        <slot />
+      </main>
+      <SiteFooter />
+    </div>
   </body>
 </html>

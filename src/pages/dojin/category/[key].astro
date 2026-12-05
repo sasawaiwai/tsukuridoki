@@ -1,0 +1,56 @@
+---
+// 加工・特典カテゴリ別の一覧（仕様書64-5）。作る条件・載せる範囲・並び順は属性別ページ（[axis]/[value].astro・53-2）と同じ。
+// カードの色帯・図柄は、このカテゴリに当たるときはこのカテゴリを優先する（64-2）
+import ListPage from '../../../components/ListPage.astro';
+import CategoryIcon from '../../../components/CategoryIcon.astro';
+import { cardBuilder } from '../../../lib/cards.ts';
+import { loadSiteData } from '../../../lib/data.ts';
+import { archiveYears, byRankThenPublished, byUntilDesc } from '../../../lib/lists.ts';
+import { categorySearchQuery, representativeCategory, type FairCategory } from '../../../lib/categories.ts';
+import { categoryPageKeys, CATEGORY_INDEX_HREF } from '../../../lib/category-pages.ts';
+import { SEARCH_HREF } from '../../../lib/nav.ts';
+import { isExpired } from '../../../lib/search.ts';
+import { todayJST } from '../../../lib/period.ts';
+import type { Fair } from '../../../lib/types.ts';
+
+export function getStaticPaths() {
+  return categoryPageKeys(loadSiteData().fairs).map((category) => ({ params: { key: category.key }, props: { category } }));
+}
+
+const { category } = Astro.props as { category: FairCategory };
+const today = todayJST();
+const { data, toCard } = cardBuilder(today);
+const fairs = data.fairs.filter(category.match);
+const card = (f: Fair) => ({ ...toCard(f), cat: representativeCategory(f, category.key).key });
+// 日付のあるフェア → 定期開催 → 通年・常設 の順（仕様書57-4）。終了済みは「過去のフェア」
+const open = fairs.filter((f) => !isExpired(f, today)).sort(byRankThenPublished);
+const past = fairs.filter((f) => isExpired(f, today)).sort(byUntilDesc);
+const description =
+  category.key === 'other'
+    ? '加工・特典のどのカテゴリにも当てはまらない、開催中・開催前のフェアの一覧です。'
+    : `加工・特典「${category.label}」に当てはまる、開催中・開催前のフェアの一覧です。`;
+---
+
+<ListPage
+  title={`${category.label}のフェア`}
+  description={description}
+  cards={open.map(card)}
+  pastCards={past.map(card)}
+  searchHref={`${SEARCH_HREF}${categorySearchQuery(category)}`}
+  archiveYears={archiveYears(data.fairs, today)}
+>
+  <div slot="header" class="cat-page__head" data-cat={category.key}>
+    <CategoryIcon category={category.key} size={40} />
+    <a href={CATEGORY_INDEX_HREF}>← 加工・特典から探す</a>
+  </div>
+</ListPage>
+
+<style>
+  .cat-page__head {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    order: -1;
+    font-size: var(--fs-sm);
+  }
+</style>

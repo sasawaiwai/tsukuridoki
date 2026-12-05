@@ -1,10 +1,11 @@
 ---
-// フェアカード（phase1.5-design.md 10〜14章・参考画像）
-// 画像は使わず、上部のカテゴリ色の帯・テキスト・チップだけで成立させる
+// フェアカード（phase1.5-design.md 10〜14章。見た目は仕様書64-1・64-2・64-6）
+// 画像は使わず、上部の代表カテゴリの色帯と図柄・テキスト・チップだけで成立させる。情報の項目は従来どおり
 import type { CardModel } from '../lib/fair-display.ts';
 import StatusLabel from './StatusLabel.astro';
 import Chip from './Chip.astro';
 import Icon from './Icon.astro';
+import CategoryIcon from './CategoryIcon.astro';
 
 interface Props {
   card: CardModel;
@@ -15,8 +16,9 @@ const { card, headingLevel = 'h3' } = Astro.props;
 const Heading = headingLevel;
 ---
 
-<article class="fair-card" data-category={card.category}>
+<article class="fair-card" data-cat={card.cat}>
   <div class="fair-card__band">
+    <CategoryIcon category={card.cat} size={22} class="fair-card__icon" />
     {card.label && <StatusLabel {...card.label} />}
   </div>
   <div class="fair-card__body">
@@ -30,7 +32,7 @@ const Heading = headingLevel;
         <ul class="fair-card__chips" aria-label="加工・サイズ・印刷方式">
           {card.chips.map((chip) => (
             <li>
-              <Chip label={chip.label} category={chip.category} />
+              <Chip label={chip.label} cat={chip.cat} />
             </li>
           ))}
           {card.hiddenChipCount > 0 && <li class="fair-card__more">+{card.hiddenChipCount}</li>}
@@ -52,25 +54,30 @@ const Heading = headingLevel;
     flex-direction: column;
     height: 100%;
     overflow: hidden;
-    border: 1px solid var(--color-border);
+    border: var(--line);
     border-radius: var(--radius);
     background: var(--color-surface);
-    box-shadow: var(--shadow-card);
-    transition: border-color 0.15s, box-shadow 0.15s;
+    box-shadow: var(--shadow-hard);
   }
 
   .fair-card:hover {
-    border-color: color-mix(in srgb, var(--category-color) 50%, var(--color-border));
-    box-shadow: 0 4px 12px rgba(41, 37, 34, 0.08);
+    box-shadow: 1px 1px 0 var(--navy);
   }
 
-  /* カテゴリ色の帯（画像の代わり）。状態ラベルはここに置く */
+  /* 代表カテゴリの色帯（画像の代わり）。小さい図柄と状態ラベルを置く */
   .fair-card__band {
     display: flex;
     align-items: center;
-    min-height: 28px;
+    gap: var(--space-2);
+    min-height: 32px;
     padding: 4px var(--space-3);
-    background: color-mix(in srgb, var(--category-color) 32%, white);
+    border-bottom: var(--line);
+    background: var(--cat-color);
+  }
+
+  .fair-card__band :global(.fair-card__icon) {
+    width: 22px;
+    height: 22px;
   }
 
   .fair-card__body {
@@ -103,9 +110,14 @@ const Heading = headingLevel;
   }
 
   .fair-card__name a:focus-visible::after {
-    outline: 2px solid var(--color-primary-strong);
-    outline-offset: -2px;
+    outline: 3px solid var(--navy);
+    outline-offset: -3px;
     border-radius: var(--radius);
+  }
+
+  .fair-card:hover .fair-card__name a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
   .fair-card__printer {
@@ -121,7 +133,7 @@ const Heading = headingLevel;
     -webkit-line-clamp: 2;
     line-clamp: 2;
     overflow: hidden;
-    color: var(--category-text);
+    color: var(--navy);
     font-weight: 700;
     line-height: 1.55;
   }
@@ -161,14 +173,12 @@ const Heading = headingLevel;
     place-items: center;
     width: 28px;
     height: 28px;
-    border: 1px solid var(--color-border-strong);
+    border: var(--line);
     border-radius: 50%;
-    color: var(--color-text);
+    color: var(--navy);
   }
 
   .fair-card:hover .fair-card__arrow {
-    border-color: var(--color-primary-strong);
-    background: var(--color-primary-strong);
-    color: #fff;
+    background: var(--yellow);
   }
 </style>

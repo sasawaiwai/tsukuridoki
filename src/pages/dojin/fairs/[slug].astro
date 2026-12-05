@@ -5,9 +5,11 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import StatusLabel from '../../../components/StatusLabel.astro';
 import Chip from '../../../components/Chip.astro';
 import Button from '../../../components/Button.astro';
+import CategoryIcon from '../../../components/CategoryIcon.astro';
 import { loadSiteData } from '../../../lib/data.ts';
 import { cardLabel, effectiveFrom, getStatus, isNew, isUpdated, timingType, todayJST } from '../../../lib/period.ts';
-import { benefitText, confirmedAt, deadlineText, formatJpDate, formatJpDateFull, needsRecheck, processCategory, processMap } from '../../../lib/fair-display.ts';
+import { benefitText, confirmedAt, deadlineText, formatJpDate, formatJpDateFull, needsRecheck, processMap } from '../../../lib/fair-display.ts';
+import { processCategoryKey, representativeCategory } from '../../../lib/categories.ts';
 import { BINDING_LABELS, BOOK_TYPE_LABELS, COLOR_MODE_LABELS, BENEFIT_LABELS, PRINTING_METHOD_LABELS, SIZE_LABELS, STATUS_LABELS } from '../../../lib/labels.ts';
 import { colorValues } from '../../../lib/search.ts';
 import { sourceLinks } from '../../../lib/sources.ts';
@@ -43,7 +45,7 @@ const submissionRows = (fair.submission_dates ?? []).map((d) => ({
 
 const processChips = (fair.processes ?? []).map((id) => ({
   label: processes.get(id)?.name ?? id,
-  category: processCategory(id, processes),
+  cat: processCategoryKey(id),
   href: `/dojin/process/${id}/`,
 }));
 const sizeChips = (fair.sizes ?? []).map((s) => ({ label: SIZE_LABELS[s], href: `/dojin/size/${s}/` }));
@@ -96,6 +98,9 @@ const lastChange = fair.updated_at ? { label: '最終更新', date: fair.updated
 const { links: sourceLinkList, topPageOnly } = sourceLinks(fair, printer);
 const [mainLink, ...otherLinks] = sourceLinkList;
 
+// 大型チケットの色帯・図柄（代表カテゴリ。仕様書64-2・64-6）
+const rep = representativeCategory(fair);
+
 const description = [`${printerName}の「${fair.fair_name}」`, benefit, expired ? 'このフェアは終了しました' : deadlineText(fair, today)]
   .filter(Boolean)
   .join('。') + '。';
@@ -112,16 +117,26 @@ const description = [`${printerName}の「${fair.fair_name}」`, benefit, expire
       )
     }
 
-    <header class="fair__header">
-      <p class="fair__labels">
-        <StatusLabel kind={expired ? 'ended' : 'soon'} text={statusText} />
-        {label && label.kind !== 'new' && label.kind !== 'update' && <StatusLabel {...label} />}
-        {!expired && badges.map((b) => <StatusLabel kind={b === 'NEW' ? 'new' : 'update'} text={b} />)}
+    <!-- 大型チケット（仕様書64-6）：上に印刷所の帯、中に図柄と名前、下の半券に期間 -->
+    <header class="fair__header" data-cat={rep.key}>
+      <p class="fair__head">
+        <span class="fair__printer">
+          {printer ? <a href={`/dojin/printer/${printer.printer_id}/`}>{printerName}</a> : printerName}
+        </span>
+        <span class="fair__kicker" aria-hidden="true">PRINT FAIR</span>
       </p>
-      <h1 class="fair__name">{fair.fair_name}</h1>
-      <p class="fair__printer">
-        {printer ? <a href={`/dojin/printer/${printer.printer_id}/`}>{printerName}</a> : printerName}
-      </p>
+      <div class="fair__ticket-body">
+        <CategoryIcon category={rep.key} mono size={180} class="fair__watermark" />
+        <CategoryIcon category={rep.key} size={64} class="fair__pic" />
+        <div class="fair__title">
+          <p class="fair__labels">
+            <StatusLabel kind={expired ? 'ended' : 'soon'} text={statusText} />
+            {label && label.kind !== 'new' && label.kind !== 'update' && <StatusLabel {...label} />}
+            {!expired && badges.map((b) => <StatusLabel kind={b === 'NEW' ? 'new' : 'update'} text={b} />)}
+          </p>
+          <h1 class="fair__name">{fair.fair_name}</h1>
+        </div>
+      </div>
       {
         !expired && (
           <p class="fair__when">
@@ -306,7 +321,8 @@ const description = [`${printerName}の「${fair.fair_name}」`, benefit, expire
 
   .fair__ended {
     padding: var(--space-4) var(--space-5);
-    border-left: 4px solid var(--label-ended);
+    border: var(--line);
+    border-left: 6px solid var(--label-ended);
     border-radius: var(--radius);
     background: var(--color-surface-sunken);
     font-size: var(--fs-sm);
@@ -317,9 +333,69 @@ const description = [`${printerName}の「${fair.fair_name}」`, benefit, expire
     font-weight: 700;
   }
 
+  /* 大型チケット */
   .fair__header {
+    overflow: hidden;
+    border: var(--line);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-hard);
+  }
+
+  .fair__head {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    border-bottom: var(--line);
+    background: var(--blue);
+    font-size: var(--fs-sm);
+    font-weight: 700;
+  }
+
+  .fair__printer a {
+    color: inherit;
+  }
+
+  .fair__kicker {
+    font-size: var(--fs-xs);
+    letter-spacing: 0.08em;
+  }
+
+  .fair__ticket-body {
+    position: relative;
+    display: flex;
+    gap: var(--space-4);
+    align-items: flex-start;
+    padding: var(--space-5) var(--space-4);
+    border-left: 8px solid var(--cat-color);
+    overflow: hidden;
+  }
+
+  /* 図柄は CategoryIcon（別の部品）の img なので :global で指定する */
+  .fair__ticket-body :global(.fair__watermark) {
+    position: absolute;
+    right: -10px;
+    top: -14px;
+    width: 180px;
+    height: 180px;
+    transform: rotate(12deg);
+    opacity: 0.07;
+    pointer-events: none;
+  }
+
+  .fair__ticket-body :global(.fair__pic) {
+    position: relative;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+  }
+
+  .fair__title {
+    position: relative;
     display: grid;
     gap: var(--space-2);
+    min-width: 0;
   }
 
   .fair__labels {
@@ -329,26 +405,32 @@ const description = [`${printerName}の「${fair.fair_name}」`, benefit, expire
   }
 
   .fair__name {
-    font-size: var(--fs-2xl);
-  }
-
-  .fair__printer {
-    color: var(--color-text-muted);
-  }
-
-  .fair__printer a {
-    color: inherit;
+    font-size: var(--fs-xl);
   }
 
   .fair__when {
+    padding: var(--space-3) var(--space-4);
+    border-top: 1.5px dashed var(--navy);
+    background: var(--warm);
     font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    .fair__ticket-body :global(.fair__pic) {
+      width: 64px;
+      height: 64px;
+    }
+
+    .fair__name {
+      font-size: var(--fs-2xl);
+    }
   }
 
   .fair__body {
     display: grid;
     gap: var(--space-5);
     padding: var(--space-5);
-    border: 1px solid var(--color-border);
+    border: var(--line);
     border-radius: var(--radius);
     background: var(--color-surface);
   }
@@ -366,33 +448,46 @@ const description = [`${printerName}の「${fair.fair_name}」`, benefit, expire
   }
 
   .fair__benefit {
-    color: var(--color-primary-strong);
+    color: var(--navy);
     font-size: var(--fs-lg);
     font-weight: 700;
   }
 
+  /* 条件表：見出しの列を水色にした表の形（仕様書64-6） */
   .fair__specs {
     display: grid;
     margin: 0;
+    border: 1px solid #b9c5ce;
   }
 
   .fair__specs > div {
     display: grid;
-    gap: var(--space-1);
-    padding-block: var(--space-3);
-    border-top: 1px solid var(--color-border);
+  }
+
+  .fair__specs > div + div {
+    border-top: 1px solid #b9c5ce;
+  }
+
+  .fair__specs dt {
+    padding: var(--space-2) var(--space-3);
+    background: var(--color-surface-sunken);
+    color: var(--navy);
   }
 
   .fair__specs dd {
     display: grid;
     gap: var(--space-1);
     margin: 0;
+    padding: var(--space-2) var(--space-3);
   }
 
   @media (min-width: 768px) {
     .fair__specs > div {
-      grid-template-columns: 9em minmax(0, 1fr);
-      gap: var(--space-4);
+      grid-template-columns: 10em minmax(0, 1fr);
+    }
+
+    .fair__specs dt {
+      border-right: 1px solid #b9c5ce;
     }
   }
 
@@ -424,17 +519,18 @@ const description = [`${printerName}の「${fair.fair_name}」`, benefit, expire
     display: grid;
     gap: var(--space-3);
     padding: var(--space-4);
+    border: 1.5px dashed var(--navy);
     border-radius: var(--radius);
-    background: var(--color-surface-sunken);
+    background: var(--warm);
     font-size: var(--fs-sm);
   }
 
   .fair__source--warn {
-    border: 1px solid var(--color-primary-strong);
+    border: 2px solid #a8352a;
   }
 
   .fair__source--warn strong {
-    color: var(--color-primary-strong);
+    color: #a8352a;
   }
 
   .fair__dates {

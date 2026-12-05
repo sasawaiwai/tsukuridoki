@@ -3,11 +3,13 @@
 // トップの JavaScript がこのページを読み込み、[data-tab-content] の中身を差し込む（完成した一覧ページからは抜き出さない）。
 // 単体で見るページではないのでレイアウトは付けない。sitemap.xml の対象外（astro.config.mjs）
 import FairList from '../../../components/FairList.astro';
+import FairTickets from '../../../components/FairTickets.astro';
 import { cardBuilder } from '../../../lib/cards.ts';
 import { groupByCategory } from '../../../lib/categories.ts';
 import { listPages } from '../../../lib/lists.ts';
 import { todayJST } from '../../../lib/period.ts';
 import { TAB_VIEWS } from '../../../lib/nav.ts';
+import { pickTickets, ticketHeading, toTicketModel } from '../../../lib/tickets.ts';
 
 export function getStaticPaths() {
   return TAB_VIEWS.map((view) => ({ params: { view } }));
@@ -17,8 +19,10 @@ const today = todayJST();
 const { data, toCard } = cardBuilder(today);
 const list = listPages(today).find((p) => p.slug === Astro.params.view)!;
 const fairs = list.select(data.fairs);
+const tickets = pickTickets(list.slug, fairs, today).map((f) => toTicketModel(f, toCard(f), today));
 ---
 
 <div data-tab-content data-total={fairs.length}>
+  <FairTickets tickets={tickets} heading={ticketHeading(list.slug)} />
   <FairList groups={groupByCategory(fairs, toCard)} />
 </div>

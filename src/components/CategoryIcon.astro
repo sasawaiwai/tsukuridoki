@@ -1,0 +1,17 @@
+---
+// 加工・特典カテゴリ16種の図柄（仕様書64-2。素材は public/icons/categories/、元は tsukuridoki-design/icons/）
+// 図柄は飾り。読み上げには出さず、必ず文字のカテゴリ名をそばに置く
+interface Props {
+  /** categories.ts のキー（foil・special-paper など） */
+  category: string;
+  /** 単色版（透かし用） */
+  mono?: boolean;
+  size?: number;
+  class?: string;
+}
+
+const { category, mono = false, size = 42, class: className } = Astro.props;
+const src = `/icons/categories/${category}${mono ? '-mono' : ''}.svg`;
+---
+
+<img src={src} alt="" aria-hidden="true" width={size} height={size} loading="lazy" decoding="async" class={className} />

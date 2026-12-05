@@ -1,12 +1,16 @@
 ---
-// ヘッダー（phase1.5-design.md 17章・参考画像）。生成りの背景になじませ、常にコンパクトに
-// PC：ロゴ＋ナビ＋検索／スマホ：ロゴ＋検索＋メニュー
+// ヘッダー（仕様書64-1。もとは phase1.5-design.md 17章）。紙の枠の上端に置き、下を濃紺の線で区切る
+// 560px以上：ロゴ＋ナビ＋検索／560px未満（スマホ）：ロゴ＋検索＋メニュー（2026-12-05：1024px→560pxに変更）
 import { SITE } from '../lib/site.ts';
 import { HEADER_LINKS, SEARCH_HREF } from '../lib/nav.ts';
 import Icon from './Icon.astro';
 
 const current = Astro.url.pathname;
-const isCurrent = (href: string) => current.startsWith(href);
+// 今いるページに当てはまるリンクのうち、いちばん詳しいもの（/dojin/category/ では「フェアを探す」ではなく「加工・特典」）
+const currentHref = HEADER_LINKS.map((l) => l.href)
+  .filter((href) => current.startsWith(href))
+  .sort((a, b) => b.length - a.length)[0];
+const isCurrent = (href: string) => href === currentHref;
 ---
 
 <header class="site-header">
@@ -22,7 +26,7 @@ const isCurrent = (href: string) => current.startsWith(href);
           HEADER_LINKS.map((link) => (
             <li>
               <a href={link.href} aria-current={isCurrent(link.href) ? 'page' : undefined}>
-                {link.label}
+                {(link.parts ?? [link.label]).map((part, i) => (i > 0 ? [<wbr />, part] : part))}
               </a>
             </li>
           ))
@@ -57,6 +61,7 @@ const isCurrent = (href: string) => current.startsWith(href);
   .site-header {
     position: relative;
     z-index: 5;
+    border-bottom: 2px solid var(--navy);
   }
 
   .site-header__inner {
@@ -74,12 +79,17 @@ const isCurrent = (href: string) => current.startsWith(href);
     text-decoration: none;
   }
 
+  /* ロゴ：濃紺の太字に黄色の太い下線 */
   .site-header__name {
-    color: var(--color-primary);
-    font-size: 1.6rem;
-    font-weight: 800;
-    letter-spacing: 0.03em;
-    line-height: 1.15;
+    color: var(--navy);
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+    text-decoration: underline;
+    text-decoration-color: var(--yellow);
+    text-decoration-thickness: 6px;
+    text-underline-offset: 1px;
   }
 
   .site-header__subtitle {
@@ -102,7 +112,7 @@ const isCurrent = (href: string) => current.startsWith(href);
 
   .site-header__nav ul {
     display: flex;
-    gap: var(--space-6);
+    gap: var(--space-5);
   }
 
   .site-header__nav a,
@@ -115,7 +125,10 @@ const isCurrent = (href: string) => current.startsWith(href);
 
   .site-header__nav a:hover,
   .site-header__nav a[aria-current='page'] {
-    color: var(--color-primary-strong);
+    color: var(--navy);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
   }
 
   .site-header__icon-button {
@@ -130,7 +143,7 @@ const isCurrent = (href: string) => current.startsWith(href);
   }
 
   .site-header__icon-button:hover {
-    background: rgba(41, 37, 34, 0.05);
+    background: var(--warm);
     color: var(--color-text);
   }
 
@@ -148,10 +161,10 @@ const isCurrent = (href: string) => current.startsWith(href);
     left: var(--gutter);
     right: var(--gutter);
     padding: var(--space-2) var(--space-4);
-    border: 1px solid var(--color-border);
+    border: var(--line);
     border-radius: var(--radius);
     background: var(--color-surface);
-    box-shadow: 0 6px 16px rgba(41, 37, 34, 0.08);
+    box-shadow: var(--shadow-hard);
   }
 
   .site-header__menu li + li a {
@@ -163,6 +176,39 @@ const isCurrent = (href: string) => current.startsWith(href);
     padding: var(--space-3) 0;
   }
 
+  /*
+   * 560px以上はナビを出す。幅が足りないときはリンクの文字が2行に折れてよい（行間を詰めて2行でも締まって見えるように）。
+   * 560〜719pxは2行、720px以上は1行になる（560px未満だと3行に折れるのでメニューにする）
+   */
+  @media (min-width: 560px) {
+    .site-header__nav {
+      display: block;
+    }
+
+    .site-header__nav ul {
+      gap: var(--space-3);
+      align-items: center;
+    }
+
+    /* 折れるのは言葉の切れ目（<wbr>）だけ */
+    .site-header__nav a {
+      display: block;
+      line-height: 1.3;
+      word-break: keep-all;
+      overflow-wrap: normal;
+    }
+
+    .site-header__menu {
+      display: none;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .site-header__nav ul {
+      gap: var(--space-4);
+    }
+  }
+
   @media (min-width: 1024px) {
     .site-header__inner {
       gap: var(--space-6);
@@ -170,15 +216,11 @@ const isCurrent = (href: string) => current.startsWith(href);
     }
 
     .site-header__name {
-      font-size: 1.85rem;
+      font-size: 1.65rem;
     }
 
-    .site-header__nav {
-      display: block;
-    }
-
-    .site-header__menu {
-      display: none;
+    .site-header__nav ul {
+      gap: var(--space-5);
     }
   }
 </style>

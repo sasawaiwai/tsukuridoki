@@ -12,6 +12,7 @@ import { cardBuilder } from '../lib/cards.ts';
 import { groupByCategory } from '../lib/categories.ts';
 import { listPages } from '../lib/lists.ts';
 import { todayJST } from '../lib/period.ts';
+import { pickTickets, ticketHeading, toTicketModel } from '../lib/tickets.ts';
 
 const today = todayJST();
 const { data, toCard } = cardBuilder(today);
@@ -20,15 +21,22 @@ const titleOf = (key: string) => pages.find((p) => p.slug === key)!.title;
 
 const tabs: ViewTab[] = TAB_VIEWS.map((key) => ({ key, label: LIST_PAGES[key].label, href: LIST_PAGES[key].href, fragment: tabFragmentHref(key), title: titleOf(key) }));
 const firstFairs = pages.find((p) => p.slug === TAB_VIEWS[0])!.select(data.fairs);
+const firstTickets = pickTickets(TAB_VIEWS[0], firstFairs, today).map((f) => toTicketModel(f, toCard(f), today));
 ---
 
 <BaseLayout>
-  <Hero imageSrc={SITE.heroImage ?? undefined} imageAlt={SITE.heroImageAlt} />
+  <Hero />
 
   <div class="container top">
     <section>
       <SectionHeader id={FAIRS_SECTION_ID} title="フェアを見る" />
-      <ViewTabs tabs={tabs} groups={groupByCategory(firstFairs, toCard)} total={firstFairs.length} />
+      <ViewTabs
+        tabs={tabs}
+        groups={groupByCategory(firstFairs, toCard)}
+        total={firstFairs.length}
+        tickets={firstTickets}
+        ticketHeading={ticketHeading(TAB_VIEWS[0])}
+      />
     </section>
 
     <!-- 日付更新の注意は、一覧の末尾（「タブ・カテゴリへ」の下）に控えめに出す -->

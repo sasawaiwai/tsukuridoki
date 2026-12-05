@@ -1,7 +1,8 @@
 ---
 // フェアカードの並び（仕様書52-5）
-// layout="top"：スマホ1列／タブレット2列／PC3列／1280px以上4列
-// layout="search"：スマホ1列／タブレット2列／PC2列／1280px以上3列
+// layout="top"：スマホ1列／タブレット2列／PC3列
+// layout="search"：スマホ1列／タブレット2列／PC2列
+// （2026-12-04：本文の最大幅が1080pxになったため、1280px以上で列を増やすのをやめた。仕様書64-1）
 import type { CardModel } from '../lib/fair-display.ts';
 import FairCard from './FairCard.astro';
 
@@ -55,7 +56,7 @@ const { cards, layout = 'top', emptyText = '現在、該当するフェアはあ
   .fair-grid__divider::after {
     content: '';
     flex: 1;
-    border-top: 1px solid var(--color-border-strong);
+    border-top: 1.5px dashed var(--navy);
   }
 
   .fair-grid {
@@ -80,19 +81,9 @@ const { cards, layout = 'top', emptyText = '現在、該当するフェアはあ
     }
   }
 
-  @media (min-width: 1280px) {
-    .fair-grid--top {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-
-    .fair-grid--search {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-
   .fair-grid__empty {
     padding: var(--space-5);
-    border: 1px dashed var(--color-border-strong);
+    border: 1.5px dashed var(--navy);
     border-radius: var(--radius);
     color: var(--color-text-muted);
     text-align: center;

@@ -9,11 +9,10 @@ import { loadSiteData } from '../../lib/data.ts';
 import { ATTRIBUTE_AXES, archiveYears, attributeValues } from '../../lib/lists.ts';
 import { LIST_PAGES, PRINTERS_HREF, SEARCH_HREF } from '../../lib/nav.ts';
 import { todayJST } from '../../lib/period.ts';
-import { processCategory, processMap } from '../../lib/fair-display.ts';
+import { processCategoryKey } from '../../lib/categories.ts';
 
 const today = todayJST();
 const data = loadSiteData();
-const processes = processMap(data.processes);
 const values = attributeValues(data);
 const usedPrinters = new Set(data.fairs.map((f) => f.printer_id));
 const printers = data.printers.filter((p) => p.crawl_policy !== 'forbidden' && usedPrinters.has(p.printer_id));
@@ -52,7 +51,7 @@ const viewLinks = Object.values(LIST_PAGES);
                       label={v.label}
                       href={v.href}
                       size="md"
-                      category={v.axis === 'process' ? processCategory(v.value, processes) : undefined}
+                      cat={v.axis === 'process' ? processCategoryKey(v.value) : undefined}
                     />
                   </li>
                 ))}

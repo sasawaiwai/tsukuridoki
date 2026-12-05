@@ -3,6 +3,7 @@
 import type { DateString, Fair, Process } from './types.ts';
 import { cardLabel, diffDays, effectiveFrom, effectiveUntil, getStatus, isAlwaysAvailable, timingType, type CardLabelKind } from './period.ts';
 import { BENEFIT_LABELS, PRINTING_METHOD_LABELS, SIZE_LABELS } from './labels.ts';
+import { processCategoryKey, representativeCategory } from './categories.ts';
 
 /** カード上部の色の分類（52-3） */
 export type CardCategory = 'foil' | 'paper' | 'rgb' | 'surface' | 'craft' | 'deal' | 'other';
@@ -13,7 +14,8 @@ export const RECHECK_DAYS = 30;
 
 export interface Chip {
   label: string;
-  category?: CardCategory; // 加工のチップだけ色を付ける
+  /** 加工のチップだけ、属するカテゴリ（16種のキー）の色を付ける（仕様書64-2） */
+  cat?: string;
 }
 
 export interface CardModel {
@@ -21,6 +23,8 @@ export interface CardModel {
   name: string;
   printer: string;
   category: CardCategory;
+  /** 代表カテゴリ（16種のキー）。カード上部の色帯・図柄（仕様書64-2。52-3の7分類を置き換え） */
+  cat: string;
   label: { kind: CardLabelKind; text: string } | null;
   benefit: string;
   chips: Chip[];
@@ -93,7 +97,7 @@ export function cardChips(fair: Fair, processes: ProcessGroups): Chip[] {
   return [
     ...(fair.processes ?? []).map((id) => ({
       label: processes.get(id)?.name ?? id,
-      category: processCategory(id, processes),
+      cat: processCategoryKey(id),
     })),
     ...(fair.sizes ?? []).map((s) => ({ label: SIZE_LABELS[s] })),
     ...(fair.printing_methods ?? []).map((m) => ({ label: PRINTING_METHOD_LABELS[m] })),
@@ -167,6 +171,7 @@ export function toCardModel(
     name: fair.fair_name,
     printer: context.printerName,
     category: cardCategory(fair, context.processes),
+    cat: representativeCategory(fair).key,
     label: cardLabel(fair, context.today),
     benefit: benefitText(fair, context.processes),
     chips: chips.slice(0, CARD_CHIP_LIMIT),
