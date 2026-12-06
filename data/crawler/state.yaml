@@ -307,7 +307,17 @@
   content_chars: 219
   etag: null
   last_modified: Wed, 02 Dec 2026 07:30:52 GMT
-  last_fetched_at: 2026-12-05T20:23:33+09:00
+  last_fetched_at: 2026-12-07T00:18:00+09:00
+  fetch_status: ok
+  http_status: 200
+- url: https://choinoma.com/eventsupport/
+  printer_id: choinoma
+  content_hash: sha256:3ad51c48b314aea535414632b77ea8b1e3e440ebd3dc3f2ec127b3e1159e8f76
+  reviewed_hash: sha256:3ad51c48b314aea535414632b77ea8b1e3e440ebd3dc3f2ec127b3e1159e8f76
+  content_chars: 1085
+  etag: null
+  last_modified: Tue, 01 Sep 2026 08:32:44 GMT
+  last_fetched_at: 2026-12-07T00:18:00+09:00
   fetch_status: ok
   http_status: 200
 - url: https://www.chokotto.jp/
@@ -897,7 +907,17 @@
   content_chars: 173
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-05T20:23:33+09:00
+  last_fetched_at: 2026-12-07T00:17:00+09:00
+  fetch_status: ok
+  http_status: 200
+- url: https://comic.kanbi-comic.com/fair/c109-bookfair/
+  printer_id: kanbi
+  content_hash: sha256:3c9581c340a83f0b4c96c39788bfa7cfdae766a486f1f165b28ab41609f2fd2b
+  reviewed_hash: sha256:3c9581c340a83f0b4c96c39788bfa7cfdae766a486f1f165b28ab41609f2fd2b
+  content_chars: 1503
+  etag: null
+  last_modified: null
+  last_fetched_at: 2026-12-07T00:17:00+09:00
   fetch_status: ok
   http_status: 200
 - url: https://comic.kanbi-comic.com/fair/c109-fair/
@@ -907,7 +927,17 @@
   content_chars: 1169
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-05T20:23:33+09:00
+  last_fetched_at: 2026-12-07T00:17:00+09:00
+  fetch_status: ok
+  http_status: 200
+- url: https://comic.kanbi-comic.com/fair/c109-kaleido-book-fair/
+  printer_id: kanbi
+  content_hash: sha256:a7c7f0854738593f533792a85a003d9e1e63e816dee29f8331feaa8730e4fb9b
+  reviewed_hash: sha256:a7c7f0854738593f533792a85a003d9e1e63e816dee29f8331feaa8730e4fb9b
+  content_chars: 593
+  etag: null
+  last_modified: null
+  last_fetched_at: 2026-12-07T00:17:00+09:00
   fetch_status: ok
   http_status: 200
 - url: https://www.ko-sin.co.jp/syindex/

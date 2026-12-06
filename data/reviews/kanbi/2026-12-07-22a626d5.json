@@ -1,0 +1,38 @@
+{
+  "source_url": "https://comic.kanbi-comic.com/fair/c109-kaleido-book-fair/",
+  "printer_id": "kanbi",
+  "content_hash": "sha256:a7c7f0854738593f533792a85a003d9e1e63e816dee29f8331feaa8730e4fb9b",
+  "content_chars": 593,
+  "extractor": "manual",
+  "extracted_at": "2026-12-07T00:28:48+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "kanbi-kaleido-renewal-30off-2026",
+      "fair_name": "カレイドインキリニューアル30%OFFフェア",
+      "sources": [
+        "https://comic.kanbi-comic.com/fair/c109-kaleido-book-fair/",
+        "https://comic.kanbi-comic.com/fair/"
+      ],
+      "summary": "リニューアルしたカレイドインキの専用セットが、コミックマーケット109合わせ限定で30%OFFになる。",
+      "benefit_summary": "カレイドインキのセットが30%OFF（C109合わせ）",
+      "source_type": "official_fair",
+      "end_date": "2026-12-14",
+      "end_date_text": "12.14(月)朝8時（カレイド表紙スタンダード本）",
+      "end_date_precision": "day",
+      "deadline_type": "event",
+      "event_name": "コミックマーケット109",
+      "event_date": "2026-12-29",
+      "benefit_types": [
+        "discount"
+      ],
+      "discount_rate": 30,
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "コミックマーケット109（12/29〜31）合わせ限定、通常締切のみ。締切（各朝8時）：カレイドフルカラー本・カレイドフルカラー中トジ本は12/10、カレイド表紙スタンダード本は12/14。表紙の色校正が標準で付く。見積もりフォームのキャンペーン欄で割引を選ぶ。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-06 新規：フェア一覧に載ったページを運営者の判断で巡回先に追加。終了日は最後の締切（カレイド表紙スタンダード本の12/14）。"
+}

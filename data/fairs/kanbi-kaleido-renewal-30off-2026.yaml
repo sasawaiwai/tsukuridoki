@@ -1,0 +1,34 @@
+fair_id: kanbi-kaleido-renewal-30off-2026
+slug: kanbi-kaleido-renewal-30off-2026
+fair_name: カレイドインキリニューアル30%OFFフェア
+printer_id: kanbi
+category: dojinshi
+sources:
+  - https://comic.kanbi-comic.com/fair/c109-kaleido-book-fair/
+  - https://comic.kanbi-comic.com/fair/
+summary: リニューアルしたカレイドインキの専用セットが、コミックマーケット109合わせ限定で30%OFFになる。
+benefit_summary: カレイドインキのセットが30%OFF（C109合わせ）
+source_type: official_fair
+end_date: 2026-12-14
+end_date_text: 12.14(月)朝8時（カレイド表紙スタンダード本）
+end_date_precision: day
+deadline_type: event
+event_name: コミックマーケット109
+event_date: 2026-12-29
+benefit_types:
+  - discount
+discount_rate: 30
+specific_sets_only: true
+application_required: true
+conditions_text: |-
+  コミックマーケット109（12/29〜31）合わせ限定、通常締切のみ。
+  締切（各朝8時）：カレイドフルカラー本・カレイドフルカラー中トジ本は12/10、カレイド表紙スタンダード本は12/14。
+  表紙の色校正が標準で付く。
+  見積もりフォームのキャンペーン欄で割引を選ぶ。
+published_at: 2026-12-07
+discovered_at: 2026-12-07
+verified_at: 2026-12-07
+verification_status: verified
+history:
+  - date: 2026-12-07
+    type: published
