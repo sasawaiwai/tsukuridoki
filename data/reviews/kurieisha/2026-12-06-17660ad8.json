@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.kurieisha.co.jp/comicmarket_1/",
+  "printer_id": "kurieisha",
+  "content_hash": "sha256:6ec4a76ecbc8f1621e5424582661aee8bf11654f85aee023d28deb7ca5db68fb",
+  "content_chars": 2499,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:44:43+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 新規：コミックマーケット109の締切表（早割など各割引の締切日）。フェアのページではない。早割は登録済みの kurieisha-early-discount で扱う。"
+}

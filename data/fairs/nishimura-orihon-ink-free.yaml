@@ -1,0 +1,39 @@
+fair_id: nishimura-orihon-ink-free
+slug: nishimura-orihon-ink-free
+fair_name: 折本インク替え無料フェア
+printer_id: nishimura
+category: dojinshi
+sources:
+  - https://nishimura-p.jp/fair/
+summary: 締切を守って入稿すると、折本の本文インクを12色から無料で選べる。
+benefit_summary: 折本の本文インク替えが無料
+source_type: official_fair
+sizes:
+  - B5
+  - A5
+binding:
+  - saddle
+printing_methods:
+  - offset
+min_pages: 8
+max_pages: 32
+processes:
+  - spot_color_printing
+benefit_types:
+  - free_option
+free_options:
+  - 本文インクの色替え（12色から1色）
+specific_sets_only: true
+combinable: false
+conditions_text: |-
+  オフセットの折本（表紙と本文が同じ紙の中綴じ本）が対象。
+  サイズはB5・A5、本文8〜32P、特色単色刷り。
+  締切はイベント週の水曜日。
+  他の割引とは併用不可。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published

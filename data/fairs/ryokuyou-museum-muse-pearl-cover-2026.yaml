@@ -1,0 +1,49 @@
+fair_id: ryokuyou-museum-muse-pearl-cover-2026
+slug: ryokuyou-museum-muse-pearl-cover-2026
+fair_name: ミュージアムフェア：OKミューズパール表紙5%OFF
+printer_id: ryokuyou
+category: dojinshi
+sources:
+  - https://www.ryokuyou.co.jp/doujin/campaign/museum.html
+  - https://www.ryokuyou.co.jp/doujin/campaign
+summary: 特殊紙カラー表紙「OKミューズパール しろN 170kg」がオプション価格から5%OFF。
+benefit_summary: OKミューズパール表紙が5%OFF
+source_type: official_fair
+start_date: 2026-12-01
+start_date_text: 2026.12.1
+start_date_precision: day
+end_date: 2027-05-31
+end_date_text: 2027.5.31納品分
+end_date_precision: day
+sizes:
+  - B5
+  - A5
+  - B6
+  - bunko
+  - shinsho
+binding:
+  - perfect
+printing_methods:
+  - offset
+processes:
+  - special_paper
+benefit_types:
+  - discount
+discount_rate: 5
+specific_sets_only: true
+application_required: true
+conditions_text: |-
+  サイズはB5以下、無線とじ限定。
+  4色フルカラー（5色はオプション、裏面印刷なし）、加工なし。
+  背幅はB5が7mm・A5が30mmまで。
+  対象はカラーセット・小説本セット（カラー表紙のみ）・オールカラーセット。
+  〆切は4色が表紙+6営業日・5色が表紙+10営業日（早割〜通常〆切まで）。
+  寸足らず表紙・表2-3印刷との併用、背幅上限超えは別見積。
+  自己申告制（予約時に申請）。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published

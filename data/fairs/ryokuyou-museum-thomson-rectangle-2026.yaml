@@ -1,0 +1,40 @@
+fair_id: ryokuyou-museum-thomson-rectangle-2026
+slug: ryokuyou-museum-thomson-rectangle-2026
+fair_name: ミュージアムフェア：長方形トムソン加工
+printer_id: ryokuyou
+category: dojinshi
+sources:
+  - https://www.ryokuyou.co.jp/doujin/campaign/museum.html
+  - https://www.ryokuyou.co.jp/doujin/campaign
+summary: トムソン加工（型抜き）に、フェア限定の長方形（57mm×80mm）の型が登場。
+benefit_summary: フェア限定の長方形トムソン加工
+source_type: official_fair
+start_date: 2026-12-01
+start_date_text: 2026.12.1
+start_date_precision: day
+end_date: 2027-05-31
+end_date_text: 2027.5.31納品分
+end_date_precision: day
+printing_methods:
+  - offset
+processes:
+  - die_cut
+benefit_types:
+  - limited_product
+specific_sets_only: true
+application_required: true
+conditions_text: |-
+  サイズはA5以上（小説本セットはA5のみ）。
+  加工対象は基本表紙・基本口絵。
+  形状は長方形（57mm×80mm）の定型で、オリジナル型は別見積。
+  対象はカラーセット・色刷表紙セット・小説本セット・オールカラーセット。
+  〆切は表紙+6営業日。
+  料金は部数により異なる（公式の価格表で確認）。
+  自己申告制（予約時に申請）。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published

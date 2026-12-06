@@ -1,0 +1,15 @@
+{
+  "source_url": "https://otaclub.jp/",
+  "printer_id": "otaclub",
+  "content_hash": "sha256:ada701279c035bba6a94e6a7104d6da9c1abef6580401b2301c6170d2a21ac57",
+  "content_chars": 7546,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:47:55+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：トップページ。お知らせはサイトリニューアル・納期・価格改定などで、新しいフェアの告知は見当たらない。"
+}

@@ -1,0 +1,38 @@
+{
+  "source_url": "https://comic.kanbi-comic.com/fair/c109-bookfair/",
+  "printer_id": "kanbi",
+  "content_hash": "sha256:3c9581c340a83f0b4c96c39788bfa7cfdae766a486f1f165b28ab41609f2fd2b",
+  "content_chars": 1503,
+  "extractor": "manual",
+  "extracted_at": "2026-12-07T00:28:38+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "kanbi-c109-book-fair-2026",
+      "fair_name": "コミケ109合わせBOOK FAIR",
+      "sources": [
+        "https://comic.kanbi-comic.com/fair/c109-bookfair/",
+        "https://comic.kanbi-comic.com/fair/"
+      ],
+      "summary": "コミックマーケット109合わせの本を早く入稿するほど割引率が上がる（最大30%OFF）。2000部以下なら割引率がさらに10%上がる。",
+      "benefit_summary": "C109合わせの早割で最大40%OFF",
+      "source_type": "official_fair",
+      "end_date": "2026-12-16",
+      "end_date_text": "12.16(水)朝8時（通常締切。2000部以下は10%OFF）",
+      "end_date_precision": "day",
+      "deadline_type": "event",
+      "event_name": "コミックマーケット109",
+      "event_date": "2026-12-29",
+      "benefit_types": [
+        "discount"
+      ],
+      "discount_rate": 40,
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "対象はスタンダード本・フルカラー本・フルカラー中トジ本。締切（各朝8時）：12/9は30%OFF（2000部以下40%OFF）、12/11は20%OFF（同30%OFF）、12/14は10%OFF（同20%OFF）、12/16の通常締切は2000部以下のみ10%OFF。オンデマンドフルカラー中トジ本は通常締切のみで、2000部以下の割引は対象外。見積もりフォームのキャンペーン欄で割引を選ぶ。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-06 新規：フェア一覧に載ったページを運営者の判断で巡回先に追加。終了日は割引が受けられる最後の締切（2000部以下の通常締切）とした。"
+}

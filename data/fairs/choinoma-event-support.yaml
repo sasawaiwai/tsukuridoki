@@ -1,0 +1,32 @@
+fair_id: choinoma-event-support
+slug: choinoma-event-support
+fair_name: イベント支援
+printer_id: choinoma
+category: dojinshi
+sources:
+  - https://choinoma.com/eventsupport/
+summary: 支援対象のイベントに参加するサークルの冊子の注文で、しおり・名刺カード（冊子と同数）かポスター1枚のどれかが無料でもらえる。
+benefit_summary: 支援イベント参加でしおり等を無料プレゼント
+source_type: official_campaign
+timing_type: recurring
+submission_dates_text: 支援印刷所としてちょいのまが記載されているイベントごと
+benefit_types:
+  - novelty
+free_options:
+  - しおり（冊子と同数）
+  - 名刺・カード（冊子と同数）
+  - ポスター1枚（A3・B4・A4）
+application_required: true
+conditions_text: |-
+  各イベントの支援印刷所のページにちょいのまが記載されているイベントが対象。
+  特典はしおり（45×125mm・両面カラー）・名刺カード（91×55mm・両面カラー）・ポスター（A3・B4・A4・片面カラー）から1つ（紙はおまかせ）。
+  注文時の備考欄に対象イベント名と希望の特典を書く。
+  特典のデータは冊子と同じ手順で入稿。
+  冊子と同梱で届く（別の場所への発送は別途送料）。
+published_at: 2026-12-07
+discovered_at: 2026-12-07
+verified_at: 2026-12-07
+verification_status: verified
+history:
+  - date: 2026-12-07
+    type: published

@@ -1,0 +1,49 @@
+{
+  "source_url": "https://www.kurieisha.co.jp/b5bazaar/",
+  "printer_id": "kurieisha",
+  "content_hash": "sha256:157483e5538e4e03b98532687be82be004d2cdeed8e4bb27357383304263bf2b",
+  "content_chars": 1368,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:44:26+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "kurieisha-b5-tokuwari-2026",
+      "fair_name": "B5特割",
+      "sources": [
+        "https://www.kurieisha.co.jp/b5bazaar/",
+        "https://www.kurieisha.co.jp/"
+      ],
+      "summary": "対象のセット・パックをB5サイズで入稿すると、早割の締切はそのままで割引率が10%上乗せされる（最大50%OFF）。オフセット・オンデマンドとも対象。",
+      "benefit_summary": "B5の早割が10%上乗せ（最大50%OFF）",
+      "source_type": "official_fair",
+      "start_date": "2026-11-24",
+      "start_date_text": "2026年 11月24日(火)",
+      "start_date_precision": "day",
+      "end_date": "2027-01-25",
+      "end_date_text": "2027年 1月25日(月) 入稿分まで",
+      "end_date_precision": "day",
+      "sizes": [
+        "B5"
+      ],
+      "printing_methods": [
+        "offset",
+        "ondemand"
+      ],
+      "benefit_types": [
+        "discount"
+      ],
+      "discount_rate": 50,
+      "specific_sets_only": true,
+      "application_required": true,
+      "combinable": false,
+      "tags": [
+        "limited_time"
+      ],
+      "conditions_text": "対象はB5サイズのチンドンベリィパック・楽らくセット・プランナーズコース・オンデマンドセット・ふるすぺっくオンデマンドセット・闇のオンデマンドセット・焔のオンデマンドセット・アイスクリームオンデマンドセット。早割の各締切の割引率に10%上乗せ（40%→50%、5%→15%など）。発注後に申込フォームで申請（申請がないものは対象外）。ジャン割・スーパープリントでは使えない。他のフェア・キャンペーンとは併用不可。ビッグイベントの際は締切が変わる。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-06 新規：トップのお知らせ（11/16）とフェアのページで確認。"
+}

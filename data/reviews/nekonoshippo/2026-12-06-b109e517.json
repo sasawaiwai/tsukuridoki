@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.shippo.co.jp/neko/info/campaign/",
+  "printer_id": "nekonoshippo",
+  "content_hash": "sha256:19af3a2db15f2b592829ac5e14ede27892167253b5be86897f5c3d09a77f9d71",
+  "content_chars": 2073,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:46:02+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：キャンペーン・新商品の一覧。再版割（いつでも）は掲載が続いている。読書の秋・カレンダーは終了。"
+}

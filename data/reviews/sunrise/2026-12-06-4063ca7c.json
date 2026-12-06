@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.sunrisep.co.jp/event/40anniversary-1/",
+  "printer_id": "sunrise",
+  "content_hash": "sha256:b8c9fbe5415cec29db1f11bf9d2fa734089679372e1274747645e784c0687e2c",
+  "content_chars": 5263,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:51:23+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "ended"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：40周年特別企画の特集ページ。40%OFF（11/26）・蛍光プラスワン半額とおまかせセット（11月末）は終了。ほかはグッズ・見送りのまま。"
+}

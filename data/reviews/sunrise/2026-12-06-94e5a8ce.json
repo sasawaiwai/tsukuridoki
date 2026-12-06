@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.sunrisep.co.jp/event/?terms=ALL",
+  "printer_id": "sunrise",
+  "content_hash": "sha256:6db19cbd3a6df0ca2d15f4deb755b771e50e53edbfc2ca98cda8f3df7da7cad0",
+  "content_chars": 1140,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:51:11+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：フェア・企画の一覧。冬コミのポスタープレゼントは個別ページで確認。FUJIFILM共同企画（コミティア参加者向け）はグッズのみで対象外、ギガとく・超ギガ（不定期開催）は前回の判断のまま。"
+}

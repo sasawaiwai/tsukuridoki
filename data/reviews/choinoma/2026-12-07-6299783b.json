@@ -1,0 +1,36 @@
+{
+  "source_url": "https://choinoma.com/eventsupport/",
+  "printer_id": "choinoma",
+  "content_hash": "sha256:3ad51c48b314aea535414632b77ea8b1e3e440ebd3dc3f2ec127b3e1159e8f76",
+  "content_chars": 1085,
+  "extractor": "manual",
+  "extracted_at": "2026-12-07T00:28:27+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "choinoma-event-support",
+      "fair_name": "イベント支援",
+      "sources": [
+        "https://choinoma.com/eventsupport/"
+      ],
+      "summary": "支援対象のイベントに参加するサークルの冊子の注文で、しおり・名刺カード（冊子と同数）かポスター1枚のどれかが無料でもらえる。",
+      "benefit_summary": "支援イベント参加でしおり等を無料プレゼント",
+      "source_type": "official_campaign",
+      "timing_type": "recurring",
+      "submission_dates_text": "支援印刷所としてちょいのまが記載されているイベントごと",
+      "benefit_types": [
+        "novelty"
+      ],
+      "free_options": [
+        "しおり（冊子と同数）",
+        "名刺・カード（冊子と同数）",
+        "ポスター1枚（A3・B4・A4）"
+      ],
+      "application_required": true,
+      "conditions_text": "各イベントの支援印刷所のページにちょいのまが記載されているイベントが対象。特典はしおり（45×125mm・両面カラー）・名刺カード（91×55mm・両面カラー）・ポスター（A3・B4・A4・片面カラー）から1つ（紙はおまかせ）。注文時の備考欄に対象イベント名と希望の特典を書く。特典のデータは冊子と同じ手順で入稿。冊子と同梱で届く（別の場所への発送は別途送料）。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-06 新規：トップの案内から運営者の判断で巡回先に追加したページ。参加者向けの特典（掲載の決定どおり）。主催者向けの案内は対象外。対象イベントの一覧はリンク集（画像）のため本文では確認できない。"
+}

@@ -1,0 +1,15 @@
+{
+  "source_url": "https://comic.kanbi-comic.com/fair/",
+  "printer_id": "kanbi",
+  "content_hash": "sha256:ce97c49ecd70a34375a3dfca0841932adaf03cf4c220e2da6fe6d82ff38e8307",
+  "content_chars": 173,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:43:39+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：フェアの一覧。新しく「カレイドインキリニューアル30%OFFフェア」「コミケ109合わせBOOK FAIR」が載った（個別ページは巡回先にないため運営者が判断）。"
+}

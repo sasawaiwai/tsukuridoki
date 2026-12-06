@@ -1,0 +1,38 @@
+fair_id: comicmall-good-touch-pp-2027
+slug: comicmall-good-touch-pp-2027
+fair_name: イベント優待：最高の出会いにグータッチ!（HARU COMIC CITY 大阪 2027内 プチオンリー）
+printer_id: comicmall
+category: dojinshi
+sources:
+  - https://comicmall.jp/wiki.cgi?page=Events
+summary: 2027年3月7日のHARU COMIC CITY 大阪 2027内のプチオンリー「最高の出会いにグータッチ!」の参加者は、直接搬入でクリアPP・マットPP加工が無料になる。
+benefit_summary: 対象プチオンリー参加でPP加工無料
+source_type: official_campaign
+end_date: 2027-03-07
+end_date_text: 2027-3-7（HARU COMIC CITY 大阪 2027内開催）
+end_date_precision: day
+usable_until: 2027-03-01
+usable_until_text: 03/01(月)午前11時まで
+usable_until_precision: day
+deadline_type: event
+event_name: 最高の出会いにグータッチ!（HARU COMIC CITY 大阪 2027内 プチオンリー）
+event_date: 2027-03-07
+event_deadline: 2027-03-01
+benefit_types:
+  - free_process
+processes:
+  - pp
+  - matte_pp
+application_required: true
+conditions_text: |-
+  コメント欄に「【プチオンリー名】イベントPP優待利用」と書く。
+  会場への直接搬入、または自宅（03/06着）への納品で、締切は03/01(月)午前11時。
+  カバーにも利用可。
+  カバーのベルベットPP・トワイライトPPの締切も同じ。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published

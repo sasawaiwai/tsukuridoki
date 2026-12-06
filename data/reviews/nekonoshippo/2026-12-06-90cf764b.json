@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.shippo.co.jp/neko/schedule/event202610.shtml",
+  "printer_id": "nekonoshippo",
+  "content_hash": "sha256:de55aa6222f1b7769109be4f20b1ce637dae76af56f137e25a9b246d59a5e447",
+  "content_chars": 5860,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:46:21+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：イベントの締切スケジュールのページ（前回の判断のまま）。"
+}

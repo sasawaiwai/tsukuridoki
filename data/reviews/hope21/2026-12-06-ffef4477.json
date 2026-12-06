@@ -1,0 +1,31 @@
+{
+  "source_url": "https://hope21.jp/pr/ivent_shien/",
+  "printer_id": "hope21",
+  "content_hash": "sha256:7a0056c2a26b274f4f1834d8589987c1f53e9db9b971acabbaf493bcfa3063db",
+  "content_chars": 3510,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:43:06+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "hope21-event-support",
+      "fair_name": "イベント支援",
+      "sources": [
+        "https://hope21.jp/pr/ivent_shien/"
+      ],
+      "summary": "支援対象のオンリー・プチオンリーに参加するサークルの発注で、ポイント還元率が通常2%から10%になる。",
+      "benefit_summary": "支援イベント参加でポイント10%還元",
+      "source_type": "official_campaign",
+      "timing_type": "recurring",
+      "submission_dates_text": "支援対象のオンリー・プチオンリーごと",
+      "benefit_types": [
+        "points"
+      ],
+      "application_required": true,
+      "conditions_text": "支援対象イベントへの参加が条件（一覧は公式で確認。プチオンリーは親イベントの参加者全員が対象ではない）。\n見積もりNaviで「イベント支援」から参加イベントを選び、搬入先にオンリー名も書く。\n原則イベント当日納品（自宅送りは開催1週間前まで）。\n季節のセット・グッズ・超短納期お助け企画・締切後の入稿は対象外。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：内容に変更なし。変化は支援対象イベント一覧の更新。"
+}

@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.shippo.co.jp/neko/info/2026_book_autumn.shtml",
+  "printer_id": "nekonoshippo",
+  "content_hash": "sha256:6e907281ce2d901a3a4907dc853da69f18dd2dff2eed4fb01cb75b77b682e2ce",
+  "content_chars": 2000,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:45:50+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "other"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：読書の秋キャンペーンは終了の表示。"
+}

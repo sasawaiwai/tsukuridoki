@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.kurieisha.co.jp/",
+  "printer_id": "kurieisha",
+  "content_hash": "sha256:3ed9a44ac2a6b6520c5d06137364b18d03797364ae16ca0d49cba278078f8bff",
+  "content_chars": 463,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:44:11+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：トップページ（お知らせの一覧）。新しいB5特割・小口色付け無料フェアは個別ページで確認。"
+}

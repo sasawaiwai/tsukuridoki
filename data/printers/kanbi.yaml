@@ -7,7 +7,10 @@ official_url: https://comic.kanbi-comic.com/
 fair_index_url: https://comic.kanbi-comic.com/fair/
 follow_links: false
 # コミケ109合わせフェアまとめ（2026-11-10時点は内容が画像のみ）
+# 2026-12-06 フェア一覧に載った2件（カレイドインキリニューアル30%OFF・コミケ109合わせBOOK FAIR）を追加
 watch_urls:
+  - https://comic.kanbi-comic.com/fair/c109-kaleido-book-fair/
+  - https://comic.kanbi-comic.com/fair/c109-bookfair/
   - https://comic.kanbi-comic.com/fair/c109-fair/
 domains: [comic.kanbi-comic.com]
 # リンクはトップページ固定（運営方針）

@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:b90462c52b486754f8c1e4a1e72bd1dd13d4b0deb9ab5375a5f8326c422c8a40",
+  "content_chars": 2415,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:50:12+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：開催中のフェアの一覧。ミュージアムフェア（新規）・B5全面箔押し（新しい回）は個別ページで確認。"
+}

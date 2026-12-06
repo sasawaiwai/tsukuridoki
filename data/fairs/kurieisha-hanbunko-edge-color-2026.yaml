@@ -1,0 +1,46 @@
+fair_id: kurieisha-hanbunko-edge-color-2026
+slug: kurieisha-hanbunko-edge-color-2026
+fair_name: はんぶんこで小口色付けプレゼント
+printer_id: kurieisha
+category: dojinshi
+sources:
+  - https://www.kurieisha.co.jp/irotuke_campain/
+  - https://www.kurieisha.co.jp/
+summary: 一定額以上の同人誌の発注で、部数の半分ずつ違う2色で小口の色付け加工が無料になる（1色でも可）。
+benefit_summary: 小口色付け（2色はんぶんこ）が無料
+source_type: official_fair
+start_date: 2026-12-07
+start_date_text: 2026年12月7日(月)
+start_date_precision: day
+end_date: 2027-02-06
+end_date_text: 2027年2月6日(土) 入稿分まで
+end_date_precision: day
+printing_methods:
+  - offset
+  - ondemand
+benefit_types:
+  - free_process
+processes:
+  - edge_dyeing
+specific_sets_only: true
+application_required: true
+combinable: false
+minimum_order: オフセット5万円以上・オンデマンド3万円以上の支払い（税込）
+tags:
+  - limited_time
+conditions_text: |-
+  対象はチンドンベリィパック（全コース）・楽らくセット（支払い5万円以上）と、オンデマンドセット（支払い3万円以上）。
+  通常色・特別色の全26色から2色を選ぶ（1色でも可。50部以下のオンデマンドセットは1色のみ）。
+  偏光色・小口マーブル塗装は使えない。
+  半分ずつ以外の割合は指定できない。
+  納期は5営業日プラス（表示の締切より5日前に入稿）。
+  オプションの色付け加工は選ばず、備考欄に「はんぶんこ:1色目、2色目」と書く。
+  早割は併用可、ジャン割・スーパープリント・他のフェアやキャンペーンとは併用不可。
+  糸しおり・フランス表紙・折り込みポスター・袋とじ加工とも併用不可。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published
