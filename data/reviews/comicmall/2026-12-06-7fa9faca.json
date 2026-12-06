@@ -1,0 +1,43 @@
+{
+  "source_url": "https://comicmall.jp/wiki.cgi?page=cppmpp%2Dakifuyu%2Dfair",
+  "printer_id": "comicmall",
+  "content_hash": "sha256:a6cadf545ce074cd28b95db24c4c0b43af27e5eb31578ca9c78332d1bc1c8743",
+  "content_chars": 1300,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:42:00+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "comicmall-autumn-winter-pp-free-2026",
+      "fair_name": "2026・2027秋冬PP加工無料フェア",
+      "sources": [
+        "https://comicmall.jp/wiki.cgi?page=cppmpp%2Dakifuyu%2Dfair",
+        "https://comicmall.jp/wiki.cgi?page=fair"
+      ],
+      "summary": "秋冬の期間中、基本セットの表紙・カバー・オプション表紙用紙のクリアPP・マットPP加工が無料になる。",
+      "benefit_summary": "クリアPP・マットPP加工が無料",
+      "source_type": "official_fair",
+      "start_date": "2026-09-23",
+      "start_date_text": "2026年9月23日(火祝)",
+      "start_date_precision": "day",
+      "end_date": "2027-03-22",
+      "end_date_text": "2027年3月22日(月・祝振替)まで",
+      "end_date_precision": "day",
+      "benefit_types": [
+        "free_process"
+      ],
+      "processes": [
+        "pp",
+        "matte_pp"
+      ],
+      "application_required": true,
+      "conditions_text": "発注時にPPを選び、備考欄に【秋冬PP加工無料フェア】と書く。\n対象は基本セットのPP加工可能な表紙用紙、カバー（コート・マシュマロ・しこくてんれい白・サーブル）、オプション表紙用紙。\n平日午前11時までの入稿で翌週の同じ曜日に納品（祝日・年末年始の納期は公式で確認）。\n終了日は公式の表記（2027月22日）に月の記載がないが、2027年3月23日から春夏PP加工無料フェアが始まるため、3月22日（春分の日の振替休日）までと判断。"
+    }
+  ],
+  "issues": [
+    "no_end_date",
+    "conditions_unclear"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：内容に変更なし（終了日の原文は月が抜けたまま）。変化は祝日・年末年始の入稿案内の更新。"
+}

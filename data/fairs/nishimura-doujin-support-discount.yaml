@@ -1,0 +1,25 @@
+fair_id: nishimura-doujin-support-discount
+slug: nishimura-doujin-support-discount
+fair_name: 同人誌応援割引
+printer_id: nishimura
+category: dojinshi
+sources:
+  - https://nishimura-p.jp/fair/
+summary: 締切までに入稿すると本文の印刷代が10%オフになる。表紙だけ割と併用できる。
+benefit_summary: 締切を守れば本文10%オフ
+source_type: official_fair
+benefit_types:
+  - discount
+discount_rate: 10
+combinable: true
+conditions_text: |-
+  本文の締切は公式の締切表で確認。
+  表紙だけ割と併用可。
+  締切を過ぎても本文の割増はない。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published

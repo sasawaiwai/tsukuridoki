@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www2.popls.co.jp/pop/fair/index.html",
+  "printer_id": "popls",
+  "content_hash": "sha256:8ada31d8817321fce8282bdb2b6caa2bc4009081b5c3326aaf54cf67f1e4ec53",
+  "content_chars": 148,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:49:01+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：フェア一覧（12月〜3月の開催表）。VALENTINE ROSE FES 2027の早割・ミニ本第3回を個別ページで確認。B5本フェア（12/1〜12/12）は登録済み。"
+}

@@ -1,0 +1,45 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign/starhaku.html",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:5ef4ac206ad63bbc5c294d0022157e776c74b96d31d29d472838143ea0787827",
+  "content_chars": 5347,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:50:39+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "ryokuyou-star-foil-2026",
+      "fair_name": "星降る夜の箔押しフェア",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/starhaku.html",
+        "https://www.ryokuyou.co.jp/doujin/campaign"
+      ],
+      "summary": "星空のようにきらめく期間限定のホログラム箔（ステラゴールド・ティンクルゴールド・ステラシルバー）をフェア価格で使える。",
+      "benefit_summary": "限定のホログラム箔をフェア価格で",
+      "source_type": "official_fair",
+      "start_date": "2026-10-01",
+      "start_date_text": "2026年10月1日納品分から",
+      "start_date_precision": "day",
+      "end_date": "2027-08-31",
+      "end_date_text": "2027年8月31日納品分まで",
+      "end_date_precision": "day",
+      "printing_methods": [
+        "offset"
+      ],
+      "processes": [
+        "foil"
+      ],
+      "benefit_types": [
+        "limited_product"
+      ],
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "ステラゴールド・ティンクルゴールドは限定生産のため、なくなり次第終了。\n対象はカラーセット・色刷表紙セット・小説本セット・オールカラーセット。\n〆切は表紙+6営業日、〆切の3営業日前までに予約。\n高精細箔は別途見積。\n料金は面積により異なる（公式の価格表で確認）。\n自己申告制（予約時に申請）。\n終了日は個別ページの表記（2027年8月31日納品分まで）に合わせた。公式の開催中フェア一覧では「2027年2月28日納品分まで」となっており、食い違っている。"
+    }
+  ],
+  "issues": [
+    "conditions_unclear"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：内容に変更なし（個別ページは2027.8.31納品分まで）。条件の最後の文の改行位置だけが自動の文区切りと違うため、訂正（--correct）として整える。"
+}

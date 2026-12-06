@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.shippo.co.jp/neko/",
+  "printer_id": "nekonoshippo",
+  "content_hash": "sha256:44a267d1d11e1c27323f04b54cf6e36548a7df28e54ea4c2a77906377ed6d6ff",
+  "content_chars": 4250,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:45:43+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：トップページ。お知らせは締切表の公開などで、新しいフェアの告知は見当たらない。"
+}

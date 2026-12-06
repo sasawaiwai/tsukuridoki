@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.pico-net.com/doujinshi/service/doujin_print/original_embossing.html",
+  "printer_id": "pico",
+  "content_hash": "sha256:912644c43da170daa61b0cdaeb202400f089ae5e23d9681af311be30a8729306",
+  "content_chars": 10192,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:48:28+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：通常の商品・オプションのページ。期間・特典の記載なし（前回の判断のまま）。"
+}

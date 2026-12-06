@@ -1,0 +1,39 @@
+fair_id: comicmall-elysian47-pp-2027
+slug: comicmall-elysian47-pp-2027
+fair_name: イベント優待：Elysian47
+printer_id: comicmall
+category: dojinshi
+sources:
+  - https://comicmall.jp/wiki.cgi?page=Events
+summary: 2027年1月10日の同人誌即売会「Elysian47」（札幌）の参加者は、宅配搬入でクリアPP・マットPP加工が無料になる。
+benefit_summary: 対象イベント参加でPP加工無料
+source_type: official_campaign
+end_date: 2027-01-10
+end_date_text: 2027年1月10日(日)開催
+end_date_precision: day
+usable_until: 2027-01-04
+usable_until_text: 01/04(月)午前11時まで
+usable_until_precision: day
+deadline_type: event
+event_name: Elysian47
+event_date: 2027-01-10
+event_deadline: 2027-01-04
+benefit_types:
+  - free_process
+processes:
+  - pp
+  - matte_pp
+application_required: true
+conditions_text: |-
+  コメント欄に「【Elysian47】イベントPP優待利用」と書く。
+  宅配搬入（1/9着）で、締切は01/04(月)午前11時（自宅配送も同じ締切）。
+  カバーにも利用可。
+  カバーのベルベットPP・トワイライトPPの締切も同じ。
+  表紙の紙替えオプションを希望する場合は2026年12/23(水)までに仮受付が必要。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published

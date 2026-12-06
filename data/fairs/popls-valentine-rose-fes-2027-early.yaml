@@ -1,0 +1,37 @@
+fair_id: popls-valentine-rose-fes-2027-early
+slug: popls-valentine-rose-fes-2027-early
+fair_name: 「VALENTINE ROSE FES 2027」向け早割20%OFF
+printer_id: popls
+category: dojinshi
+sources:
+  - https://www2.popls.co.jp/pop/shinchaku/s261202.html
+  - https://www2.popls.co.jp/pop/fair/index.html
+summary: VALENTINE ROSE FES 2027に全冊を搬入する本のセットの基本料金が20%引きになるイベント合わせの早割。
+benefit_summary: イベント搬入の本が基本料金20%OFF
+source_type: official_news
+start_date: 2027-01-28
+start_date_text: 2027年1月28日~1月30日正午の期間のご入稿
+start_date_precision: day
+end_date: 2027-01-30
+end_date_text: 2027年1月28日~1月30日正午の期間のご入稿
+end_date_precision: day
+deadline_type: event
+event_name: VALENTINE ROSE FES 2027
+event_date: 2027-02-21
+benefit_types:
+  - discount
+discount_rate: 20
+event_delivery_only: true
+conditions_text: |-
+  全冊を「VALENTINE ROSE FES 2027」に搬入する本のセットが対象（書店・自宅への分納不可）。
+  全ての原稿を同時に入稿する（紙原稿が混ざる場合は先に到着させる）。
+  スタンプ値引き・再版値引きとは併用不可（再版は20%引きが優先）。
+  オプションの利用・他のフェアとの併用は可。
+  締切表は公式で確認。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published

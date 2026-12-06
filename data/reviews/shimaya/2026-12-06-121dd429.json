@@ -1,0 +1,50 @@
+{
+  "source_url": "https://www.shimaya.net/fair/twilight_glow/",
+  "printer_id": "shimaya",
+  "content_hash": "sha256:91a9e076539300c2ebcbcb09c3e401595b24dc586a11a0189ca36490248be49a",
+  "content_chars": 5465,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:51:04+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "shimaya-twilight-glow-2026",
+      "fair_name": "トワイライトグロウフェア",
+      "sources": [
+        "https://www.shimaya.net/fair/twilight_glow/"
+      ],
+      "summary": "見る角度で色が変わる偏光ペーパー3種（メランコリー・アルカナ・ユーフォリア）を表紙に使えるフェア。ピュアホワイトの白おさえと組み合わせ、絵をくっきり見せることもできる。",
+      "benefit_summary": "偏光ペーパーの表紙（白おさえ印刷も可）",
+      "source_type": "official_fair",
+      "start_date": "2026-03-18",
+      "start_date_text": "2026年3月18日受付分から",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_text": "在庫がなくなり次第終了",
+      "end_date_precision": "unknown",
+      "sizes": [
+        "B5",
+        "A5",
+        "B6",
+        "shinsho",
+        "bunko"
+      ],
+      "printing_methods": [
+        "ondemand"
+      ],
+      "processes": [
+        "special_paper",
+        "pp",
+        "spot_color_printing"
+      ],
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "オンデ表紙セット・特殊紙フルカラーセット オンデマンドver・文芸オンデセット・十人十色セットなど、オンデマンド表紙の対象セットのみ（各プレミアムも対象）。表紙はオンデマンドフルカラー（ピュアホワイトの白おさえ付きも可）。白おさえと特色印刷の併用、表2・3印刷は不可。透明印刷（マットPPのみ）・箔押し（特殊箔は要相談）は併用可。クリアPP加工が必須（マットPPへの変更は別料金）。料金は部数・仕様により異なる（公式の料金表で確認）。締切は表紙の締切の7営業日前、特急入稿は不可。注文時に表紙オプションで「トワイライトグロウフェア」を選択。前入金制、表紙のみの納品は不可。在庫がなくなり次第終了。"
+    }
+  ],
+  "issues": [
+    "no_end_date"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 更新：偏光ペーパーに「ユーフォリア」が追加され3種に。使えるオプション（透明印刷・箔押し）と、併用できない組み合わせ（白おさえと特色印刷）の記載を反映。"
+}

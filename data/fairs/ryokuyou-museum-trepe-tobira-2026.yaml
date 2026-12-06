@@ -1,0 +1,38 @@
+fair_id: ryokuyou-museum-trepe-tobira-2026
+slug: ryokuyou-museum-trepe-tobira-2026
+fair_name: ミュージアムフェア：トレペ×1色刷扉5%OFF
+printer_id: ryokuyou
+category: dojinshi
+sources:
+  - https://www.ryokuyou.co.jp/doujin/campaign/museum.html
+  - https://www.ryokuyou.co.jp/doujin/campaign
+summary: トレーシングペーパーに1色刷りした扉（巻頭または巻末）が、オプション価格から5%OFF。
+benefit_summary: トレペの1色刷扉が5%OFF
+source_type: official_fair
+start_date: 2026-12-01
+start_date_text: 2026.12.1
+start_date_precision: day
+end_date: 2027-05-31
+end_date_text: 2027.5.31納品分
+end_date_precision: day
+printing_methods:
+  - offset
+benefit_types:
+  - discount
+discount_rate: 5
+specific_sets_only: true
+application_required: true
+conditions_text: |-
+  用紙はクラシコトレーシング-FS ホワイト 52kg、高精細オフセットで緑陽社基本36色から片面1色。
+  挟み込みは巻頭または巻末限定。
+  部数は30〜5,000部（それ以上は別見積）。
+  〆切は本文〆切の5営業日前。
+  対象はカラーセット・色刷表紙セット・小説本セット・オールカラーセット・ふんわりモンテシオンセット・プレミアム箔押し×トポラスFセット。
+  自己申告制（予約時に申請）。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published

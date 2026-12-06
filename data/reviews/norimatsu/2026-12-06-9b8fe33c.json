@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.print-norimatsu.com/",
+  "printer_id": "norimatsu",
+  "content_hash": "sha256:45c290c0a84e58096ee52337e69f9343465ce19296e71afd3fea00b22bbf3061",
+  "content_chars": 2800,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:47:30+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：トップページ（商品メニュー）。前回の判断のまま（フェア0件）。"
+}

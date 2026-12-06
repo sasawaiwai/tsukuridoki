@@ -1,0 +1,15 @@
+{
+  "source_url": "https://booknext.ink/",
+  "printer_id": "booknext",
+  "content_hash": "sha256:fd50170b12c053ce8bb1a61ad5ed84843b15baca69cd7030853fa4a8875fbc25",
+  "content_chars": 2333,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:41:38+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：トップ・一覧ページ。新しいフェアの告知は見当たらない（前回の判断のまま）。"
+}

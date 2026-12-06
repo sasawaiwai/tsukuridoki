@@ -1,0 +1,38 @@
+fair_id: comicmall-movies-paradise-pp-2027
+slug: comicmall-movies-paradise-pp-2027
+fair_name: イベント優待：Movies Paradise
+printer_id: comicmall
+category: dojinshi
+sources:
+  - https://comicmall.jp/wiki.cgi?page=Events
+summary: 2027年2月20日のイベント「Movies Paradise」の参加者は、宅配搬入でクリアPP・マットPP加工が無料になる。
+benefit_summary: 対象イベント参加でPP加工無料
+source_type: official_campaign
+end_date: 2027-02-20
+end_date_text: 2027/02/20(土)開催
+end_date_precision: day
+usable_until: 2027-02-15
+usable_until_text: 02/15(月)午前11時まで
+usable_until_precision: day
+deadline_type: event
+event_name: Movies Paradise
+event_date: 2027-02-20
+event_deadline: 2027-02-15
+benefit_types:
+  - free_process
+processes:
+  - pp
+  - matte_pp
+application_required: true
+conditions_text: |-
+  コメント欄に「【Movies Paradise】イベントPP優待利用」と書く。
+  宅配搬入（到着は02/19）で、クリアPP・マットPPの締切は02/15(月)午前11時（通常入稿は02/16、カバーのベルベットPP・トワイライトPPは02/12）。
+  カバーにも利用可。
+  搬入要綱と搬入票の添付が必要。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published

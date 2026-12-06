@@ -1,0 +1,15 @@
+{
+  "source_url": "https://hope21.jp/pr/2026oct-artasobi/",
+  "printer_id": "hope21",
+  "content_hash": "sha256:a1710de6eac888be661a1bd30da6b6cd4021fb9793c6269b2d8c47ceae2dabb0",
+  "content_chars": 2089,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:42:57+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：アート遊び紙のオプション紹介（冬デザイン・特色の色が追加）。フェアではない（前回の判断のまま）。"
+}

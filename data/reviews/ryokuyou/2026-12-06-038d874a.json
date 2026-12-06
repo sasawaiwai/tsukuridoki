@@ -1,0 +1,51 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign/hotstamp_big.html",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:0fd7c58d7dda68e08782bd060011aa20d22406057ad08a6199de927791d8471d",
+  "content_chars": 4826,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:50:25+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "ryokuyou-hotstamp-big-2026-12",
+      "fair_name": "全面箔押しフェア",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/hotstamp_big.html",
+        "https://www.ryokuyou.co.jp/doujin/campaign"
+      ],
+      "summary": "B5全面（495cm²以内）に高精細箔押しができるオプションを、フェア限定価格で提供。",
+      "benefit_summary": "B5全面の高精細箔押しをフェア限定価格で",
+      "source_type": "official_fair",
+      "start_date": "2026-12-01",
+      "start_date_text": "2026.12.1",
+      "start_date_precision": "day",
+      "end_date": "2027-09-30",
+      "end_date_text": "2027.9.30納品分",
+      "end_date_precision": "day",
+      "sizes": [
+        "B5",
+        "A5",
+        "B6",
+        "bunko",
+        "shinsho"
+      ],
+      "min_quantity": 30,
+      "max_quantity": 3000,
+      "printing_methods": [
+        "offset"
+      ],
+      "processes": [
+        "foil"
+      ],
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "箔押しサイズは495cm²以内。表紙用紙はハイマッキンレーポスト200kg＋クリアPPまたはマットPP限定（ジュエリーはマットPP限定）。対象はカラーセット・小説本セット（カラー表紙のみ）・オールカラーセット。〆切は表紙〆切の10営業日前。料金は箔の種類・部数により異なる（公式の価格表で確認）。自己申告制（予約時に申請）。"
+    }
+  ],
+  "issues": [
+    "other"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 新しい回：前の回（2026/1/1〜10/31納品分）の終了後に、同じページが新しい期間（2026.12.1〜2027.9.30納品分）に書き換わったため新しいfair_idで登録。内容・条件は前の回と同じ。series_idは運営者が判断。"
+}

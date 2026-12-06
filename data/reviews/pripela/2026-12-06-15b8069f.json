@@ -1,0 +1,15 @@
+{
+  "source_url": "https://pripela.com/",
+  "printer_id": "pripela",
+  "content_hash": "sha256:7573d7435443a11d363a2b7537d1ecdd71bcf1c6b3fd570e5fdccc3fe45e5ccc",
+  "content_chars": 4457,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:50:05+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：トップページ。お知らせは用紙の追加のみで、新しいフェアの告知は見当たらない。"
+}

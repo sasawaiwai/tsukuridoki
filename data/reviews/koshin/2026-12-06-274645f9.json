@@ -1,0 +1,16 @@
+{
+  "source_url": "https://www.ko-sin.co.jp/syindex/info/",
+  "printer_id": "koshin",
+  "content_hash": "sha256:71575fb85b8cafcaf9fcc36616614a02cfd792f27f444ab65d4f5b3141a9b5b1",
+  "content_chars": 322,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:44:02+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair",
+    "ended"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：お知らせの一覧。料金改定・休暇・締切の案内のみで、キャンペーンの告知なし。"
+}

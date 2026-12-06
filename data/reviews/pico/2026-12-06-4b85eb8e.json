@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.pico-net.com/doujinshi/service/setoption/cover/004.html",
+  "printer_id": "pico",
+  "content_hash": "sha256:23f16be0e8c8850956aa35c04613a6763d9f3bb61b2765f024f99a5b231368d5",
+  "content_chars": 6476,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:48:40+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：通常の商品・オプションのページ。期間・特典の記載なし（前回の判断のまま）。"
+}

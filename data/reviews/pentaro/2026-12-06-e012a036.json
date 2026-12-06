@@ -1,0 +1,15 @@
+{
+  "source_url": "https://pentaro.jp/",
+  "printer_id": "pentaro",
+  "content_hash": "sha256:6c04e61d3764171eefdac36b2a1f4d64e4aafae174004c60934eda4fc8c3b4b1",
+  "content_chars": 5055,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:48:01+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：トップページ。新しいフェアの告知は見当たらない（前回の判断のまま）。"
+}

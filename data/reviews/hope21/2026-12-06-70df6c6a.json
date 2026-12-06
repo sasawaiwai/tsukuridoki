@@ -1,0 +1,15 @@
+{
+  "source_url": "https://hope21.jp/pr/",
+  "printer_id": "hope21",
+  "content_hash": "sha256:bbaa77a9691f5d408c263ad557b4a56be9070a789711569f5a534b12f03eede7",
+  "content_chars": 468,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:42:39+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：キャンペーンの一覧ページ。冬のキャンペーン2026が載った（個別ページで確認）。"
+}

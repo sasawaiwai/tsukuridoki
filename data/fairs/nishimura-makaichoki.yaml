@@ -1,0 +1,26 @@
+fair_id: nishimura-makaichoki
+slug: nishimura-makaichoki
+fair_name: まかいちょきフェア
+printer_id: nishimura
+category: dojinshi
+sources:
+  - https://nishimura-p.jp/fair/
+summary: 書店合わせの新刊で、発送日を印刷所に任せると印刷代が30%割引になる。
+benefit_summary: 納期を任せると30%割引（書店合わせ）
+source_type: official_fair
+timing_type: ongoing
+benefit_types:
+  - discount
+discount_rate: 30
+conditions_text: |-
+  書店合わせの新刊が対象。
+  発送日は印刷所の判断（見積り・入稿時の納品日を参考に案内される）。
+  見積り時に希望の入稿日を書く。
+  取り寄せ紙・特殊加工・特殊装丁・繁忙期は納期が延びる場合がある。
+published_at: 2026-12-06
+discovered_at: 2026-12-06
+verified_at: 2026-12-06
+verification_status: verified
+history:
+  - date: 2026-12-06
+    type: published

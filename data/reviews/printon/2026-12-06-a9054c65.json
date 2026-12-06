@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.print-on.jp/doujin/doujin_index.htm",
+  "printer_id": "printon",
+  "content_hash": "sha256:650985e8569c6c9931cce9bd652af9c2b922b8d8cbe8575e3de6ecf851ee363b",
+  "content_chars": 13577,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:49:47+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：同人誌トップ。お知らせは新セット・グッズ割引率の改定などで、新しいフェアの告知は見当たらない。"
+}

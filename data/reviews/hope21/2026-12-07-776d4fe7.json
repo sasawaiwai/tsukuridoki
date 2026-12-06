@@ -1,0 +1,49 @@
+{
+  "source_url": "https://hope21.jp/pr/2026dec-cp/",
+  "printer_id": "hope21",
+  "content_hash": "sha256:02f2ad9ce473594ee66e47bd2815f55b562186c550749e8a25c6eec1699b17c9",
+  "content_chars": 1154,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:42:45+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "hope21-winter-campaign-2026",
+      "fair_name": "寒さも吹き飛ぶHOTでお得な冬のキャンペーン2026：注目イベント日の早割・早得アップ",
+      "sources": [
+        "https://hope21.jp/pr/2026dec-cp/",
+        "https://hope21.jp/pr/hayawari-event/"
+      ],
+      "summary": "冬の注目イベント日（12/13〜2027/2/21の6日）を納品日にすると、セット早割が最大30%OFF、早得が最大50%ポイント還元にアップする。自宅・書店送りでも使える。",
+      "benefit_summary": "注目イベント日なら早割最大30%OFF",
+      "source_type": "official_campaign",
+      "start_date": null,
+      "start_date_text": "記載なし",
+      "start_date_precision": "unknown",
+      "end_date": "2027-02-21",
+      "end_date_text": "注目イベント日 2/21 VALENTINE ROSE FES 2027 まで（納品日）",
+      "end_date_precision": "day",
+      "printing_methods": [
+        "offset",
+        "ondemand"
+      ],
+      "benefit_types": [
+        "discount",
+        "points"
+      ],
+      "discount_rate": 30,
+      "specific_sets_only": true,
+      "application_required": true,
+      "tags": [
+        "seasonal",
+        "limited_time"
+      ],
+      "conditions_text": "注目イベント日（納品日）：12/13 東京コミティア158・12/20 DOZEN ROSE FES 2026・12/29〜31 コミックマーケット109・1/10 SUPER COMIC CITY 関西 2027・1/17 こみっく★トレジャー49・2/21 VALENTINE ROSE FES 2027。イベントに参加しなくても、同じ納品希望日なら自宅・書店送りでも可。5日前の入稿で早割30%OFF、10日前の入稿で早得50%ポイント還元（ポケット+・スイッチ・ATOM系・スロット・フライト系・季節のセットなどの「セット早割」の対象セット）。見積もりNaviで納品希望日を入れて「早割」か「早得」を選ぶ。同じ注目イベント日合わせで、のせのせキャンペーンの「黄金ブロック」も使える（詳細は公式で確認）。冬限定の季節のセット「冬灯!ウインターセット」・アート遊び紙の冬デザインもあり。"
+    }
+  ],
+  "issues": [
+    "other"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 新規：冬のキャンペーンページと早割・早得のページで確認（運営者決定：詳細ページを読んでから登録）。開始日の記載はなく、終了は最後の注目イベント日（納品日）。黄金ブロックの中身は登録済みののせのせ各フェアで扱う。"
+}

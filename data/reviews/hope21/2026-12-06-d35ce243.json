@@ -1,0 +1,15 @@
+{
+  "source_url": "https://hope21.jp/pr/otasuke_choutan/",
+  "printer_id": "hope21",
+  "content_hash": "sha256:d467e681d0028d7210e66671ee44f61faf4c65e183fbe212407d4292332bef7f",
+  "content_chars": 7223,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:43:13+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：割増料金で締切を延ばす企画で、割引・特典ではない（前回の判断のまま）。対象イベントの表が更新。"
+}

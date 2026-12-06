@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.pico-net.com/doujinshi/event/",
+  "printer_id": "pico",
+  "content_hash": "sha256:8872c0d9f917ff7b0ad0bcfc4d557113116b220cb8cb80984879bde41c3766ee",
+  "content_chars": 5034,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:48:15+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：支援中イベントの一覧（2027年1月〜5月の6件）。特典の内容は各イベントの個別ページにあり、巡回先にないため運営者が判断。"
+}

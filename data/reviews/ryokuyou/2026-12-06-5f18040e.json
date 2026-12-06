@@ -1,0 +1,150 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign/sweetdiner.html",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:975a37227e7c4f3877a855b897b79f5e4cc1a83ea543444bac23d3dec123edc8",
+  "content_chars": 21326,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:50:46+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "ryokuyou-sweetdiner-endpaper-2026",
+      "fair_name": "スイートダイナーフェア：ギンガムチェックトレペ遊び紙・レトロポップ遊び紙",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/sweetdiner.html"
+      ],
+      "summary": "期間限定のギンガムチェックトレペ（あかいろ・みずいろ）と、レトロポップな特殊紙7種の遊び紙を使える。",
+      "benefit_summary": "ギンガムチェックトレペなどの限定遊び紙",
+      "source_type": "official_fair",
+      "start_date": "2026-10-01",
+      "start_date_text": "2026年10月1日納品分から",
+      "start_date_precision": "day",
+      "end_date": "2027-04-30",
+      "end_date_text": "2027年4月30日納品分まで",
+      "end_date_precision": "day",
+      "sizes": [
+        "B5",
+        "A5",
+        "B6",
+        "bunko",
+        "shinsho"
+      ],
+      "printing_methods": [
+        "offset"
+      ],
+      "processes": [
+        "endpaper"
+      ],
+      "benefit_types": [
+        "limited_product"
+      ],
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "パラダイス ブルーは数量限定（B5以下1,500部まで、予約先着順）。\nレトロポップ遊び紙は予約完了後のキャンセル・部数変更は原則不可。\n前倒しなし（早割〜通常〆切まで）。\n〆切日の3営業日前までに予約（在庫の都合で予約なし・即日発注は断られる場合あり）。\n対象はカラーセット・色刷表紙セット・小説本セット・オールカラーセット・デジタルオールカラーセット・デジタル小説本セット・デジタルミックスセット・ふんわりモンテシオンセット・プレミアム箔押し×トポラスFセット・デジタルブラックセット。\n前後に挟む場合は2倍の料金。\n料金はコース・部数により異なる（公式の価格表で確認）。\n自己申告制（予約時に申請）。"
+    },
+    {
+      "fair_id": "ryokuyou-sweetdiner-nostalgie-cover-2026",
+      "fair_name": "スイートダイナーフェア：ノスタルジー表紙5%OFF",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/sweetdiner.html"
+      ],
+      "summary": "偏光・ホログラム表紙「ノスタルジー メランコリー」が、オプション価格から5%OFF。",
+      "benefit_summary": "ノスタルジー表紙5%OFF",
+      "source_type": "official_fair",
+      "start_date": "2026-10-01",
+      "start_date_text": "2026年10月1日納品分から",
+      "start_date_precision": "day",
+      "end_date": "2027-04-30",
+      "end_date_text": "2027年4月30日納品分まで",
+      "end_date_precision": "day",
+      "sizes": [
+        "B5",
+        "A5"
+      ],
+      "binding": [
+        "perfect"
+      ],
+      "printing_methods": [
+        "offset"
+      ],
+      "processes": [
+        "special_paper"
+      ],
+      "benefit_types": [
+        "discount"
+      ],
+      "discount_rate": 5,
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "4色フルカラー＋白止め（AMカラー限定、表2-3印刷不可）、クリアPPまたはマットPP。\n背幅はA5 30mm・B5 7mmまで（超える場合は別途見積）。\n対象はカラーセット・小説本セット（カラー表紙のみ）・オールカラーセット。\n〆切は表紙+6営業日。\n自己申告制（予約時に申請）。"
+    },
+    {
+      "fair_id": "ryokuyou-sweetdiner-foil-2026",
+      "fair_name": "スイートダイナーフェア：レトロポップ箔押し",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/sweetdiner.html"
+      ],
+      "summary": "期間限定のカラー箔4色（シルキーアイスグリーン・ビアゴールド・チェリーピンク・フレッシュウォーター）をフェア価格で使える。",
+      "benefit_summary": "限定のカラー箔4色をフェア価格で",
+      "source_type": "official_fair",
+      "start_date": "2026-10-01",
+      "start_date_text": "2026年10月1日納品分から",
+      "start_date_precision": "day",
+      "end_date": "2027-04-30",
+      "end_date_text": "2027年4月30日納品分まで",
+      "end_date_precision": "day",
+      "printing_methods": [
+        "offset"
+      ],
+      "processes": [
+        "foil"
+      ],
+      "benefit_types": [
+        "limited_product"
+      ],
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "対象はカラーセット・色刷表紙セット・小説本セット・オールカラーセット。\n〆切は表紙+6営業日、〆切の3営業日前までに予約。\n高精細箔は別途見積。\n料金は面積により異なる（公式の価格表で確認）。\n自己申告制（予約時に申請）。"
+    },
+    {
+      "fair_id": "ryokuyou-sweetdiner-candy-coat-2026",
+      "fair_name": "スイートダイナーフェア：カラーキャンディーコート5%OFF",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/sweetdiner.html"
+      ],
+      "summary": "カラー表紙に加工するカラーキャンディーコート（4色）が、オプション価格から5%OFF。",
+      "benefit_summary": "カラーキャンディーコート5%OFF",
+      "source_type": "official_fair",
+      "start_date": "2026-10-01",
+      "start_date_text": "2026年10月1日納品分から",
+      "start_date_precision": "day",
+      "end_date": "2027-04-30",
+      "end_date_text": "2027年4月30日納品分まで",
+      "end_date_precision": "day",
+      "sizes": [
+        "B5",
+        "A5",
+        "B6",
+        "bunko",
+        "shinsho"
+      ],
+      "printing_methods": [
+        "offset"
+      ],
+      "benefit_types": [
+        "discount"
+      ],
+      "discount_rate": 5,
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "加工対象はカラー表紙（ハイマッキンレーポスト200kg・マットPP貼限定）。\n対象はカラーセット・小説本セット（カラー表紙）・オールカラーセット。\n〆切は表紙+10営業日。\nカラーカバーへの加工は別途見積。\n自己申告制（予約時に申請）。"
+    }
+  ],
+  "issues": [
+    "multiple_fairs"
+  ],
+  "master_candidates": [
+    "カラーキャンディーコート"
+  ],
+  "note": "2026-12-06 再確認：内容に変更なし。"
+}

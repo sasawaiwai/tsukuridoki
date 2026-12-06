@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.nikko-pc.com/site/",
+  "printer_id": "nikko-kikaku",
+  "content_hash": "sha256:19672adc5c5d62ac55d5b52a71f7a40376e32fc65f2d329daa02b90b263c2c7e",
+  "content_chars": 1951,
+  "extractor": "manual",
+  "extracted_at": "2026-12-06T01:46:29+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-06 再確認：トップページ（お知らせ・締切）。新しいフェアの告知は見当たらない。"
+}

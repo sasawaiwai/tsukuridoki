@@ -33,7 +33,7 @@
 - url: https://doujin-adp.sakura.ne.jp/shimekiri.html
   printer_id: adp
   content_hash: sha256:e865bbb9d7448d51162e3fe18c1e6ceba19ca89cbeb65fc4dc657406fe8282e0
-  reviewed_hash: sha256:9c9caeb02733000abcf937370b08c53056b96825a07175f133307d3699805d31
+  reviewed_hash: sha256:e865bbb9d7448d51162e3fe18c1e6ceba19ca89cbeb65fc4dc657406fe8282e0
   content_chars: 4537
   etag: '"2b154-6617a3f3e2e5c"'
   last_modified: Mon, 30 Nov 2026 08:32:15 GMT
@@ -63,7 +63,7 @@
 - url: https://www.axis-publication.com/event/
   printer_id: axis
   content_hash: sha256:09d10c6f19d00db1e0e912a43b572d2ef1cc67eb9ef5124d9b255435eef56f9e
-  reviewed_hash: sha256:a4bcd4bce3694905b5959337117f336ad1408ec9072cb9fd768a87d2b268f592
+  reviewed_hash: sha256:09d10c6f19d00db1e0e912a43b572d2ef1cc67eb9ef5124d9b255435eef56f9e
   content_chars: 2635
   etag: null
   last_modified: null
@@ -253,7 +253,7 @@
 - url: https://booknext.ink/
   printer_id: booknext
   content_hash: sha256:fd50170b12c053ce8bb1a61ad5ed84843b15baca69cd7030853fa4a8875fbc25
-  reviewed_hash: sha256:81adb10479c2f894440c7b06bf89a080350ea345b7c2aca38f1892d1e38cf72b
+  reviewed_hash: sha256:fd50170b12c053ce8bb1a61ad5ed84843b15baca69cd7030853fa4a8875fbc25
   content_chars: 2333
   etag: null
   last_modified: null
@@ -293,7 +293,7 @@
 - url: https://www.bros-comic.co.jp/campaign/kyosan.html
   printer_id: bros
   content_hash: sha256:1032839988c306b43688bc8792d7dfbce49f9730796bab1c1f9b7d93d2569f09
-  reviewed_hash: sha256:bf1573de05d54bdc75515d86b73862663afa924ddcf61c01d6abbe1db316fb3e
+  reviewed_hash: sha256:1032839988c306b43688bc8792d7dfbce49f9730796bab1c1f9b7d93d2569f09
   content_chars: 2097
   etag: null
   last_modified: null
@@ -303,7 +303,7 @@
 - url: https://choinoma.com/
   printer_id: choinoma
   content_hash: sha256:5f23c3d1a97450a6628fc46c54dfc77570887cf0efd69b992b950c0f40a59399
-  reviewed_hash: sha256:538c0e1744d76907a7eebcdfce9a4366b31c24e5c0238c4c0e712737a49c70f3
+  reviewed_hash: sha256:5f23c3d1a97450a6628fc46c54dfc77570887cf0efd69b992b950c0f40a59399
   content_chars: 219
   etag: null
   last_modified: Wed, 02 Dec 2026 07:30:52 GMT
@@ -343,7 +343,7 @@
 - url: https://comicmall.jp/wiki.cgi?page=cppmpp%2Dakifuyu%2Dfair
   printer_id: comicmall
   content_hash: sha256:a6cadf545ce074cd28b95db24c4c0b43af27e5eb31578ca9c78332d1bc1c8743
-  reviewed_hash: sha256:a7265d213b6430f615c25b3aa9f583ffd177e0d7c356a8e672e7bdfaa2f2bece
+  reviewed_hash: sha256:a6cadf545ce074cd28b95db24c4c0b43af27e5eb31578ca9c78332d1bc1c8743
   content_chars: 1300
   etag: null
   last_modified: null
@@ -353,7 +353,7 @@
 - url: https://comicmall.jp/wiki.cgi?page=Events
   printer_id: comicmall
   content_hash: sha256:3901894871b74c064f7a3e5cbf25be7e279b240e1fbfd2eb5e169d8bdff897e2
-  reviewed_hash: sha256:829f88c59c7e52902a970bad43c57618b0f4f58efbf40ca0e1a821e0abb8f308
+  reviewed_hash: sha256:3901894871b74c064f7a3e5cbf25be7e279b240e1fbfd2eb5e169d8bdff897e2
   content_chars: 1821
   etag: null
   last_modified: null
@@ -363,7 +363,7 @@
 - url: https://comicmall.jp/wiki.cgi?page=fair
   printer_id: comicmall
   content_hash: sha256:722a2a036cc26b9eba860e1e5b18264dcf4293c5db7efd12727d06ef4f0fa1eb
-  reviewed_hash: sha256:1066d04f23fee8a3a6ada48262ca19756486d9aec94c817698a28883226b8cdf
+  reviewed_hash: sha256:722a2a036cc26b9eba860e1e5b18264dcf4293c5db7efd12727d06ef4f0fa1eb
   content_chars: 268
   etag: null
   last_modified: null
@@ -383,7 +383,7 @@
 - url: https://comicmall.jp/wiki.cgi?page=fair%2Dlimited%2Dtime%2Dbook%2Djacket
   printer_id: comicmall
   content_hash: sha256:abada6b6bfac51c9bd1aec14bd5b384c15b87f3a04eea94a41a1834bc9dac1d2
-  reviewed_hash: sha256:77622bc3b35df346b2a734fc4c8ff96fb77cd7a8eac462f1b7882830e079732a
+  reviewed_hash: sha256:abada6b6bfac51c9bd1aec14bd5b384c15b87f3a04eea94a41a1834bc9dac1d2
   content_chars: 942
   etag: null
   last_modified: null
@@ -723,7 +723,7 @@
 - url: https://www.eikou.com/campaign/
   printer_id: eikou
   content_hash: sha256:95731bbb51b4d3cdd955e2fe8db94e3800571796bf6e006869402d9d2db4c6a2
-  reviewed_hash: sha256:03eb837fb462fb274ca0c86ddf5d132cff3b38bde6d218e33577619a8154ab4a
+  reviewed_hash: sha256:95731bbb51b4d3cdd955e2fe8db94e3800571796bf6e006869402d9d2db4c6a2
   content_chars: 1695
   etag: null
   last_modified: null
@@ -743,7 +743,7 @@
 - url: https://hope21.jp/pr/
   printer_id: hope21
   content_hash: sha256:bbaa77a9691f5d408c263ad557b4a56be9070a789711569f5a534b12f03eede7
-  reviewed_hash: sha256:2cb70cd9d31263d179dd13f74da35d62ed6147f2605a1fbeecb5afbcdfa8e3db
+  reviewed_hash: sha256:bbaa77a9691f5d408c263ad557b4a56be9070a789711569f5a534b12f03eede7
   content_chars: 468
   etag: W/"e42e461f22fa923d5976ce021d7f0d51"
   last_modified: Fri, 04 Dec 2026 04:30:22 GMT
@@ -753,7 +753,7 @@
 - url: https://hope21.jp/pr/2026dec-cp/
   printer_id: hope21
   content_hash: sha256:02f2ad9ce473594ee66e47bd2815f55b562186c550749e8a25c6eec1699b17c9
-  reviewed_hash: null
+  reviewed_hash: sha256:02f2ad9ce473594ee66e47bd2815f55b562186c550749e8a25c6eec1699b17c9
   content_chars: 1154
   etag: W/"99e83715f05d3da80c6010e1c2257899"
   last_modified: Fri, 04 Dec 2026 04:30:22 GMT
@@ -763,7 +763,7 @@
 - url: https://hope21.jp/pr/2026oct-artasobi/
   printer_id: hope21
   content_hash: sha256:a1710de6eac888be661a1bd30da6b6cd4021fb9793c6269b2d8c47ceae2dabb0
-  reviewed_hash: sha256:02b4502640c78274074ddfa257d937ac54ac734b7872fe2f9231311a9e57bef2
+  reviewed_hash: sha256:a1710de6eac888be661a1bd30da6b6cd4021fb9793c6269b2d8c47ceae2dabb0
   content_chars: 2089
   etag: W/"557fe13d00b9239879d495b0690c7203"
   last_modified: Fri, 04 Dec 2026 04:30:24 GMT
@@ -803,7 +803,7 @@
 - url: https://hope21.jp/pr/ivent_shien/
   printer_id: hope21
   content_hash: sha256:7a0056c2a26b274f4f1834d8589987c1f53e9db9b971acabbaf493bcfa3063db
-  reviewed_hash: sha256:cb7700277b2390d6b1ba5c5b5ae33f2ae1ecc4d99c39f3a46481ddde08d8870a
+  reviewed_hash: sha256:7a0056c2a26b274f4f1834d8589987c1f53e9db9b971acabbaf493bcfa3063db
   content_chars: 3510
   etag: W/"b403a5c7bf2df4c75c5c8a320bccc178"
   last_modified: Fri, 04 Dec 2026 04:30:23 GMT
@@ -843,7 +843,7 @@
 - url: https://hope21.jp/pr/otasuke_choutan/
   printer_id: hope21
   content_hash: sha256:d467e681d0028d7210e66671ee44f61faf4c65e183fbe212407d4292332bef7f
-  reviewed_hash: sha256:25d1f24b53cba4c0b37f2c7b0ffabd81d03346053690be735c201845ecc7eec3
+  reviewed_hash: sha256:d467e681d0028d7210e66671ee44f61faf4c65e183fbe212407d4292332bef7f
   content_chars: 7223
   etag: W/"8966ab31f929b1158d218890bff8e296"
   last_modified: Fri, 04 Dec 2026 04:30:24 GMT
@@ -883,7 +883,7 @@
 - url: https://www.kanazawa-p.co.jp/fea/index.html
   printer_id: kanazawa-insatsu
   content_hash: sha256:5730b72ac1103213862d393e1751af5e968df3af6795f52fc1231c51eb4d60cb
-  reviewed_hash: sha256:463726c8dc0eb05e1822275921fda0006b2ef2cf942aeaa6fbbfd317494246db
+  reviewed_hash: sha256:5730b72ac1103213862d393e1751af5e968df3af6795f52fc1231c51eb4d60cb
   content_chars: 17338
   etag: '"1432a-661c896c19f56"'
   last_modified: Fri, 04 Dec 2026 06:00:10 GMT
@@ -893,7 +893,7 @@
 - url: https://comic.kanbi-comic.com/fair/
   printer_id: kanbi
   content_hash: sha256:ce97c49ecd70a34375a3dfca0841932adaf03cf4c220e2da6fe6d82ff38e8307
-  reviewed_hash: sha256:ce5098ce9fed5ab8a28d5a7ed3ae5b9824ea5fe429ec0691452e76e40cfb1a42
+  reviewed_hash: sha256:ce97c49ecd70a34375a3dfca0841932adaf03cf4c220e2da6fe6d82ff38e8307
   content_chars: 173
   etag: null
   last_modified: null
@@ -903,7 +903,7 @@
 - url: https://comic.kanbi-comic.com/fair/c109-fair/
   printer_id: kanbi
   content_hash: sha256:5b71bc575d9930ebf400e52bb3128f35daf2aa5342f6a4e3fbc39c6272295939
-  reviewed_hash: sha256:c3c9197267c37518394ea1f5f275b8c633764c54c96618d9d847df6d3a1e1c1e
+  reviewed_hash: sha256:5b71bc575d9930ebf400e52bb3128f35daf2aa5342f6a4e3fbc39c6272295939
   content_chars: 1169
   etag: null
   last_modified: null
@@ -923,7 +923,7 @@
 - url: https://www.ko-sin.co.jp/syindex/info/
   printer_id: koshin
   content_hash: sha256:71575fb85b8cafcaf9fcc36616614a02cfd792f27f444ab65d4f5b3141a9b5b1
-  reviewed_hash: sha256:80ab8b11a61c4f7879f0190de2b828152699bd81831c668c0b3b8057bdb3a321
+  reviewed_hash: sha256:71575fb85b8cafcaf9fcc36616614a02cfd792f27f444ab65d4f5b3141a9b5b1
   content_chars: 322
   etag: null
   last_modified: null
@@ -933,7 +933,7 @@
 - url: https://www.kurieisha.co.jp/
   printer_id: kurieisha
   content_hash: sha256:3ed9a44ac2a6b6520c5d06137364b18d03797364ae16ca0d49cba278078f8bff
-  reviewed_hash: sha256:48f3b05224f8579203711d7f21176e3de93964a7f958195c088d9090cd7cdd40
+  reviewed_hash: sha256:3ed9a44ac2a6b6520c5d06137364b18d03797364ae16ca0d49cba278078f8bff
   content_chars: 463
   etag: null
   last_modified: null
@@ -943,7 +943,7 @@
 - url: https://www.kurieisha.co.jp/allfullcolor_fair/
   printer_id: kurieisha
   content_hash: sha256:a0fd3cdf48b2fffc029247494041a3b91ec1ae5cec0bd9228ebd0bc246bb8ebd
-  reviewed_hash: sha256:3ab56e72f4a3c45fe3d56da3454c17f334b6c7932810e2a5be7ddde899eb08f0
+  reviewed_hash: sha256:a0fd3cdf48b2fffc029247494041a3b91ec1ae5cec0bd9228ebd0bc246bb8ebd
   content_chars: 1213
   etag: null
   last_modified: null
@@ -953,7 +953,7 @@
 - url: https://www.kurieisha.co.jp/b5bazaar/
   printer_id: kurieisha
   content_hash: sha256:157483e5538e4e03b98532687be82be004d2cdeed8e4bb27357383304263bf2b
-  reviewed_hash: null
+  reviewed_hash: sha256:157483e5538e4e03b98532687be82be004d2cdeed8e4bb27357383304263bf2b
   content_chars: 1368
   etag: null
   last_modified: null
@@ -973,7 +973,7 @@
 - url: https://www.kurieisha.co.jp/campaign/jyanwari/
   printer_id: kurieisha
   content_hash: sha256:453bd570478c18fa7446366bfd24e418bb505cd366e4355c367a86fcbf7be91a
-  reviewed_hash: sha256:4aa00088aa139b2a8702db59381ba2b1c8abea58603dfc11bdc506dd79356b0e
+  reviewed_hash: sha256:453bd570478c18fa7446366bfd24e418bb505cd366e4355c367a86fcbf7be91a
   content_chars: 3855
   etag: null
   last_modified: null
@@ -993,7 +993,7 @@
 - url: https://www.kurieisha.co.jp/comicmarket_1/
   printer_id: kurieisha
   content_hash: sha256:6ec4a76ecbc8f1621e5424582661aee8bf11654f85aee023d28deb7ca5db68fb
-  reviewed_hash: null
+  reviewed_hash: sha256:6ec4a76ecbc8f1621e5424582661aee8bf11654f85aee023d28deb7ca5db68fb
   content_chars: 2499
   etag: null
   last_modified: null
@@ -1003,7 +1003,7 @@
 - url: https://www.kurieisha.co.jp/comicmarket_2/
   printer_id: kurieisha
   content_hash: sha256:2ff12548bf0dbf8aaa29fbd431c823ca93786763fc2b0393d008d9fe4a0ac768
-  reviewed_hash: null
+  reviewed_hash: sha256:2ff12548bf0dbf8aaa29fbd431c823ca93786763fc2b0393d008d9fe4a0ac768
   content_chars: 2500
   etag: null
   last_modified: null
@@ -1013,7 +1013,7 @@
 - url: https://www.kurieisha.co.jp/comicmarket_3/
   printer_id: kurieisha
   content_hash: sha256:6fe32b575d3e96e4b531296c8e2b0b6a3fbe54f816e243a35625d081119f4bed
-  reviewed_hash: null
+  reviewed_hash: sha256:6fe32b575d3e96e4b531296c8e2b0b6a3fbe54f816e243a35625d081119f4bed
   content_chars: 2500
   etag: null
   last_modified: null
@@ -1063,7 +1063,7 @@
 - url: https://www.kurieisha.co.jp/irotuke_campain/
   printer_id: kurieisha
   content_hash: sha256:7e04ebb0003d9e97f4a281d56cf53f631756a20fab2c7eb25109c69bdc6fd187
-  reviewed_hash: null
+  reviewed_hash: sha256:7e04ebb0003d9e97f4a281d56cf53f631756a20fab2c7eb25109c69bdc6fd187
   content_chars: 1398
   etag: null
   last_modified: null
@@ -1093,7 +1093,7 @@
 - url: https://www.kurieisha.co.jp/super-comic-city-kansai/
   printer_id: kurieisha
   content_hash: sha256:89eeb83b96012eac189f3c3d4df62e9145e5680ab24df2b32aad31ec6cf9b0c9
-  reviewed_hash: null
+  reviewed_hash: sha256:89eeb83b96012eac189f3c3d4df62e9145e5680ab24df2b32aad31ec6cf9b0c9
   content_chars: 2348
   etag: null
   last_modified: null
@@ -1193,7 +1193,7 @@
 - url: https://www.marusho-ink.co.jp/info
   printer_id: marusho
   content_hash: sha256:7c1ca9c1e43c5dd4d51da6147da2646f79585ba91d13eb62d0c750f1a5544247
-  reviewed_hash: sha256:e46dd01ebfc93504499de5cf5304f5e43e49f7a13aa9a2d46c0eb4e3ee4e5816
+  reviewed_hash: sha256:7c1ca9c1e43c5dd4d51da6147da2646f79585ba91d13eb62d0c750f1a5544247
   content_chars: 2825
   etag: null
   last_modified: null
@@ -1203,7 +1203,7 @@
 - url: https://www.marusho-ink.co.jp/info/shoten20261104
   printer_id: marusho
   content_hash: sha256:ca785e0c5c53eee224c51f0e8a4e1583cafd00c5d64ecacd00648c5d14f2f334
-  reviewed_hash: sha256:d57ef26b89443c5a771dcb458b4d11cb57945f2c57c249f819f580b54dd7b1b7
+  reviewed_hash: sha256:ca785e0c5c53eee224c51f0e8a4e1583cafd00c5d64ecacd00648c5d14f2f334
   content_chars: 2342
   etag: null
   last_modified: null
@@ -1223,7 +1223,7 @@
 - url: https://nanairodo.jp/
   printer_id: nanairodo
   content_hash: sha256:b1325e939b1cb88781980f7714753d7725e49a9b179b20a64137a394322f93f3
-  reviewed_hash: sha256:8008bb7f20085dd40fc685d10f49051bc187ee40a5d61f45834dd6028a0bd9da
+  reviewed_hash: sha256:b1325e939b1cb88781980f7714753d7725e49a9b179b20a64137a394322f93f3
   content_chars: 2461
   etag: null
   last_modified: null
@@ -1273,7 +1273,7 @@
 - url: https://www.shippo.co.jp/neko/
   printer_id: nekonoshippo
   content_hash: sha256:44a267d1d11e1c27323f04b54cf6e36548a7df28e54ea4c2a77906377ed6d6ff
-  reviewed_hash: sha256:ad8d765fff1f5dd7609bb7e4ee14027e536c9f001183b75b018337154ae902bc
+  reviewed_hash: sha256:44a267d1d11e1c27323f04b54cf6e36548a7df28e54ea4c2a77906377ed6d6ff
   content_chars: 4250
   etag: null
   last_modified: null
@@ -1283,7 +1283,7 @@
 - url: https://www.shippo.co.jp/neko/info/2026_book_autumn.shtml
   printer_id: nekonoshippo
   content_hash: sha256:6e907281ce2d901a3a4907dc853da69f18dd2dff2eed4fb01cb75b77b682e2ce
-  reviewed_hash: sha256:f73ff5c09b96379d4d4019efe1d7fe19a5fbf94a9c840730a4af1161cb879cf0
+  reviewed_hash: sha256:6e907281ce2d901a3a4907dc853da69f18dd2dff2eed4fb01cb75b77b682e2ce
   content_chars: 2000
   etag: null
   last_modified: null
@@ -1293,7 +1293,7 @@
 - url: https://www.shippo.co.jp/neko/info/2026_cal_autumn.shtml
   printer_id: nekonoshippo
   content_hash: sha256:f9901c1403f3ed5566150b2303240505c29f738e031db80d735ecee7262776b1
-  reviewed_hash: sha256:73e1fa50de22933ef14761bcae797316d8730edd9528ec25e94300f22b13b0ed
+  reviewed_hash: sha256:f9901c1403f3ed5566150b2303240505c29f738e031db80d735ecee7262776b1
   content_chars: 1734
   etag: null
   last_modified: null
@@ -1303,7 +1303,7 @@
 - url: https://www.shippo.co.jp/neko/info/campaign/
   printer_id: nekonoshippo
   content_hash: sha256:19af3a2db15f2b592829ac5e14ede27892167253b5be86897f5c3d09a77f9d71
-  reviewed_hash: sha256:a3299c4c3c22e34aab361143ff0373b899e06b664a8cafc08d92efe92c95fddc
+  reviewed_hash: sha256:19af3a2db15f2b592829ac5e14ede27892167253b5be86897f5c3d09a77f9d71
   content_chars: 2073
   etag: null
   last_modified: null
@@ -1313,7 +1313,7 @@
 - url: https://www.shippo.co.jp/neko/info/saihan.shtml
   printer_id: nekonoshippo
   content_hash: sha256:f641ab276b33c6b7d1af47860a80f8ce473ffbd7cb71fd0d2ee9115a3780abca
-  reviewed_hash: sha256:1e3dffd5345aec2c08f5b5ee1a3f82b54b7497aea79a402b2c343ccc76312b4d
+  reviewed_hash: sha256:f641ab276b33c6b7d1af47860a80f8ce473ffbd7cb71fd0d2ee9115a3780abca
   content_chars: 2014
   etag: null
   last_modified: null
@@ -1323,7 +1323,7 @@
 - url: https://www.shippo.co.jp/neko/schedule/deliver.shtml
   printer_id: nekonoshippo
   content_hash: sha256:56deeb9c13e202cacf95b14a70f4cb072db4bc450b5ba6f1ab27c69770f5d59c
-  reviewed_hash: sha256:07f705763342809d2e0d3849f279393aa17875a542d3a03ca819f34d5a577916
+  reviewed_hash: sha256:56deeb9c13e202cacf95b14a70f4cb072db4bc450b5ba6f1ab27c69770f5d59c
   content_chars: 3894
   etag: null
   last_modified: null
@@ -1333,7 +1333,7 @@
 - url: https://www.shippo.co.jp/neko/schedule/event202610.shtml
   printer_id: nekonoshippo
   content_hash: sha256:de55aa6222f1b7769109be4f20b1ce637dae76af56f137e25a9b246d59a5e447
-  reviewed_hash: sha256:edbac6e949090b812158e700ae646c7b4bee5beec3330b7b1336b1d4dc0ac4ec
+  reviewed_hash: sha256:de55aa6222f1b7769109be4f20b1ce637dae76af56f137e25a9b246d59a5e447
   content_chars: 5860
   etag: null
   last_modified: null
@@ -1353,7 +1353,7 @@
 - url: https://www.nikko-pc.com/site/
   printer_id: nikko-kikaku
   content_hash: sha256:19672adc5c5d62ac55d5b52a71f7a40376e32fc65f2d329daa02b90b263c2c7e
-  reviewed_hash: sha256:ddda4d0bdf97abb9161dbacf14811a975bc8f6ba80d974e410da30761c86f907
+  reviewed_hash: sha256:19672adc5c5d62ac55d5b52a71f7a40376e32fc65f2d329daa02b90b263c2c7e
   content_chars: 1951
   etag: null
   last_modified: null
@@ -1363,7 +1363,7 @@
 - url: https://www.nikko-pc.com/site/12p/
   printer_id: nikko-kikaku
   content_hash: sha256:ed315745676b7fee431ccd6bdccc0ebb40eea80392f8bc5729cf0ff011622073
-  reviewed_hash: sha256:499b8f1b221b56331b82dd596d6853d9f8b0a255637f63a29e04c05e51ce10dd
+  reviewed_hash: sha256:ed315745676b7fee431ccd6bdccc0ebb40eea80392f8bc5729cf0ff011622073
   content_chars: 1657
   etag: null
   last_modified: null
@@ -1373,7 +1373,7 @@
 - url: https://www.nikko-pc.com/site/fair-8p
   printer_id: nikko-kikaku
   content_hash: sha256:9e26e0483bff1631a8195b7bd654641f00d02456670213a3ea9b2c5b0ae7216b
-  reviewed_hash: sha256:f8968b5879cb7978925e9116671928c0a7907f525854bc7c0f58525174d6bf4b
+  reviewed_hash: sha256:9e26e0483bff1631a8195b7bd654641f00d02456670213a3ea9b2c5b0ae7216b
   content_chars: 1747
   etag: null
   last_modified: null
@@ -1433,7 +1433,7 @@
 - url: https://www.nikko-pc.com/site/fair-sukeru1/
   printer_id: nikko-kikaku
   content_hash: sha256:dd1b3d81a8d3b8d57a5446d8a3df3b2c4658cddb6629003430a8ca8eda8cba30
-  reviewed_hash: sha256:f0a9219d975ff6e69a49c0454c594c58bf9ab82a2fdebe6f801461fb0a47ae50
+  reviewed_hash: sha256:dd1b3d81a8d3b8d57a5446d8a3df3b2c4658cddb6629003430a8ca8eda8cba30
   content_chars: 3787
   etag: null
   last_modified: null
@@ -1443,7 +1443,7 @@
 - url: https://www.nikko-pc.com/site/fair-sukeru2/
   printer_id: nikko-kikaku
   content_hash: sha256:2778594b7ac0cf97631514ca5d071eafe4cf623afd5967cddfb29bf3c026a9b5
-  reviewed_hash: sha256:aa51f1570199ac5c22d1d6013fcf5b8d14d531c3bba14521e76986e422a11805
+  reviewed_hash: sha256:2778594b7ac0cf97631514ca5d071eafe4cf623afd5967cddfb29bf3c026a9b5
   content_chars: 3572
   etag: null
   last_modified: null
@@ -1473,7 +1473,7 @@
 - url: https://www.nikko-pc.com/site/fair-white/
   printer_id: nikko-kikaku
   content_hash: sha256:95765d791859680f6e733c8842c381e9cab6271f64981e12533da592b3ca6175
-  reviewed_hash: sha256:1d10b1e2c90ffcfc54a2e0faa34108e33ac78c0f09ca6bbedafe2b903191cb8e
+  reviewed_hash: sha256:95765d791859680f6e733c8842c381e9cab6271f64981e12533da592b3ca6175
   content_chars: 15421
   etag: null
   last_modified: null
@@ -1483,7 +1483,7 @@
 - url: https://www.nikko-pc.com/site/fc8p/
   printer_id: nikko-kikaku
   content_hash: sha256:1e87ae3ba2449ab9cf07d96774d0accac6526347839c734c02487df7eec362e8
-  reviewed_hash: sha256:fb2e5aee1e71b53729780be26e60818c65ac598a519cdc6fed56afb8bb7255b4
+  reviewed_hash: sha256:1e87ae3ba2449ab9cf07d96774d0accac6526347839c734c02487df7eec362e8
   content_chars: 2120
   etag: null
   last_modified: null
@@ -1503,7 +1503,7 @@
 - url: https://nishimura-p.jp/fair/
   printer_id: nishimura
   content_hash: sha256:e9e2f49b9d5ca5de2412e2241e4683e6012706aa275eceda22a34a8226f0a994
-  reviewed_hash: null
+  reviewed_hash: sha256:e9e2f49b9d5ca5de2412e2241e4683e6012706aa275eceda22a34a8226f0a994
   content_chars: 77112
   etag: null
   last_modified: null
@@ -1513,7 +1513,7 @@
 - url: https://www.print-norimatsu.com/
   printer_id: norimatsu
   content_hash: sha256:45c290c0a84e58096ee52337e69f9343465ce19296e71afd3fea00b22bbf3061
-  reviewed_hash: sha256:c7ca3515e355c8b020c3f2a9598b2756749260c2bad5631c51d17115d9566c3e
+  reviewed_hash: sha256:45c290c0a84e58096ee52337e69f9343465ce19296e71afd3fea00b22bbf3061
   content_chars: 2800
   etag: null
   last_modified: Fri, 04 Dec 2026 04:14:03 GMT
@@ -1633,7 +1633,7 @@
 - url: https://www.orangekoubou.com/special/limited_fair_20261227.php
   printer_id: orangekoubou
   content_hash: sha256:9d1387dc440067b0af2b1c2c95ec307d20b546456aba9764602e4e87f9b90648
-  reviewed_hash: sha256:fed9bd4567eb4db46caeb0852f50e94fb7c9d57dbb6cb93db8be9bf04cb53dad
+  reviewed_hash: sha256:9d1387dc440067b0af2b1c2c95ec307d20b546456aba9764602e4e87f9b90648
   content_chars: 23585
   etag: null
   last_modified: null
@@ -1643,7 +1643,7 @@
 - url: https://www.orangekoubou.com/special/limited_fair_20270110.php
   printer_id: orangekoubou
   content_hash: sha256:553a6a83913f23518285025098ca5cdaae8a3b84a2737760a8a204e2c3660029
-  reviewed_hash: sha256:ed646631765b0551aec5e4b7b3a63fb8ac1943a8ad75e1795597f5ba7b79826a
+  reviewed_hash: sha256:553a6a83913f23518285025098ca5cdaae8a3b84a2737760a8a204e2c3660029
   content_chars: 23483
   etag: null
   last_modified: null
@@ -1703,7 +1703,7 @@
 - url: https://www.orangekoubou.com/special/limited_fair.php
   printer_id: orangekoubou
   content_hash: sha256:625133fd5111bc409faab80af36620cf0d0856d2bc79b3e06191a6f033f236fa
-  reviewed_hash: sha256:d40c72c899c1237c9cb34290ab6039bbf50bb7acade226130756c21fcc9ee812
+  reviewed_hash: sha256:625133fd5111bc409faab80af36620cf0d0856d2bc79b3e06191a6f033f236fa
   content_chars: 1517
   etag: null
   last_modified: null
@@ -1753,7 +1753,7 @@
 - url: https://otaclub.jp/
   printer_id: otaclub
   content_hash: sha256:ada701279c035bba6a94e6a7104d6da9c1abef6580401b2301c6170d2a21ac57
-  reviewed_hash: sha256:9098e9cca4d44c74b61d57a0da892b73b39c21968e06cabd619c15f66374d015
+  reviewed_hash: sha256:ada701279c035bba6a94e6a7104d6da9c1abef6580401b2301c6170d2a21ac57
   content_chars: 7546
   etag: null
   last_modified: null
@@ -1763,7 +1763,7 @@
 - url: https://pentaro.jp/
   printer_id: pentaro
   content_hash: sha256:6c04e61d3764171eefdac36b2a1f4d64e4aafae174004c60934eda4fc8c3b4b1
-  reviewed_hash: sha256:cac303e1830252505f1cb4df18dfe5f2a8c65075a63e311321d32e4de277019c
+  reviewed_hash: sha256:6c04e61d3764171eefdac36b2a1f4d64e4aafae174004c60934eda4fc8c3b4b1
   content_chars: 5055
   etag: null
   last_modified: null
@@ -1773,7 +1773,7 @@
 - url: https://www.pico-net.com/doujinshi/
   printer_id: pico
   content_hash: sha256:fbce94659b92716d2b1262ccb873e7625357e5f4642e35ed2578f0150efda958
-  reviewed_hash: sha256:9093b1b2eaadded1d1fc0e904896f5b91d8a8bbed618fc645e991f0706fdd6dc
+  reviewed_hash: sha256:fbce94659b92716d2b1262ccb873e7625357e5f4642e35ed2578f0150efda958
   content_chars: 5262
   etag: '"12085-6619b6ba83ce9"'
   last_modified: Wed, 02 Dec 2026 00:06:54 GMT
@@ -1813,7 +1813,7 @@
 - url: https://www.pico-net.com/doujinshi/event/
   printer_id: pico
   content_hash: sha256:8872c0d9f917ff7b0ad0bcfc4d557113116b220cb8cb80984879bde41c3766ee
-  reviewed_hash: sha256:0a470025a855b72fd3d31fb78a2714538b38324be3f62ec4cb2a4a2ce68c3e5f
+  reviewed_hash: sha256:8872c0d9f917ff7b0ad0bcfc4d557113116b220cb8cb80984879bde41c3766ee
   content_chars: 5034
   etag: '"10ca6-6619b65cb36e0"'
   last_modified: Wed, 02 Dec 2026 00:05:15 GMT
@@ -1843,7 +1843,7 @@
 - url: https://www.pico-net.com/doujinshi/service/doujin_print/ondemand/select_nisuhyoushi.html
   printer_id: pico
   content_hash: sha256:f7b9ca0c5cca14903f3eeb65b09c8d113488f7209b816a212fcd65c54e542598
-  reviewed_hash: sha256:727d52266664b30971cf55409c1272ee1ce1dbee04fe53daeac43773df298bc8
+  reviewed_hash: sha256:f7b9ca0c5cca14903f3eeb65b09c8d113488f7209b816a212fcd65c54e542598
   content_chars: 9386
   etag: '"155eb-6619b50cc739d"'
   last_modified: Tue, 01 Dec 2026 23:59:23 GMT
@@ -1853,7 +1853,7 @@
 - url: https://www.pico-net.com/doujinshi/service/doujin_print/original_embossing.html
   printer_id: pico
   content_hash: sha256:912644c43da170daa61b0cdaeb202400f089ae5e23d9681af311be30a8729306
-  reviewed_hash: sha256:f25bb5e05312ee1a15056fe7f673b6542cd17ab971724c952f4a997ff1dbd916
+  reviewed_hash: sha256:912644c43da170daa61b0cdaeb202400f089ae5e23d9681af311be30a8729306
   content_chars: 10192
   etag: '"157af-6619b5056cdca"'
   last_modified: Tue, 01 Dec 2026 23:59:15 GMT
@@ -1873,7 +1873,7 @@
 - url: https://www.pico-net.com/doujinshi/service/setoption/binding/020.html
   printer_id: pico
   content_hash: sha256:57e326e8cac298c57b930d846740bc9281fefbe103f0c6517af641d9e98fbb33
-  reviewed_hash: sha256:dd5bb233f3c0f04892e9bc812736b125f9161a1556f8a1fb33dd46647820bed1
+  reviewed_hash: sha256:57e326e8cac298c57b930d846740bc9281fefbe103f0c6517af641d9e98fbb33
   content_chars: 4957
   etag: '"11460-6619b53f09770"'
   last_modified: Wed, 02 Dec 2026 00:00:16 GMT
@@ -1883,7 +1883,7 @@
 - url: https://www.pico-net.com/doujinshi/service/setoption/cover/004.html
   printer_id: pico
   content_hash: sha256:23f16be0e8c8850956aa35c04613a6763d9f3bb61b2765f024f99a5b231368d5
-  reviewed_hash: sha256:65c17ba47b695a2aeeea9ae883c71a248a53adaa6d93d6d745caf5b02990e3ea
+  reviewed_hash: sha256:23f16be0e8c8850956aa35c04613a6763d9f3bb61b2765f024f99a5b231368d5
   content_chars: 6476
   etag: '"12947-6619b543fe88e"'
   last_modified: Wed, 02 Dec 2026 00:00:21 GMT
@@ -1913,7 +1913,7 @@
 - url: https://www2.popls.co.jp/pop/fair/2026big_acrylic_figure.html
   printer_id: popls
   content_hash: sha256:905a81766d20d88c1af4a48dca9cb7998223196bbe1122b5bdca44a0070042ae
-  reviewed_hash: null
+  reviewed_hash: sha256:905a81766d20d88c1af4a48dca9cb7998223196bbe1122b5bdca44a0070042ae
   content_chars: 403
   etag: '"21521348-33bb-660c5529e33dc"'
   last_modified: Sat, 21 Nov 2026 08:41:11 GMT
@@ -1933,7 +1933,7 @@
 - url: https://www2.popls.co.jp/pop/fair/2026minihon2.html
   printer_id: popls
   content_hash: sha256:1cac6c95608adef5633c1adb4e78580633ac1620e2abbd4af3bc4e1f114fc203
-  reviewed_hash: sha256:d9b84d7b5323878e2d1c2b30d557c8627daa9b1315ce313701d168541be8f2fb
+  reviewed_hash: sha256:1cac6c95608adef5633c1adb4e78580633ac1620e2abbd4af3bc4e1f114fc203
   content_chars: 1800
   etag: '"213bf759-6dab-66150bc8a4db5"'
   last_modified: Sat, 28 Nov 2026 07:00:48 GMT
@@ -2003,7 +2003,7 @@
 - url: https://www2.popls.co.jp/pop/fair/index.html
   printer_id: popls
   content_hash: sha256:8ada31d8817321fce8282bdb2b6caa2bc4009081b5c3326aaf54cf67f1e4ec53
-  reviewed_hash: sha256:bf5ff6ecf0521e6fe1b8bdbd642d5501f4803c5c2a16e8d7df7c05733f648b7b
+  reviewed_hash: sha256:8ada31d8817321fce8282bdb2b6caa2bc4009081b5c3326aaf54cf67f1e4ec53
   content_chars: 148
   etag: '"21475ce2-143a-661deb5d9764e"'
   last_modified: Sat, 05 Dec 2026 08:23:41 GMT
@@ -2043,7 +2043,7 @@
 - url: https://www2.popls.co.jp/pop/shinchaku/s261202.html
   printer_id: popls
   content_hash: sha256:e7e806cabfcac57a2b2cfbd8833aa56723e97ce90738aa8e65e89bc920b70947
-  reviewed_hash: null
+  reviewed_hash: sha256:e7e806cabfcac57a2b2cfbd8833aa56723e97ce90738aa8e65e89bc920b70947
   content_chars: 436
   etag: '"601493c7-f89-661a05bb1dca3"'
   last_modified: Wed, 02 Dec 2026 06:00:21 GMT
@@ -2103,7 +2103,7 @@
 - url: https://odahara.jp/doujinshi/
   printer_id: printnet
   content_hash: sha256:e06d76ec6b6c3978ea373304fd8c0baf00af461645323657be0764e096e22dd7
-  reviewed_hash: sha256:0af2a0e1115233b43f63614584407772a052ed068ae0d5b0ee58c44aa3cebd19
+  reviewed_hash: sha256:e06d76ec6b6c3978ea373304fd8c0baf00af461645323657be0764e096e22dd7
   content_chars: 5895
   etag: null
   last_modified: null
@@ -2113,7 +2113,7 @@
 - url: https://www.print-on.jp/doujin/doujin_index.htm
   printer_id: printon
   content_hash: sha256:650985e8569c6c9931cce9bd652af9c2b922b8d8cbe8575e3de6ecf851ee363b
-  reviewed_hash: sha256:1ae3305153cb801bed3e949716bc5c7d8f105dc5052a9911e70d5e4a8d12170d
+  reviewed_hash: sha256:650985e8569c6c9931cce9bd652af9c2b922b8d8cbe8575e3de6ecf851ee363b
   content_chars: 13577
   etag: W/"26183-6618efa3fcf00"
   last_modified: Tue, 01 Dec 2026 09:16:12 GMT
@@ -2143,7 +2143,7 @@
 - url: https://www.printpac.co.jp/contents/lineup/doujinshi/index.html
   printer_id: printpac
   content_hash: sha256:d9b3e043432963b75dfac36d17ef5760eb54518909b676ac2a91cd395cefd646
-  reviewed_hash: sha256:76cbefc4d2ab7e6d1034259226c645882bca8263867a07356be07dbac0b952c8
+  reviewed_hash: sha256:d9b3e043432963b75dfac36d17ef5760eb54518909b676ac2a91cd395cefd646
   content_chars: 21877
   etag: null
   last_modified: null
@@ -2153,7 +2153,7 @@
 - url: https://pripela.com/
   printer_id: pripela
   content_hash: sha256:7573d7435443a11d363a2b7537d1ecdd71bcf1c6b3fd570e5fdccc3fe45e5ccc
-  reviewed_hash: sha256:0be82f87734e6f1c5f14a29f34984116b40c41ff02478254ca63bb8ea37674ad
+  reviewed_hash: sha256:7573d7435443a11d363a2b7537d1ecdd71bcf1c6b3fd570e5fdccc3fe45e5ccc
   content_chars: 4457
   etag: null
   last_modified: null
@@ -2173,7 +2173,7 @@
 - url: https://www.ryokuyou.co.jp/doujin/campaign
   printer_id: ryokuyou
   content_hash: sha256:b90462c52b486754f8c1e4a1e72bd1dd13d4b0deb9ab5375a5f8326c422c8a40
-  reviewed_hash: sha256:ea35da31207a65eb535e4ff4937a2a89c7c05b62a8dd75a0583c292c6d0c1348
+  reviewed_hash: sha256:b90462c52b486754f8c1e4a1e72bd1dd13d4b0deb9ab5375a5f8326c422c8a40
   content_chars: 2415
   etag: null
   last_modified: null
@@ -2283,7 +2283,7 @@
 - url: https://www.ryokuyou.co.jp/doujin/campaign/fair_color_change.html
   printer_id: ryokuyou
   content_hash: sha256:cf32034e0971fdfba016669bf56543435addf8b00cd0967293b35aa52ba63ecc
-  reviewed_hash: sha256:135f2e0f6d31e9070757d95e43167fee14d5fa143167512a22915d28b7706c0b
+  reviewed_hash: sha256:cf32034e0971fdfba016669bf56543435addf8b00cd0967293b35aa52ba63ecc
   content_chars: 1298
   etag: null
   last_modified: null
@@ -2333,7 +2333,7 @@
 - url: https://www.ryokuyou.co.jp/doujin/campaign/hotstamp_big.html
   printer_id: ryokuyou
   content_hash: sha256:0fd7c58d7dda68e08782bd060011aa20d22406057ad08a6199de927791d8471d
-  reviewed_hash: sha256:77aed4e54ae3707779bdb95231a83269d90cc57d4d9fd4848fa8dc1730a002ed
+  reviewed_hash: sha256:0fd7c58d7dda68e08782bd060011aa20d22406057ad08a6199de927791d8471d
   content_chars: 4826
   etag: null
   last_modified: null
@@ -2343,7 +2343,7 @@
 - url: https://www.ryokuyou.co.jp/doujin/campaign/museum.html
   printer_id: ryokuyou
   content_hash: sha256:7bbcc7dead1ddae10ef0c16d3d84c34dd6bf6a5f0b6e5fc37745509adc3e40f5
-  reviewed_hash: null
+  reviewed_hash: sha256:7bbcc7dead1ddae10ef0c16d3d84c34dd6bf6a5f0b6e5fc37745509adc3e40f5
   content_chars: 14308
   etag: null
   last_modified: null
@@ -2373,7 +2373,7 @@
 - url: https://www.ryokuyou.co.jp/doujin/campaign/starhaku.html
   printer_id: ryokuyou
   content_hash: sha256:5ef4ac206ad63bbc5c294d0022157e776c74b96d31d29d472838143ea0787827
-  reviewed_hash: sha256:1de2b69f1f36166b9ee07e031b832ed9c1a6511eb1d1abc54b8aacc8b1b14ae1
+  reviewed_hash: sha256:5ef4ac206ad63bbc5c294d0022157e776c74b96d31d29d472838143ea0787827
   content_chars: 5347
   etag: null
   last_modified: null
@@ -2383,7 +2383,7 @@
 - url: https://www.ryokuyou.co.jp/doujin/campaign/sweetdiner.html
   printer_id: ryokuyou
   content_hash: sha256:975a37227e7c4f3877a855b897b79f5e4cc1a83ea543444bac23d3dec123edc8
-  reviewed_hash: sha256:369efbc276100a5caab8a45a425e00a01e1cf8a6a49cfefc43f3bbdda733d398
+  reviewed_hash: sha256:975a37227e7c4f3877a855b897b79f5e4cc1a83ea543444bac23d3dec123edc8
   content_chars: 21326
   etag: null
   last_modified: null
@@ -2853,7 +2853,7 @@
 - url: https://www.shimaya.net/fair/twilight_glow/
   printer_id: shimaya
   content_hash: sha256:91a9e076539300c2ebcbcb09c3e401595b24dc586a11a0189ca36490248be49a
-  reviewed_hash: sha256:ccdc66c51f89023b64de8bc5dfddb4449d9015b0b0d4e6ec0bd2dcafe34da59a
+  reviewed_hash: sha256:91a9e076539300c2ebcbcb09c3e401595b24dc586a11a0189ca36490248be49a
   content_chars: 5465
   etag: '"101fb-660752688be73"'
   last_modified: Tue, 17 Nov 2026 09:02:14 GMT
@@ -2873,7 +2873,7 @@
 - url: https://www.sunrisep.co.jp/event/?terms=ALL
   printer_id: sunrise
   content_hash: sha256:6db19cbd3a6df0ca2d15f4deb755b771e50e53edbfc2ca98cda8f3df7da7cad0
-  reviewed_hash: sha256:bcd50bf5ae57392d163a4db4b0459cf4d1f9415277556c522409b56e40635d97
+  reviewed_hash: sha256:6db19cbd3a6df0ca2d15f4deb755b771e50e53edbfc2ca98cda8f3df7da7cad0
   content_chars: 1140
   etag: null
   last_modified: null
@@ -2883,7 +2883,7 @@
 - url: https://www.sunrisep.co.jp/event/202612poster/
   printer_id: sunrise
   content_hash: sha256:df2bf35de0a134e8f554649fc7c1dcccd3c1be2e2b6b292d7496b9a8f2c614f7
-  reviewed_hash: sha256:4f9e500bbaaba3f908c6c3e2704f786d302e004aa68ed03caea45f43d86edf57
+  reviewed_hash: sha256:df2bf35de0a134e8f554649fc7c1dcccd3c1be2e2b6b292d7496b9a8f2c614f7
   content_chars: 1722
   etag: W/"42a1f-661d4371eee71"
   last_modified: Fri, 04 Dec 2026 19:52:25 GMT
@@ -2893,7 +2893,7 @@
 - url: https://www.sunrisep.co.jp/event/40anniversary-1/
   printer_id: sunrise
   content_hash: sha256:b8c9fbe5415cec29db1f11bf9d2fa734089679372e1274747645e784c0687e2c
-  reviewed_hash: sha256:e4bdd6087e178839b2a0e8ee1daa1e7189fa43dd5f45615840ea69aa7e9a11fc
+  reviewed_hash: sha256:b8c9fbe5415cec29db1f11bf9d2fa734089679372e1274747645e784c0687e2c
   content_chars: 5263
   etag: W/"50aa7-661891d089bdb"
   last_modified: Tue, 01 Dec 2026 02:16:25 GMT
@@ -2903,7 +2903,7 @@
 - url: https://www.sunrisep.co.jp/event/annni-40off/
   printer_id: sunrise
   content_hash: sha256:35d3137e7dfdb7fbdf240e524de195d327756c19d08abfe1470296499e76556b
-  reviewed_hash: sha256:1cfc35e85893e13fae68c104524a3b5b9acbe6b4e2cd9a2107a70bef766ca28d
+  reviewed_hash: sha256:35d3137e7dfdb7fbdf240e524de195d327756c19d08abfe1470296499e76556b
   content_chars: 1297
   etag: W/"423bb-661d66165889b"
   last_modified: Fri, 04 Dec 2026 22:27:25 GMT
@@ -2943,7 +2943,7 @@
 - url: https://www.teis-p.com/html/discount_list.html
   printer_id: teis
   content_hash: sha256:92c8ef0bd10bfb9331911aaec19b268d39c5015ca180925da33ea8414aff5152
-  reviewed_hash: sha256:851c2981fb5d6550beeb5a2ed8e05dffb41943ec18462b37047329aeb93dede0
+  reviewed_hash: sha256:92c8ef0bd10bfb9331911aaec19b268d39c5015ca180925da33ea8414aff5152
   content_chars: 4692
   etag: null
   last_modified: null
@@ -3003,7 +3003,7 @@
 - url: https://www.tsuku-yomi.com/tsukuyomi/manual/information/
   printer_id: tsukuyomi
   content_hash: sha256:5f593fc364b1253a0b94cca5bd3d044de28977a3a3ad5f2259aef5ae4bf0af87
-  reviewed_hash: sha256:6d73826559e43198f83182ff40482dfb0afa628f28247678a4e5f19266f1ef6f
+  reviewed_hash: sha256:5f593fc364b1253a0b94cca5bd3d044de28977a3a3ad5f2259aef5ae4bf0af87
   content_chars: 44439
   etag: null
   last_modified: null
