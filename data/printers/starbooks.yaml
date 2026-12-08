@@ -19,5 +19,5 @@ link_policy: top_page_only
 crawl_policy: manual_only
 terms_url: null
 policy_note: "自動アクセスの明示的な禁止は確認できなかったが、GitHub Actions からのアクセスで robots.txt が HTTP 403（2026-10-20）。サーバーが自動アクセスを拒否したものとして扱い、manual_only とする（人が通常のブラウザで公式情報を確認する）。robots.txtは www は全体を許可、blog は /wp-admin/ のみ禁止。利用規約・リンクポリシーのページは見当たらず（2026-10-20確認）。"
-crawl_interval_days: 7
+crawl_interval_days: 2
 last_policy_checked_at: 2026-10-20

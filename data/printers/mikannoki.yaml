@@ -13,5 +13,5 @@ link_policy: top_page_only
 crawl_policy: allowed
 terms_url: null
 policy_note: "自動アクセスの明示的な禁止を確認できず、robots.txt は無い（/robots.txt にトップと同じページが返る）ため、低頻度巡回の対象とする（許諾を得たものではない）。休止中でトップ以外のページは見当たらず、利用規約も見当たらない（2026-10-21確認）。"
-crawl_interval_days: 7
+crawl_interval_days: 2
 last_policy_checked_at: 2026-10-21

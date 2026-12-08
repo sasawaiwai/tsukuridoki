@@ -15,5 +15,5 @@ link_policy: top_page_only
 crawl_policy: allowed
 terms_url: null
 policy_note: "自動アクセスの明示的な禁止を確認できず、robots.txt上も禁止の指定はない（Sitemapのみ）ため、低頻度巡回の対象とする（許諾を得たものではない）。利用規約のページは見当たらず、「ご注文について」にも自動アクセス・転載に関する記載なし（2026-11-10確認）。"
-crawl_interval_days: 7
+crawl_interval_days: 2
 last_policy_checked_at: 2026-11-10
