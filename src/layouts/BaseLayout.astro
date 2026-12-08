@@ -67,11 +67,13 @@ const gaId = import.meta.env.PROD && !noindex ? SITE.gaMeasurementId : null;
     }
   </head>
   <body>
+    <!-- キーボード・読み上げで使う人が、ヘッダーを飛ばして本文へ移るためのリンク（監査 A11Y-1）。フォーカスしたときだけ見える -->
+    <a class="skip-link" href="#main">本文へ移動</a>
     <!-- サイト全体を方眼の上の紙の枠に収める（仕様書64-1） -->
     <div class="site-frame">
       <SiteHeader />
       {dated && <DateNotice />}
-      <main>
+      <main id="main" tabindex="-1">
         <slot />
       </main>
       <SiteFooter />

@@ -218,6 +218,27 @@ img {
   padding-inline: var(--gutter);
 }
 
+/* 本文へ移動（監査 A11Y-1）：ふだんは画面の外、フォーカスしたときだけ左上に出す */
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -100px;
+  z-index: 100;
+  padding: 8px 14px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: var(--line);
+  box-shadow: var(--shadow-hard);
+  font-weight: 700;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 8px;
+}
+main:focus {
+  outline: none;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
