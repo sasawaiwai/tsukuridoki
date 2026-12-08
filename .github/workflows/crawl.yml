@@ -1,15 +1,15 @@
 # 巡回：GitHub のサーバーから印刷所サイトを巡回する（仕様書61章）
 # どの実行でも develop を巡回し、結果（state.yaml と meta.json）を artifact に置く。手元で npm run crawl:import で取り込む
 # リポジトリには書き込まない。本文はログにも artifact にも出さない（7-2）
-# 定期実行（火曜・金曜）は下の schedule のコメントを外すと有効になる。有効化は運営者の承認後
-# 定期実行は main にあるこのファイルでしか動かない。コメントのまま main に取り込んでも定期実行は始まらない
+# 定期実行：火曜・金曜 3:43（日本時間。仕様書65章）。main にあるこのファイルでしか動かない
+# 止めるときは schedule の行をコメントにして main に取り込む（または Actions 画面で Crawl を無効化）
 name: Crawl
 
 on:
-  # schedule:
-  #   # 火曜・金曜 3:43（日本時間）。GitHub の混雑で数時間〜1日近く遅れることがある（Deploy の実測：最大21時間）
-  #   - cron: '43 3 * * 2,5'
-  #     timezone: 'Asia/Tokyo'
+  schedule:
+    # 火曜・金曜 3:43（日本時間）。GitHub の混雑で数時間〜1日近く遅れることがある（Deploy の実測：最大21時間）
+    - cron: '43 3 * * 2,5'
+      timezone: 'Asia/Tokyo'
   workflow_dispatch:
     inputs:
       printer:
