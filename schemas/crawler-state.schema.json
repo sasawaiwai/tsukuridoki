@@ -17,7 +17,9 @@
       "last_modified": { "type": ["string", "null"] },
       "last_fetched_at": { "type": ["string", "null"], "format": "date-time" },
       "fetch_status": { "enum": ["ok", "not_modified", "not_found", "blocked", "error"] },
-      "http_status": { "type": ["integer", "null"] }
+      "http_status": { "type": ["integer", "null"] },
+      "last_attempted_at": { "type": ["string", "null"], "format": "date-time" },
+      "consecutive_failures": { "type": "integer", "minimum": 0 }
     }
   }
 }

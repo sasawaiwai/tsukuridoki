@@ -23,6 +23,10 @@ export interface StateEntry {
   last_fetched_at: string | null;
   fetch_status: FetchStatus;
   http_status: number | null;
+  /** 最後に取得を試した日時（成功・失敗とも。取れないURLが巡回の先頭に居続けないよう、並べ替えに使う。監査 DATA-1・OPS-2） */
+  last_attempted_at: string | null;
+  /** 連続して取れなかった回数（ページなし・拒否・エラー）。取れたら0に戻す（監査 OPS-2） */
+  consecutive_failures: number;
 }
 
 const HEADER = `# 巡回の記録（npm run crawl が書き換える。手で編集しない）
@@ -42,6 +46,8 @@ function ordered(e: Partial<StateEntry> & Pick<StateEntry, 'url' | 'printer_id'>
     last_fetched_at: e.last_fetched_at ?? null,
     fetch_status: e.fetch_status ?? 'error',
     http_status: e.http_status ?? null,
+    last_attempted_at: e.last_attempted_at ?? null,
+    consecutive_failures: e.consecutive_failures ?? 0,
   };
 }
 
@@ -69,7 +75,8 @@ export function saveState(entries: StateEntry[], file = STATE_FILE): void {
  * - content_hash・content_chars・etag・last_modified：ok のときだけ（失敗しても前回のハッシュは消さない）
  * - reviewed_hash：巡回では書き換えない（確認して反映したときだけ。review apply）
  * - last_fetched_at：ok・not_modified のときだけ
- * - fetch_status・http_status：毎回
+ * - fetch_status・http_status・last_attempted_at：毎回
+ * - consecutive_failures：ok・not_modified で0、それ以外は1増やす
  */
 export function applyResult(
   prev: StateEntry | undefined,
@@ -89,6 +96,8 @@ export function applyResult(
   if (result.fetch_status === 'ok' || result.fetch_status === 'not_modified') entry.last_fetched_at = now;
   entry.fetch_status = result.fetch_status;
   entry.http_status = result.http_status;
+  entry.last_attempted_at = now;
+  entry.consecutive_failures = result.fetch_status === 'ok' || result.fetch_status === 'not_modified' ? 0 : entry.consecutive_failures + 1;
   return entry;
 }
 

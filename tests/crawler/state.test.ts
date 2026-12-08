@@ -21,6 +21,8 @@ const prev: StateEntry = {
   last_fetched_at: '2026-09-29T05:00:00+09:00',
   fetch_status: 'ok',
   http_status: 200,
+  last_attempted_at: '2026-09-29T05:00:00+09:00',
+  consecutive_failures: 0,
 };
 
 function result(overrides: Partial<FetchResult>): FetchResult {
@@ -82,6 +84,8 @@ test('applyResult：初めてのURL', () => {
     last_fetched_at: NOW,
     fetch_status: 'ok',
     http_status: 200,
+    last_attempted_at: NOW,
+    consecutive_failures: 0,
   });
 });
 
@@ -98,4 +102,25 @@ test('saveState / loadState：印刷所・URL順で保存し、読み戻せる',
 
 test('nowJst：日本時間の日時', () => {
   assert.equal(nowJst(new Date('2026-10-05T20:00:00Z')), '2026-10-06T05:00:00+09:00');
+});
+
+test('applyResult：試した日時は毎回、連続失敗の回数は取れなかったら増やし、取れたら0に戻す（監査 OPS-2）', () => {
+  const failed1 = applyResult(prev, base, result({ fetch_status: 'error', http_status: null, html: null }), null, NOW);
+  assert.equal(failed1.consecutive_failures, 1);
+  assert.equal(failed1.last_attempted_at, NOW);
+  assert.equal(failed1.last_fetched_at, prev.last_fetched_at);
+  const failed2 = applyResult(failed1, base, result({ fetch_status: 'not_found', http_status: 404, html: null }), null, '2026-10-09T05:00:00+09:00');
+  assert.equal(failed2.consecutive_failures, 2);
+  const back = applyResult(failed2, base, result({ fetch_status: 'not_modified', http_status: 304, html: null }), null, '2026-10-13T05:00:00+09:00');
+  assert.equal(back.consecutive_failures, 0);
+  assert.equal(back.last_fetched_at, '2026-10-13T05:00:00+09:00');
+});
+
+test('loadState：項目を足す前の記録は、試した日時 null・連続失敗 0 として読む', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'state-'));
+  const file = join(dir, 'state.yaml');
+  writeFileSync(file, `- url: ${base.url}\n  printer_id: example\n  content_hash: null\n  etag: null\n  last_modified: null\n  last_fetched_at: null\n  fetch_status: ok\n  http_status: 200\n`);
+  const [e] = loadState(file);
+  assert.equal(e.last_attempted_at, null);
+  assert.equal(e.consecutive_failures, 0);
 });

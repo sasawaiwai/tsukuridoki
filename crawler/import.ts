@@ -29,14 +29,15 @@ export interface CrawlMeta {
   event: string | null;
   /** 巡回対象。printer が null なら間隔が来ている全社 */
   target: { printer: string | null; max_urls: number | null };
-  outcome: '成功' | '一部失敗';
+  /** 途中で打ち切り：時間切れなどで全社を回りきれなかった（回り終えた印刷所の分だけ入っている。監査 PERF-1） */
+  outcome: '成功' | '一部失敗' | '途中で打ち切り';
   counts: Record<string, number>;
   started_at: string;
   finished_at: string;
 }
 
 /** 巡回が書き換える項目（applyResult）。printer_id も Actions で変わってはいけないので比べる */
-const CRAWL_FIELDS = ['printer_id', 'content_hash', 'content_chars', 'etag', 'last_modified', 'last_fetched_at', 'fetch_status', 'http_status'] as const;
+const CRAWL_FIELDS = ['printer_id', 'content_hash', 'content_chars', 'etag', 'last_modified', 'last_fetched_at', 'fetch_status', 'http_status', 'last_attempted_at', 'consecutive_failures'] as const;
 
 const crawlPart = (e: StateEntry) => JSON.stringify(CRAWL_FIELDS.map((f) => e[f]));
 const sameCrawl = (a: StateEntry, b: StateEntry) => crawlPart(a) === crawlPart(b);
@@ -104,7 +105,7 @@ export function checkMeta(meta: unknown, runId: string): string | null {
   if (String(m.run_id) !== runId) return `${META_FILE} の実行ID（${m.run_id}）が、指定した実行（${runId}）と違います`;
   if (typeof m.base_commit !== 'string' || !/^[0-9a-f]{40}$/.test(m.base_commit)) return `${META_FILE} に元のコミットがありません`;
   if (!m.target || typeof m.target !== 'object') return `${META_FILE} に巡回対象がありません`;
-  if (m.outcome !== '成功' && m.outcome !== '一部失敗') return `${META_FILE} の実行結果が読めません`;
+  if (m.outcome !== '成功' && m.outcome !== '一部失敗' && m.outcome !== '途中で打ち切り') return `${META_FILE} の実行結果が読めません`;
   return null;
 }
 
@@ -174,6 +175,7 @@ async function main(): Promise<void> {
     console.log(`元のコミット：${m.base_commit.slice(0, 7)}`);
     console.log(`巡回対象：${describeTarget(m.target)}`);
     console.log(`実行結果：${m.outcome}　${Object.entries(m.counts ?? {}).map(([k, v]) => `${k} ${v}`).join(' / ')}`);
+    if (m.outcome === '途中で打ち切り') console.log('※ 途中で打ち切られた巡回です。回り終えた印刷所の分だけ取り込みます（残りは次回の巡回で回ります）');
 
     const { merged, updated, added, conflicts } = mergeState(baseState(m.base_commit), loadState(), parseState(raw));
     if (conflicts.length > 0) {

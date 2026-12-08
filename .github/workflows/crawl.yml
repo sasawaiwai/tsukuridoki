@@ -1,10 +1,15 @@
 # 巡回：GitHub のサーバーから印刷所サイトを巡回する（仕様書61章）
 # どの実行でも develop を巡回し、結果（state.yaml と meta.json）を artifact に置く。手元で npm run crawl:import で取り込む
 # リポジトリには書き込まない。本文はログにも artifact にも出さない（7-2）
-# 週1回の定期実行は、手動実行で確かめてから別の変更で加える（61-5）
+# 定期実行（火曜・金曜）は下の schedule のコメントを外すと有効になる。有効化は運営者の承認後
+# 定期実行は main にあるこのファイルでしか動かない。コメントのまま main に取り込んでも定期実行は始まらない
 name: Crawl
 
 on:
+  # schedule:
+  #   # 火曜・金曜 3:43（日本時間）。GitHub の混雑で数時間〜1日近く遅れることがある（Deploy の実測：最大21時間）
+  #   - cron: '43 3 * * 2,5'
+  #     timezone: 'Asia/Tokyo'
   workflow_dispatch:
     inputs:
       printer:
@@ -38,6 +43,8 @@ jobs:
           cache: npm
       - run: npm ci
       - name: 巡回
+        # ジョブ全体（60分）より先に止め、回り終えた印刷所の分を次の手順で artifact に残す（監査 PERF-1）
+        timeout-minutes: 50
         env:
           PRINTER: ${{ inputs.printer }}
           MAX_URLS: ${{ inputs.max_urls }}
@@ -48,6 +55,8 @@ jobs:
           if [ -n "$MAX_URLS" ]; then args+=(--max-urls="$MAX_URLS"); fi
           npm run crawl -- "${args[@]}"
       - uses: actions/upload-artifact@v7
+        # 巡回が時間切れ・途中で失敗しても、書き出し済みの途中結果を残す（手動で取り消したときは残さない）
+        if: ${{ !cancelled() }}
         with:
           name: crawl-result
           path: crawl-result/

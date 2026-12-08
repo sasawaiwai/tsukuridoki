@@ -284,3 +284,78 @@ test('crawlPrinter：follow_links が false なら、一覧ページのリンク
   assert.deepEqual(Object.keys(outcomes(rows)), ['/fair/']);
   assert.deepEqual([...state.keys()].map((u) => u.replace(origin, '')), ['/fair/']);
 });
+
+// ---- 火曜・金曜の定期巡回と間隔 ----
+
+/** 日本時間の日時 */
+const at = (local: string) => new Date(`${local}+09:00`);
+
+/** 火曜→金曜→火曜→金曜の定期巡回（3:43 予定。遅れを含む）で、巡回した回を返す */
+async function tueFri(interval: number | undefined, times: string[]): Promise<boolean[]> {
+  fairSite();
+  const state = new Map<string, StateEntry>();
+  const p = printer(interval === undefined ? {} : { crawl_interval_days: interval });
+  const crawled: boolean[] = [];
+  for (const t of times) {
+    const rows = await crawlPrinter(p, state, context({ force: false, now: at(t) }));
+    crawled.push(rows[0].outcome !== '対象外');
+  }
+  return crawled;
+}
+
+const ON_TIME = ['2026-12-08T03:43:00', '2026-12-11T03:43:00', '2026-12-15T03:43:00', '2026-12-18T03:43:00'];
+// 火曜の回が21時間遅れて水曜 0:43 に始まった（Deploy で実測した最大の遅れ）
+const TUE_LATE = ['2026-12-09T00:43:00', '2026-12-11T03:43:00', '2026-12-15T03:43:00', '2026-12-18T03:43:00'];
+
+test('間隔：今の値（7日）のままだと、火金の定期巡回でも金曜の回は飛ばされ、週1回になる', async () => {
+  assert.deepEqual(await tueFri(7, ON_TIME), [true, false, true, false]);
+  assert.deepEqual(await tueFri(undefined, ON_TIME), [true, false, true, false]); // 未設定は7日
+});
+
+test('間隔：3日なら予定どおりのとき火金とも回るが、火曜の回が遅れると金曜が飛ぶ', async () => {
+  assert.deepEqual(await tueFri(3, ON_TIME), [true, true, true, true]);
+  assert.deepEqual(await tueFri(3, TUE_LATE), [true, false, true, true]);
+});
+
+test('間隔：2日なら遅れても火金とも回る。手動で翌日にもう一度起動しても飛ばす', async () => {
+  assert.deepEqual(await tueFri(2, ON_TIME), [true, true, true, true]);
+  assert.deepEqual(await tueFri(2, TUE_LATE), [true, true, true, true]);
+  assert.deepEqual(await tueFri(2, ['2026-12-08T03:43:00', '2026-12-09T10:00:00']), [true, false]);
+});
+
+test('間隔：手動のみ（manual_only）の印刷所は、火金の定期巡回でも取りに行かない', async () => {
+  fairSite();
+  let hits = 0;
+  const original = routes['/fair/'];
+  routes['/fair/'] = (req, res) => {
+    hits++;
+    original(req, res);
+  };
+  const rows = await crawlPrinter(printer({ crawl_policy: 'manual_only', crawl_interval_days: 2 }), new Map(), context({ force: false, now: at(ON_TIME[0]) }));
+  assert.equal(rows[0].outcome, '対象外');
+  assert.equal(hits, 0);
+});
+
+test('crawlPrinter：取れないURLは「最後に試した日」が新しくなり、次回は後回しになる（監査 DATA-1）', async () => {
+  routes['/robots.txt'] = status(404);
+  routes['/fair/'] = html(`<main><p>${filler}</p></main>`);
+  routes['/dead/'] = status(500);
+  routes['/live/'] = html(`<main><p>${filler}</p></main>`);
+  const entry = (path: string, fetched: string): StateEntry => ({
+    url: `${origin}${path}`, printer_id: 'local', content_hash: null, reviewed_hash: null, content_chars: null, etag: null, last_modified: null,
+    last_fetched_at: fetched, fetch_status: 'ok', http_status: 200, last_attempted_at: null, consecutive_failures: 0,
+  });
+  const state = new Map([
+    [`${origin}/dead/`, entry('/dead/', '2026-10-01T05:00:00+09:00')],
+    [`${origin}/live/`, entry('/live/', '2026-11-01T05:00:00+09:00')],
+  ]);
+  const first = await crawlPrinter(printer(), state, context({ maxUrls: 2, now: at('2026-12-08T03:43:00') }));
+  assert.deepEqual(first.filter((r) => r.outcome !== '対象外').map((r) => r.url.replace(origin, '')), ['/fair/', '/dead/']);
+  const dead = state.get(`${origin}/dead/`)!;
+  assert.equal(dead.consecutive_failures, 1);
+  assert.equal(dead.last_attempted_at, '2026-12-08T03:43:00+09:00');
+  assert.equal(dead.last_fetched_at, '2026-10-01T05:00:00+09:00'); // 取れた日は変えない
+  // 次回は、取れなかったURLより、まだ試していないURLが先
+  const second = await crawlPrinter(printer(), state, context({ maxUrls: 2, now: at('2026-12-11T03:43:00') }));
+  assert.deepEqual(second.filter((r) => r.outcome !== '対象外').map((r) => r.url.replace(origin, '')), ['/fair/', '/live/']);
+});
