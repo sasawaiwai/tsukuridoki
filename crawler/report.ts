@@ -1,6 +1,6 @@
 // 巡回の状況レポート（読み取りだけ。巡回・取り込み・データの書き換えはしない）
 //   npm run report                       画面に出す（GitHub の実行記録は gh で読む）
-//   npm run report -- --out=<file.md>    Markdown に書き出す（リポジトリの外を指定する）
+//   npm run report -- --out=<file.md>    Markdown に書き出す（リポジトリの外を指定する。末尾が / ならそのフォルダに 巡回レポート_日付.md）
 //   npm run report -- --json=<file>      状態を JSON に書き出す（ほかの画面から読むため）
 //   npm run report -- --notify           Mac の通知センターに1行で知らせる
 //   npm run report -- --offline          GitHub を読まずに、手元の記録だけで作る
@@ -294,7 +294,7 @@ async function main(): Promise<void> {
   });
 
   const markdown = renderMarkdown(status, printers);
-  if (values.out) writeFileSync(values.out, `${markdown}\n`);
+  if (values.out) writeFileSync(values.out.endsWith('/') ? join(values.out, `巡回レポート_${nowJst(now).slice(0, 10)}.md`) : values.out, `${markdown}\n`);
   else console.log(markdown);
   if (values.json) {
     const { lists: _lists, ...rest } = status;
