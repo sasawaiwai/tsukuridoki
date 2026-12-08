@@ -6,7 +6,7 @@ import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, symlinkSync
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { parse, stringify } from 'yaml';
-import { buildFair, diffFields, endedPeriodChanges, isPending, splitSentences } from '../../crawler/review.ts';
+import { buildFair, diffFields, endedPeriodChanges, isPending, recordPath, splitSentences } from '../../crawler/review.ts';
 import type { StateEntry } from '../../crawler/state.ts';
 
 const REPO = process.cwd();
@@ -340,4 +340,18 @@ test('apply：同じURLの既存フェア（確認A）・重ならない新し�
   assert.match(r.stdout, /別の回の可能性があります/);
   assert.match(r.stdout, /抽出結果にない項目（前の値が残ります）：.*conditions_text/);
   assert.match(r.stdout, /記録の種類：更新（updated/);
+});
+
+test('recordPath：同じ日・同じURLでも中身が違えば番号を付けて残し、同じ中身なら同じファイルを使う（監査 DATA-5）', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'tsukuridoki-record-'));
+  const base = '2026-12-08-abcd1234';
+  const first = recordPath(dir, base, 'A');
+  assert.equal(first, join(dir, `${base}.json`)); // 1件目は従来どおりの名前
+  writeFileSync(first, 'A');
+  assert.equal(recordPath(dir, base, 'A'), first); // やり直しで同じ中身なら増やさない
+  const second = recordPath(dir, base, 'B');
+  assert.equal(second, join(dir, `${base}-2.json`)); // 中身が違えば上書きしない
+  writeFileSync(second, 'B');
+  assert.equal(recordPath(dir, base, 'B'), second);
+  assert.equal(recordPath(dir, base, 'C'), join(dir, `${base}-3.json`));
 });

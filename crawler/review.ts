@@ -103,6 +103,18 @@ const short = (hash: string) => hash.replace(/^sha256:/, '').slice(0, 8);
 const urlKey = (url: string) => createHash('sha256').update(url).digest('hex').slice(0, 8);
 const today = () => nowJst().slice(0, 10);
 
+/**
+ * 抽出結果の記録の置き場所（監査 DATA-5）。
+ * 同じ日・同じURLの記録がすでにあり、中身が違うとき（訂正のやり直しなど）は、上書きせず「-2」「-3」…と番号を付けて残す。
+ * 中身がまったく同じなら同じファイルを使う（apply のやり直しで記録が増えない）。1件目のファイル名は従来どおり
+ */
+export function recordPath(dir: string, base: string, text: string): string {
+  for (let n = 1; ; n++) {
+    const path = join(dir, `${base}${n === 1 ? '' : `-${n}`}.json`);
+    if (!existsSync(path) || readFileSync(path, 'utf8') === text) return path;
+  }
+}
+
 /** 一時ファイルに書いてから置き換える（置き換えは一瞬で終わるので、書きかけの状態が残らない） */
 function writeAtomic(path: string, text: string): void {
   mkdirSync(dirname(path), { recursive: true });
@@ -538,8 +550,9 @@ function apply(file: string | undefined, yes: boolean, correct: Set<string>, all
     writeAtomic(path, text);
   };
   for (const plan of plans) write(plan.path, stringify(plan.fair, { lineWidth: 0 }));
-  const record = join(REVIEWS_DIR, data.printer_id, `${date}-${urlKey(data.source_url)}.json`);
-  write(record, `${JSON.stringify(data, null, 2)}\n`);
+  const recordText = `${JSON.stringify(data, null, 2)}\n`;
+  const record = recordPath(join(REVIEWS_DIR, data.printer_id), `${date}-${urlKey(data.source_url)}`, recordText);
+  write(record, recordText);
 
   const check = spawnSync(process.execPath, [join(process.cwd(), 'scripts', 'validate-data.mjs')], { encoding: 'utf8' });
   if (check.status !== 0) {
