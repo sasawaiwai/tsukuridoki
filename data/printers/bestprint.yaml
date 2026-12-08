@@ -12,5 +12,5 @@ link_policy: top_page_only
 crawl_policy: allowed
 terms_url: https://www.bestprints.biz/kiyaku.php
 policy_note: "自動アクセスの明示的な禁止を確認できず、robots.txt上も対象ページは禁止されていないため、低頻度巡回の対象とする（許諾を得たものではない）。robots.txtは Crawl-delay 30秒と、見積もり・ツール・会員ページ等の一部のみ禁止（間隔は巡回側が Crawl-delay に合わせる）。利用規約に自動アクセス・転載に関する条項は見当たらず（2026-11-18確認）。"
-crawl_interval_days: 7
+crawl_interval_days: 2
 last_policy_checked_at: 2026-11-18

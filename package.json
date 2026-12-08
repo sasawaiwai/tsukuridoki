@@ -1,6 +1,6 @@
 {
   "name": "tsukuridoki",
-  "version": "0.8.121",
+  "version": "0.8.124",
   "private": true,
   "type": "module",
   "engines": {
@@ -12,6 +12,7 @@
     "crawl": "node crawler/crawl.ts",
     "crawl:import": "node crawler/import.ts",
     "review": "node crawler/review.ts",
+    "report": "node crawler/report.ts",
     "test": "node --test \"tests/**/*.test.ts\"",
     "build": "npm run validate && astro build",
     "preview": "astro preview"

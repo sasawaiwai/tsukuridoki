@@ -12,5 +12,5 @@ link_policy: top_page_only
 crawl_policy: manual_only
 terms_url: null
 policy_note: "自動アクセスの明示的な禁止は確認できなかったが、ツクリドキの巡回と同じ User-Agent で robots.txt が HTTP 403（2026-11-10。http のトップも403）。サーバーが自動アクセスを拒否したものとして扱い、manual_only とする（人が通常のブラウザで公式情報を確認する）。利用規約のページは見当たらず（2026-11-10確認）。"
-crawl_interval_days: 7
+crawl_interval_days: 2
 last_policy_checked_at: 2026-11-10

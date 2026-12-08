@@ -111,7 +111,9 @@ export async function crawlPrinter(printer: Printer, state: Map<string, StateEnt
       if (ctx.robots.get(origin)?.kind !== 'unavailable') row(url, '対象外', reason);
       else if (!reportedOrigins.has(origin)) row(`${origin}/robots.txt`, '対象外', `${reason}。このサイトは今回巡回しません`);
       reportedOrigins.add(origin);
-      if (prev && reason === ROBOTS_DENIED) state.set(url, { ...prev, fetch_status: 'blocked', http_status: null });
+      if (prev && reason === ROBOTS_DENIED) {
+        state.set(url, { ...prev, fetch_status: 'blocked', http_status: null, last_attempted_at: nowJst(ctx.now), consecutive_failures: prev.consecutive_failures + 1 });
+      }
       return [];
     }
 
@@ -167,10 +169,12 @@ export async function crawlPrinter(printer: Printer, state: Map<string, StateEnt
     ctx.onLinks?.(indexUrl, newLinks);
   }
 
-  // ② 残りを優先順に：watch_urls → 新規リンク → 記録済みのURLを最後に取れた日が古い順（4-2）
+  // ② 残りを優先順に：watch_urls → 新規リンク → 記録済みのURLを最後に試した日が古い順（4-2）
+  // 「最後に取れた日」で並べると、取れなくなったURLがいつまでも先頭に来て上限を食うため、「最後に試した日」で並べる（監査 DATA-1）
+  const attempted = (e: StateEntry) => e.last_attempted_at ?? e.last_fetched_at ?? '';
   const stored = known
     .filter((e) => e.url !== indexUrl)
-    .sort((a, b) => (a.last_fetched_at ?? '').localeCompare(b.last_fetched_at ?? ''))
+    .sort((a, b) => attempted(a).localeCompare(attempted(b)))
     .map((e) => e.url);
   const newSet = new Set(newLinks);
   const maxUrls = Math.min(ctx.maxUrls ?? MAX_URLS_PER_PRINTER, MAX_URLS_PER_PRINTER);
@@ -216,14 +220,31 @@ export function countRows(rows: Row[]): Record<string, number> {
   return Object.fromEntries(ORDER.map((o) => [o, rows.filter((r) => r.outcome === o).length]));
 }
 
-function summaryMarkdown(rows: Row[], printers: Printer[], wrote: string): string {
+/** 連続して取れていないURL（2回以上）。ジョブの概要欄に出す（監査 OPS-2） */
+export function repeatedFailures(entries: StateEntry[], printers: Printer[]): StateEntry[] {
+  const allowed = new Set(printers.filter((p) => p.crawl_policy === 'allowed').map((p) => p.printer_id));
+  return entries.filter((e) => allowed.has(e.printer_id) && e.consecutive_failures >= 2);
+}
+
+function summaryMarkdown(rows: Row[], printers: Printer[], wrote: string, entries: StateEntry[]): string {
   const name = new Map(printers.map((p) => [p.printer_id, p.name]));
   const cell = (s: string) => s.replace(/\|/g, '\\|');
+  const failing = repeatedFailures(entries, printers);
   const lines = [
     '## 巡回結果',
     '',
     countLine(rows),
     '',
+    ...(failing.length > 0
+      ? [
+          `### 続けて取れていないURL（2回以上）：${failing.length}件`,
+          '',
+          '| 印刷所 | 連続 | 最後に取れた日 | URL |',
+          '|---|---|---|---|',
+          ...failing.map((e) => `| ${cell(name.get(e.printer_id) ?? e.printer_id)} | ${e.consecutive_failures}回 | ${e.last_fetched_at?.slice(0, 10) ?? 'なし'} | ${cell(e.url)} |`),
+          '',
+        ]
+      : []),
     '| 印刷所 | 結果 | URL | 文字数 | メモ |',
     '|---|---|---|---|---|',
     ...rows.map((r) => `| ${cell(name.get(r.printer_id) ?? r.printer_id)} | ${r.outcome} | ${cell(r.url)} | ${r.chars ?? ''} | ${cell(r.detail)} |`),
@@ -294,30 +315,34 @@ async function main(): Promise<void> {
     onLinks: values['show-text'] ? (url, links) => console.log(`\n----- ${url} の新規リンク（${links.length}件） -----\n${links.join('\n')}\n-----\n`) : undefined,
   };
 
+  // Actions ではリポジトリの state.yaml を書き換えず、巡回結果を --out に書き出す（artifact にして手元で取り込む。61-2・61-3）
+  const toArtifact = inActions && Boolean(values.out) && !values.dry;
+  const meta = (rows: Row[], finished: boolean): CrawlMeta => ({
+    run_id: process.env.GITHUB_RUN_ID ?? '',
+    run_attempt: process.env.GITHUB_RUN_ATTEMPT ?? null,
+    base_commit: baseCommit,
+    event: process.env.GITHUB_EVENT_NAME ?? null,
+    target: { printer: values.printer ?? null, max_urls: maxUrls ?? null },
+    outcome: !finished ? '途中で打ち切り' : rows.some((r) => r.outcome === '失敗') ? '一部失敗' : '成功',
+    counts: countRows(rows),
+    started_at: startedAt,
+    finished_at: nowJst(),
+  });
+
   const rows: Row[] = [];
   for (const printer of targets) {
     console.log(`▶ ${printer.name}`);
     const result = await crawlPrinter(printer, state, ctx);
     printRows(result);
     rows.push(...result);
+    // 1社終わるごとに途中結果を書き出す。時間切れで打ち切られても、回り終えた分は artifact に残る（監査 PERF-1）
+    if (toArtifact) writeResult(values.out!, [...state.values()], meta(rows, false));
   }
 
-  // Actions ではリポジトリの state.yaml を書き換えず、巡回結果を --out に書き出す（artifact にして手元で取り込む。61-2・61-3）
   // 手元では、何も取得しなかったとき（全社が対象外など）は書き換えない
   let message: string;
-  if (inActions && values.out && !values.dry) {
-    const meta: CrawlMeta = {
-      run_id: process.env.GITHUB_RUN_ID ?? '',
-      run_attempt: process.env.GITHUB_RUN_ATTEMPT ?? null,
-      base_commit: baseCommit,
-      event: process.env.GITHUB_EVENT_NAME ?? null,
-      target: { printer: values.printer ?? null, max_urls: maxUrls ?? null },
-      outcome: rows.some((r) => r.outcome === '失敗') ? '一部失敗' : '成功',
-      counts: countRows(rows),
-      started_at: startedAt,
-      finished_at: nowJst(),
-    };
-    writeResult(values.out, [...state.values()], meta);
+  if (toArtifact) {
+    writeResult(values.out!, [...state.values()], meta(rows, true));
     message = '巡回結果を artifact に置きました（手元で npm run crawl:import で取り込む）';
   } else {
     const changed = JSON.stringify([...state.values()]) !== JSON.stringify(loaded);
@@ -326,7 +351,7 @@ async function main(): Promise<void> {
     message = write ? 'data/crawler/state.yaml を更新しました' : 'state.yaml は書き換えていません';
   }
   console.log(`\n${countLine(rows)}\n${message}`);
-  if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, summaryMarkdown(rows, printers, message));
+  if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, summaryMarkdown(rows, printers, message, [...state.values()]));
 }
 
 if (import.meta.main) await main();

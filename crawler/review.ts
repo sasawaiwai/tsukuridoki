@@ -169,7 +169,10 @@ function list(): void {
     for (const printerId of [...new Set(failing.map((e) => e.printer_id))]) {
       const entries = failing.filter((e) => e.printer_id === printerId);
       console.log(`▶ ${printers.get(printerId)?.name ?? printerId}（${entries.length}件）`);
-      for (const e of entries) console.log(`  ${e.fetch_status === 'blocked' ? '拒否' : '失敗'}　最後に取れた日：${e.last_fetched_at?.slice(0, 10) ?? 'なし'}  ${e.url}`);
+      for (const e of entries) {
+        const streak = e.consecutive_failures > 0 ? `${e.consecutive_failures}回連続　` : '';
+        console.log(`  ${e.fetch_status === 'blocked' ? '拒否' : '失敗'}　${streak}最後に取れた日：${e.last_fetched_at?.slice(0, 10) ?? 'なし'}  ${e.url}`);
+      }
     }
   }
   console.log('\n本文の確認：npm run review -- show <URL>\n');

@@ -14,5 +14,5 @@ link_policy: top_page_only
 crawl_policy: allowed
 terms_url: https://nanairodo.jp/terms/
 policy_note: "自動アクセスの明示的な禁止を確認できず、robots.txt上も対象ページは禁止されていないため、低頻度巡回の対象とする（許諾を得たものではない）。利用規約・免責事項・プライバシーポリシーに自動アクセス・転載・リンクの記載なし。robots.txtは /wp-admin/ のみ禁止（2026-10-15確認）。"
-crawl_interval_days: 7
+crawl_interval_days: 2
 last_policy_checked_at: 2026-10-15
