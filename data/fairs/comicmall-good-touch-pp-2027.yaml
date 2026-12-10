@@ -14,6 +14,7 @@ end_date_precision: day
 usable_until: 2027-03-01
 usable_until_text: 03/01(月)午前11時まで
 usable_until_precision: day
+deadline_time: '11:00'
 deadline_type: event
 event_name: 最高の出会いにグータッチ!（HARU COMIC CITY 大阪 2027内 プチオンリー）
 event_date: 2027-03-07

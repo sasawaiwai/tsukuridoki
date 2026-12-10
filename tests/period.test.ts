@@ -13,10 +13,14 @@ import {
   isEndingSoon,
   isNew,
   isUpdated,
+  deadlineTimePassed,
+  nowTimeJST,
   todayJST,
   viewDate,
   type ViewKey,
 } from '../src/lib/period.ts';
+import { markDeadlinePassed } from '../src/lib/data.ts';
+import { pickTickets } from '../src/lib/tickets.ts';
 
 function fair(overrides: Partial<Fair>): Fair {
   return {
@@ -215,4 +219,64 @@ test('カードの状態ラベル：1個だけ・優先順位どおり', () => {
   assert.equal(label({ published_at: '2026-09-01', end_date: '2026-10-12' }), null);
   assert.equal(label({ published_at: '2026-09-01' }), null); // なくなり次第終了
   assert.equal(label({ end_date: '2026-10-03' }), '終了');
+});
+
+// ---- 締切の時刻（仕様書66章） ----
+
+test('nowTimeJST：日本時間の時刻（HH:MM、24時間制）', () => {
+  assert.equal(nowTimeJST(new Date('2026-12-09T00:59:00Z')), '09:59');
+  assert.equal(nowTimeJST(new Date('2026-12-09T01:00:00Z')), '10:00');
+  assert.equal(nowTimeJST(new Date('2026-12-09T15:00:00Z')), '00:00'); // 日本時間では翌日の0時
+});
+
+test('締切の時刻：直前・同時刻・直後・翌日', () => {
+  const f = fair({ usable_until: '2026-12-09', deadline_time: '10:00' });
+  assert.equal(deadlineTimePassed(f, '2026-12-09', '09:59'), false); // 直前
+  assert.equal(deadlineTimePassed(f, '2026-12-09', '10:00'), true); // 同時刻で終了
+  assert.equal(deadlineTimePassed(f, '2026-12-09', '10:01'), true); // 直後
+  assert.equal(deadlineTimePassed(f, '2026-12-08', '23:59'), false); // 前日
+  assert.equal(deadlineTimePassed(f, '2026-12-10', '00:00'), true); // 翌日
+});
+
+test('締切の時刻：書かれていない・期間限定でないものは補わない', () => {
+  assert.equal(deadlineTimePassed(fair({ usable_until: '2026-12-09' }), '2026-12-09', '23:59'), false); // 時刻なし
+  assert.equal(deadlineTimePassed(fair({ timing_type: 'ongoing', deadline_time: '10:00' }), '2026-12-09', '23:59'), false); // 常設
+  assert.equal(deadlineTimePassed(fair({ deadline_time: '10:00' }), '2026-12-09', '23:59'), false); // 終了日なし
+  assert.equal(deadlineTimePassed(fair({ end_date: '2026-12-09', deadline_time: '10:00' }), '2026-12-09', '10:00'), true); // end_date でも判定
+});
+
+test('締切の時刻：日付またぎ（0時締切は、その日になった時点で終了）', () => {
+  const f = fair({ usable_until: '2026-12-10', deadline_time: '00:00' });
+  assert.equal(deadlineTimePassed(f, '2026-12-09', '23:59'), false);
+  assert.equal(deadlineTimePassed(f, '2026-12-10', '00:00'), true);
+});
+
+test('ビルドの時刻で印を付ける：12/9 10:00締切（日本時間の 9:59・10:00・10:01）', () => {
+  const f = fair({ start_date: '2026-11-04', usable_until: '2026-12-09', deadline_time: '10:00' });
+  const at = (iso: string) => markDeadlinePassed([f], new Date(iso))[0];
+  assert.equal(at('2026-12-09T00:59:00Z').deadline_passed, undefined);
+  assert.equal(at('2026-12-09T01:00:00Z').deadline_passed, true);
+  assert.equal(at('2026-12-09T01:01:00Z').deadline_passed, true);
+  assert.equal(markDeadlinePassed([f], new Date('2026-12-09T01:00:00Z'))[0] === f, false); // 元のデータは書き換えない
+  assert.equal(f.deadline_passed, undefined);
+});
+
+test('締切の時刻を過ぎたら、当日でも開催中・終了間近・チケットから外れ「終了」になる', () => {
+  const day = '2026-12-09';
+  const before = fair({ fair_id: 'before', start_date: '2026-11-04', usable_until: day, deadline_time: '10:00' });
+  const after = { ...before, fair_id: 'after', deadline_passed: true };
+
+  // 直前：本日終了として開催中に残る
+  assert.equal(getStatus(before, day), 'active');
+  assert.equal(inView(before, 'now', day), true);
+  assert.equal(isEndingSoon(before, day), true);
+  assert.equal(cardLabel(before, day)?.text, '本日終了');
+
+  // 過ぎた後：終了
+  assert.equal(getStatus(after, day), 'expired');
+  for (const view of ['now', 'this-month', 'this-year', 'new'] as ViewKey[]) assert.equal(inView(after, view, day), false, view);
+  assert.equal(isEndingSoon(after, day), false);
+  assert.equal(endingLabel(after, day), null);
+  assert.equal(cardLabel(after, day)?.text, '終了');
+  assert.deepEqual(pickTickets('now', [before, after], day).map((f) => f.fair_id), ['before']);
 });

@@ -15,6 +15,7 @@ end_date_precision: day
 usable_until: 2027-01-28
 usable_until_text: 1/28(木)午前10時まで（無線綴じ・中綴じ。中ミシン綴じはより早い）
 usable_until_precision: day
+deadline_time: '10:00'
 benefit_types:
   - free_option
 free_options:

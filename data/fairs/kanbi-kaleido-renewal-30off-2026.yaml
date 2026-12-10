@@ -12,6 +12,7 @@ source_type: official_fair
 end_date: 2026-12-14
 end_date_text: 12.14(月)朝8時（カレイド表紙スタンダード本）
 end_date_precision: day
+deadline_time: '08:00'
 deadline_type: event
 event_name: コミックマーケット109
 event_date: 2026-12-29

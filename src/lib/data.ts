@@ -4,6 +4,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import type { Fair, Foil, Paper, Printer, Process, SiteData, Tag } from './types.ts';
+import { deadlineTimePassed, nowTimeJST, todayJST } from './period.ts';
 
 export const DATA_DIR = join(process.cwd(), 'data');
 
@@ -39,9 +40,19 @@ export function loadSiteData(): SiteData {
   return readSiteData();
 }
 
+/**
+ * 締切の時刻（deadline_time）を過ぎたフェアに deadline_passed を付ける（仕様書66章）。
+ * 静的なサイトなので、判定はビルドした時刻で行う（次のビルドまで表示は変わらない）
+ */
+export function markDeadlinePassed(fairs: Fair[], now: Date = new Date()): Fair[] {
+  const today = todayJST(now);
+  const time = nowTimeJST(now);
+  return fairs.map((fair) => (deadlineTimePassed(fair, today, time) ? { ...fair, deadline_passed: true } : fair));
+}
+
 function readSiteData(): SiteData {
   return {
-    fairs: readYamlDir<Fair>('fairs').map((f) => f.data),
+    fairs: markDeadlinePassed(readYamlDir<Fair>('fairs').map((f) => f.data)),
     printers: readYamlDir<Printer>('printers').map((f) => f.data),
     papers: readYamlDir<Paper>('papers').map((f) => f.data),
     foils: readYamlDir<Foil>('foils').map((f) => f.data),

@@ -15,6 +15,7 @@ end_date_precision: day
 usable_until: 2026-12-29
 usable_until_text: ポスタースタンドの予約〆切（1/10合わせ）12/29(火)正午
 usable_until_precision: day
+deadline_time: '12:00'
 deadline_type: event
 printing_methods:
   - offset

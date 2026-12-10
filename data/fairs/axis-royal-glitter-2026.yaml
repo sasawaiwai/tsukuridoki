@@ -12,6 +12,7 @@ source_type: official_fair
 end_date: 2027-01-30
 end_date_text: 1/30入稿の表紙まで対応(〆切時間 お昼12時)
 end_date_precision: day
+deadline_time: '12:00'
 benefit_types:
   - discount
 discount_rate: 30

@@ -15,6 +15,7 @@ start_date_precision: day
 end_date: 2027-01-30
 end_date_text: 2027年1月28日~1月30日正午の期間のご入稿
 end_date_precision: day
+deadline_time: '12:00'
 deadline_type: event
 event_name: VALENTINE ROSE FES 2027
 event_date: 2027-02-21

@@ -14,6 +14,7 @@ start_date_precision: day
 end_date: 2026-12-19
 end_date_text: 12月19日午前9時入稿分まで
 end_date_precision: day
+deadline_time: '09:00'
 deadline_type: event
 event_delivery_only: true
 benefit_types:
