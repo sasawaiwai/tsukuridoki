@@ -65,6 +65,11 @@
     "usable_until_text": { "$ref": "#/definitions/textOrNull" },
     "usable_from_precision": { "$ref": "#/definitions/precision" },
     "usable_until_precision": { "$ref": "#/definitions/precision" },
+    "deadline_time": {
+      "description": "締切の時刻（HH:MM、日本時間）。公式に時刻が明記されているときだけ書く。判定に使う終了日（usable_until、なければ end_date）の時刻（仕様書66章）",
+      "type": ["string", "null"],
+      "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+    },
 
     "timing_type": {
       "description": "開催タイプ。省略時は period（期間限定）。specific_dates＝入稿日限定、ongoing＝通年・常設、recurring＝定期開催（仕様書57章）",

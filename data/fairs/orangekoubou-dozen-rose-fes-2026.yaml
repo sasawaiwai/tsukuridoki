@@ -15,6 +15,7 @@ end_date_precision: day
 usable_until: 2026-12-09
 usable_until_text: 2026 12.9(水) 午前10時まで
 usable_until_precision: day
+deadline_time: '10:00'
 deadline_type: early
 event_name: DOZEN ROSE FES 2026
 benefit_types:

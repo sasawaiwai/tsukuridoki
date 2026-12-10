@@ -12,6 +12,7 @@ source_type: official_fair
 end_date: 2026-12-16
 end_date_text: 12.16(水)朝8時（通常締切。2000部以下は10%OFF）
 end_date_precision: day
+deadline_time: '08:00'
 deadline_type: event
 event_name: コミックマーケット109
 event_date: 2026-12-29

@@ -14,6 +14,7 @@ start_date_precision: day
 end_date: 2026-12-12
 end_date_text: 12月12日 12時入稿分まで
 end_date_precision: day
+deadline_time: '12:00'
 sizes:
   - B5
 printing_methods:

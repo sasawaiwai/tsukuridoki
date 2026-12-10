@@ -227,6 +227,9 @@ for (const { file, data: fair } of validFairs) {
       if (fair[key] != null) report(file, `開催タイプが ${timing} のときは ${key} を書きません（期間限定＝period のときだけ）`);
     }
   }
+  if (fair.deadline_time != null && (timing !== 'period' || (fair.usable_until ?? fair.end_date) == null)) {
+    report(file, 'deadline_time（締切の時刻）は、期間限定で終了日（usable_until か end_date）があるときだけ書きます');
+  }
   if (timing !== 'specific_dates' && fair.submission_dates) {
     report(file, 'submission_dates は開催タイプが specific_dates（入稿日限定）のときだけ書きます');
   }

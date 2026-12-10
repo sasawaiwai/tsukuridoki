@@ -22,6 +22,16 @@ export function todayJST(now: Date = new Date()): DateString {
   }).format(now);
 }
 
+/** 日本時間の今の時刻（HH:MM）。締切の時刻（deadline_time）との比較に使う */
+export function nowTimeJST(now: Date = new Date()): string {
+  return new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Tokyo',
+    hour: '2-digit',
+    minute: '2-digit',
+    hourCycle: 'h23',
+  }).format(now);
+}
+
 function toDayNumber(date: DateString): number {
   const [y, m, d] = date.split('-').map(Number);
   return Date.UTC(y, m - 1, d) / DAY_MS;
@@ -99,6 +109,17 @@ export function effectiveUntil(fair: Fair): DateString | null {
 }
 
 /**
+ * 締切の時刻を過ぎたか（仕様書66章）。期間限定で deadline_time（公式に明記された締切の時刻、日本時間）があるときだけ。
+ * 終了日（U）より後の日、または終了日の当日で締切の時刻ちょうど以降なら true。時刻の書かれていないフェアは補わない（常に false）
+ */
+export function deadlineTimePassed(fair: Fair, today: DateString, time: string): boolean {
+  if (timingType(fair) !== 'period' || !fair.deadline_time) return false;
+  const until = effectiveUntil(fair);
+  if (until === null) return false;
+  return until < today || (until === today && time >= fair.deadline_time);
+}
+
+/**
  * 状態（10-3）。
  * - 期間限定：F が null なら開始済み、U が null なら終了日不明として扱う。
  *   F・U がどちらも null（公式で開催中と確認したが日付の記載がない）も開催中（2026-10-08 変更）
@@ -114,6 +135,8 @@ export function getStatus(fair: Fair, today: DateString): FairStatus {
     if (dates.at(-1)! < today) return 'expired';
     return dates.includes(today) ? 'active' : 'upcoming';
   }
+  // 締切の時刻を過ぎた（ビルド時に data.ts が deadline_passed を付ける。仕様書66章）
+  if (fair.deadline_passed) return 'expired';
   const from = effectiveFrom(fair);
   const until = effectiveUntil(fair);
   if (from !== null && from > today) return 'upcoming';
@@ -140,6 +163,8 @@ export function usableSpans(fair: Fair, today: DateString): Span[] {
   const type = timingType(fair);
   if (isAlwaysAvailable(fair)) return [{ from: null, until: null }];
   if (type === 'specific_dates') return submissionDates(fair).map((d) => ({ from: d, until: d }));
+  // 締切の時刻を過ぎたら、終了日の当日も使えない（仕様書66章）
+  if (fair.deadline_passed) return [];
   const from = effectiveFrom(fair);
   const until = effectiveUntil(fair);
   if (until !== null) return [{ from, until }];
@@ -208,6 +233,7 @@ export function deadlineDate(fair: Fair, today: DateString): DateString | null {
 
 /** 終了間近か（38章）：今日 ≦ 期限の日 ≦ 今日＋7日 */
 export function isEndingSoon(fair: Fair, today: DateString): boolean {
+  if (fair.deadline_passed) return false;
   const deadline = deadlineDate(fair, today);
   if (deadline === null) return false;
   const days = diffDays(today, deadline);

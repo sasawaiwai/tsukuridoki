@@ -59,6 +59,10 @@ export interface Fair {
   usable_until_text?: string | null;
   usable_from_precision?: Precision | null;
   usable_until_precision?: Precision | null;
+  /** 締切の時刻（HH:MM、日本時間）。公式に時刻が明記されているときだけ。判定に使う終了日（usable_until、なければ end_date）の時刻（仕様書66章） */
+  deadline_time?: string | null;
+  /** 締切の時刻を過ぎた。ビルド時に data.ts が付ける（YAMLには書かない。仕様書66章） */
+  deadline_passed?: boolean;
 
   /** 開催タイプ。省略時は期間限定（period） */
   timing_type?: TimingType;
