@@ -6,6 +6,11 @@ fair_index_url: https://www.shimaya.net/
 fair_link_selector: 'a[href*="fair/"]'
 # 4シーズンフェアの季節ごとの詳細ページ（トップからは直接リンクされていないため、4seasonページから拾って登録）。季節が変わったら入れ替える
 watch_urls:
+  - https://www.shimaya.net/fair/winter/tokusyushi/index.html
+  - https://www.shimaya.net/fair/winter/haku/index.html
+  - https://www.shimaya.net/fair/winter/asobigami/index.html
+  - https://www.shimaya.net/fair/winter/lace/index.html
+  - https://www.shimaya.net/fair/winter/iroduri/index.html
   - https://www.shimaya.net/fair/autumn/tokusyushi/index.html
   - https://www.shimaya.net/fair/autumn/tomuson/index.html
   - https://www.shimaya.net/fair/autumn/haku/index.html

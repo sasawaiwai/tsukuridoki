@@ -14,7 +14,7 @@ end_date_precision: day
 usable_until: 2027-01-04
 usable_until_text: 01/04(月)午前11時まで
 usable_until_precision: day
-deadline_time: '11:00'
+deadline_time: 11:00
 deadline_type: event
 event_name: Elysian47
 event_date: 2027-01-10
@@ -33,7 +33,7 @@ conditions_text: |-
   表紙の紙替えオプションを希望する場合は2026年12/23(水)までに仮受付が必要。
 published_at: 2026-12-06
 discovered_at: 2026-12-06
-verified_at: 2026-12-06
+verified_at: 2026-12-12
 verification_status: verified
 history:
   - date: 2026-12-06

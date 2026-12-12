@@ -1,0 +1,44 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign/trustcolorhaku.html",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:0bd62df338b1388f1aa1fead3c6fef7e882ee82cb9d8b49fc4f0237651068bb7",
+  "content_chars": 13163,
+  "extractor": "manual",
+  "extracted_at": "2026-12-12T15:40:00+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "ryokuyou-trust-color-foil-2026",
+      "fair_name": "偏光箔押しフェア",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/trustcolorhaku.html",
+        "https://www.ryokuyou.co.jp/doujin/campaign"
+      ],
+      "summary": "偏光する「トラストカラー箔」4色（ブルー・ピンク・グリーン・パープルイリュージョン）を、箔と相性のよい特殊紙2種の表紙とセットで使える。",
+      "benefit_summary": "偏光箔4色と特殊紙表紙のセット",
+      "source_type": "official_fair",
+      "start_date": "2026-10-01",
+      "start_date_text": "2026年10月1日納品分から",
+      "start_date_precision": "day",
+      "end_date": "2028-09-30",
+      "end_date_text": "2028年9月30日納品分まで",
+      "end_date_precision": "day",
+      "printing_methods": [
+        "offset"
+      ],
+      "processes": [
+        "foil",
+        "special_paper"
+      ],
+      "benefit_types": [
+        "limited_product"
+      ],
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "用紙はベィビーフェイス スーパーホワイト180kg・OKムーンカラー ホワイトF-170（カラー表紙：カラーセット・小説本セット（カラー表紙あり）・オールカラーセット、〆切は表紙+12営業日）。\nキュリアスIR ホワイト206.5kg（色刷り表紙）はメーカー生産終了のため2026年10月17日に取扱い終了。\n背幅はB5 7mm・A5 30mmまで。\nグリーンイリュージョンは数量限定。\n記載以外の用紙・高精細箔は別途見積。\n料金は用紙・面積により異なる（公式の価格表で確認）。\n自己申告制（予約時に申請）。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-12 再確認：フェアの内容に変更なし（パープルイリュージョンは登録済み）。加工サンプルの販売（BOOTH）の案内が増えたが、フェアの内容ではない。"
+}

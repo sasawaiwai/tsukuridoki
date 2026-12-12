@@ -1,0 +1,37 @@
+fair_id: ryokuyou-thick-book-10off-2027
+slug: ryokuyou-thick-book-10off-2027
+fair_name: 春の分厚い本まつり 10%OFF
+printer_id: ryokuyou
+category: dojinshi
+sources:
+  - https://www.ryokuyou.co.jp/doujin/campaign/atsuihon.html
+  - https://www.ryokuyou.co.jp/doujin/campaign
+summary: 漫画本100ページ以上・小説本200ページ以上などの分厚い本が10%OFFになる。
+benefit_summary: 分厚い本が10%OFF
+source_type: official_fair
+start_date: 2027-02-01
+start_date_text: 2027.2.1納品分から
+start_date_precision: day
+end_date: 2027-05-31
+end_date_text: 2027.5.31納品分まで
+end_date_precision: day
+benefit_types:
+  - discount
+discount_rate: 10
+combinable: true
+application_required: true
+tags:
+  - limited_time
+conditions_text: |-
+  対象は漫画本100ページ以上・小説本200ページ以上・漫画と小説の混在は本文200ページ以上。
+  スタンダードコース・デジタルコース・スペシャルコースはセット価格、カスタムコースは本文料金から10%OFF（上限金額40万円）。
+  他の割引と併用でき、割引の合計の上限はスタンダード・カスタムが40%、デジタルが15%、スペシャルとデジタルブラックセットが10%。
+  早割〜通常〆切まで利用可（割増〆切は対象外、〆切に遅れると割引なし）。
+  自己申告制で、自動見積の「その他割引・加算」欄に「分厚い本フェア」「-10」「%」と入力（カスタムコースは個別見積フォームに記入）。
+published_at: 2026-12-12
+discovered_at: 2026-12-12
+verified_at: 2026-12-12
+verification_status: verified
+history:
+  - date: 2026-12-12
+    type: published

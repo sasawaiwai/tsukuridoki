@@ -1,0 +1,41 @@
+fair_id: comicmall-8nenme-dousoukai-pp-2027
+slug: comicmall-8nenme-dousoukai-pp-2027
+fair_name: イベント優待：8年目の同窓会
+printer_id: comicmall
+category: dojinshi
+sources:
+  - https://comicmall.jp/wiki.cgi?page=Events
+summary: 2027年2月20〜21日のWEBイベント「8年目の同窓会」の参加者は、クリアPP・マットPP加工と分納代1ヶ所分が無料になる。
+benefit_summary: 対象イベント参加でPP加工・分納代無料
+source_type: official_campaign
+end_date: 2027-02-21
+end_date_text: 2027年02月20日 22:00 〜 02月21日 21:50
+end_date_precision: day
+usable_until: 2027-02-15
+usable_until_text: 02/15(月)午前11時まで
+usable_until_precision: day
+deadline_time: 11:00
+deadline_type: event
+event_name: 8年目の同窓会
+event_date: 2027-02-20
+event_deadline: 2027-02-15
+benefit_types:
+  - free_process
+  - free_option
+processes:
+  - pp
+  - matte_pp
+application_required: true
+conditions_text: |-
+  コメント欄に「【8年目の同窓会】イベントPP優待利用」と書く。
+  自宅（2/20着）への納品で、クリアPP・マットPPの締切は02/15(月)午前11時（カバーのベルベットPP・トワイライトPPも同じ）。
+  表紙・カバーに利用可。
+  分納代は1ヶ所追加分が無料。
+  02/21(日)の自宅着も同じ締切。
+published_at: 2026-12-12
+discovered_at: 2026-12-12
+verified_at: 2026-12-12
+verification_status: verified
+history:
+  - date: 2026-12-12
+    type: published

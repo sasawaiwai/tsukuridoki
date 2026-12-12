@@ -1,0 +1,50 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign/magicsparkles_asobi.html",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:00d332daf711709f0eaa8e38e92423173c49da9d5f9dd53e05131bf8c9cea3ab",
+  "content_chars": 3530,
+  "extractor": "manual",
+  "extracted_at": "2026-12-12T15:40:00+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "ryokuyou-magic-sparkle-trepe-endpaper-2027",
+      "fair_name": "魔法のキラキラトレペ遊び紙",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/magicsparkles_asobi.html",
+        "https://www.ryokuyou.co.jp/doujin/campaign"
+      ],
+      "summary": "ブルーパールのインキでキラキラした模様を印刷したトレーシングペーパーの遊び紙を、期間限定で挟み込める。",
+      "benefit_summary": "魔法のキラキラトレペ遊び紙が使える",
+      "source_type": "official_fair",
+      "start_date": "2027-02-01",
+      "start_date_text": "2027.2.1納品分から",
+      "start_date_precision": "day",
+      "end_date": "2027-10-31",
+      "end_date_text": "2027.10.31納品分まで",
+      "end_date_precision": "day",
+      "sizes": [
+        "B5",
+        "A5",
+        "B6",
+        "bunko",
+        "shinsho"
+      ],
+      "printing_methods": [
+        "offset"
+      ],
+      "processes": [
+        "endpaper"
+      ],
+      "benefit_types": [
+        "limited_product"
+      ],
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "トレーシングペーパー（52kg）にブルーパールインキで模様を印刷した遊び紙。前倒しなし（早割〜通常〆切まで）。〆切日の3営業日前までに予約（在庫の都合で予約なし・即日発注は断られる場合あり）。対象はカラーセット・色刷表紙セット・小説本セット・オールカラーセット・デジタルオールカラーセット・デジタル小説本セット・デジタルミックスセット・ふんわりモンテシオンセット・プレミアム箔押し×トポラスFセット・デジタルブラックセット。前後に挟む場合は2倍の料金。料金はコース・部数により異なる（公式の価格表で確認）。自己申告制（予約時に申請）。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "新規ページ。対応サイズ「B5以下」は B5・A5・B6・文庫・新書、デジタル印刷は印刷方式に入れない（10/10の決定）。個別ページ本文の「当フェアは終了しました」は非表示の要素なので終了の根拠にしない（2026-10-10の決定）。"
+}
