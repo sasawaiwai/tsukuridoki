@@ -10,6 +10,7 @@ follow_links: false
 # トップのバナー・お知らせからリンクされているフェア・企画のページ
 # 季節の遊び紙フェア（asobigami_spring／summer／autumn）は季節ごとに別ページ。季節が変わったら入れ替える（しまや出版と同じ型）
 watch_urls:
+  - https://d-mate.net/option_kakou/asobigami_winter.html
   - https://d-mate.net/option_kakou/asobigami_autumn.html
   - https://d-mate.net/option_kakou/asobigami_summer.html
   - https://d-mate.net/guide/event_support.html

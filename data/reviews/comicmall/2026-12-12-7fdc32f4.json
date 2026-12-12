@@ -1,0 +1,169 @@
+{
+  "source_url": "https://comicmall.jp/wiki.cgi?page=Events",
+  "printer_id": "comicmall",
+  "content_hash": "sha256:747057a0279777a070e03a553735285616848cf2d0763d1cca7e970400679b91",
+  "content_chars": 2834,
+  "extractor": "manual",
+  "extracted_at": "2026-12-12T15:40:00+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "comicmall-elysian47-pp-2027",
+      "fair_name": "イベント優待：Elysian47",
+      "sources": [
+        "https://comicmall.jp/wiki.cgi?page=Events"
+      ],
+      "summary": "2027年1月10日の同人誌即売会「Elysian47」（札幌）の参加者は、宅配搬入でクリアPP・マットPP加工が無料になる。",
+      "benefit_summary": "対象イベント参加でPP加工無料",
+      "source_type": "official_campaign",
+      "end_date": "2027-01-10",
+      "end_date_text": "2027年1月10日(日)開催",
+      "end_date_precision": "day",
+      "usable_until": "2027-01-04",
+      "usable_until_text": "01/04(月)午前11時まで",
+      "usable_until_precision": "day",
+      "deadline_time": "11:00",
+      "deadline_type": "event",
+      "event_name": "Elysian47",
+      "event_date": "2027-01-10",
+      "event_deadline": "2027-01-04",
+      "benefit_types": [
+        "free_process"
+      ],
+      "processes": [
+        "pp",
+        "matte_pp"
+      ],
+      "application_required": true,
+      "conditions_text": "コメント欄に「【Elysian47】イベントPP優待利用」と書く。\n宅配搬入（1/9着）で、締切は01/04(月)午前11時（自宅配送も同じ締切）。\nカバーにも利用可。\nカバーのベルベットPP・トワイライトPPの締切も同じ。\n表紙の紙替えオプションを希望する場合は2026年12/23(水)までに仮受付が必要。"
+    },
+    {
+      "fair_id": "comicmall-movies-paradise-pp-2027",
+      "fair_name": "イベント優待：Movies Paradise",
+      "sources": [
+        "https://comicmall.jp/wiki.cgi?page=Events"
+      ],
+      "summary": "2027年2月20日のイベント「Movies Paradise」の参加者は、宅配搬入でクリアPP・マットPP加工が無料になる。",
+      "benefit_summary": "対象イベント参加でPP加工無料",
+      "source_type": "official_campaign",
+      "end_date": "2027-02-20",
+      "end_date_text": "2027/02/20(土)開催",
+      "end_date_precision": "day",
+      "usable_until": "2027-02-15",
+      "usable_until_text": "02/15(月)午前11時まで",
+      "usable_until_precision": "day",
+      "deadline_time": "11:00",
+      "deadline_type": "event",
+      "event_name": "Movies Paradise",
+      "event_date": "2027-02-20",
+      "event_deadline": "2027-02-15",
+      "benefit_types": [
+        "free_process"
+      ],
+      "processes": [
+        "pp",
+        "matte_pp"
+      ],
+      "application_required": true,
+      "conditions_text": "コメント欄に「【Movies Paradise】イベントPP優待利用」と書く。\n宅配搬入（到着は02/19）で、クリアPP・マットPPの締切は02/15(月)午前11時（通常入稿は02/16、カバーのベルベットPP・トワイライトPPも02/15）。\nカバーにも利用可。\n搬入要綱と搬入票の添付が必要。"
+    },
+    {
+      "fair_id": "comicmall-good-touch-pp-2027",
+      "fair_name": "イベント優待：最高の出会いにグータッチ!（HARU COMIC CITY 大阪 2027内 プチオンリー）",
+      "sources": [
+        "https://comicmall.jp/wiki.cgi?page=Events"
+      ],
+      "summary": "2027年3月7日のHARU COMIC CITY 大阪 2027内のプチオンリー「最高の出会いにグータッチ!」の参加者は、直接搬入でクリアPP・マットPP加工が無料になる。",
+      "benefit_summary": "対象プチオンリー参加でPP加工無料",
+      "source_type": "official_campaign",
+      "end_date": "2027-03-07",
+      "end_date_text": "2027-3-7（HARU COMIC CITY 大阪 2027内開催）",
+      "end_date_precision": "day",
+      "usable_until": "2027-03-01",
+      "usable_until_text": "03/01(月)午前11時まで",
+      "usable_until_precision": "day",
+      "deadline_time": "11:00",
+      "deadline_type": "event",
+      "event_name": "最高の出会いにグータッチ!（HARU COMIC CITY 大阪 2027内 プチオンリー）",
+      "event_date": "2027-03-07",
+      "event_deadline": "2027-03-01",
+      "benefit_types": [
+        "free_process"
+      ],
+      "processes": [
+        "pp",
+        "matte_pp"
+      ],
+      "application_required": true,
+      "conditions_text": "コメント欄に「【プチオンリー名】イベントPP優待利用」と書く。\n会場への直接搬入、または自宅（03/06着）への納品で、締切は03/01(月)午前11時。\nカバーにも利用可。\nカバーのベルベットPP・トワイライトPPの締切も同じ。"
+    },
+    {
+      "fair_id": "comicmall-8nenme-dousoukai-pp-2027",
+      "fair_name": "イベント優待：8年目の同窓会",
+      "sources": [
+        "https://comicmall.jp/wiki.cgi?page=Events"
+      ],
+      "summary": "2027年2月20〜21日のWEBイベント「8年目の同窓会」の参加者は、クリアPP・マットPP加工と分納代1ヶ所分が無料になる。",
+      "benefit_summary": "対象イベント参加でPP加工・分納代無料",
+      "source_type": "official_campaign",
+      "end_date": "2027-02-21",
+      "end_date_text": "2027年02月20日 22:00 〜 02月21日 21:50",
+      "end_date_precision": "day",
+      "usable_until": "2027-02-15",
+      "usable_until_text": "02/15(月)午前11時まで",
+      "usable_until_precision": "day",
+      "deadline_time": "11:00",
+      "deadline_type": "event",
+      "event_name": "8年目の同窓会",
+      "event_date": "2027-02-20",
+      "event_deadline": "2027-02-15",
+      "benefit_types": [
+        "free_process",
+        "free_option"
+      ],
+      "processes": [
+        "pp",
+        "matte_pp"
+      ],
+      "application_required": true,
+      "conditions_text": "コメント欄に「【8年目の同窓会】イベントPP優待利用」と書く。自宅（2/20着）への納品で、クリアPP・マットPPの締切は02/15(月)午前11時（カバーのベルベットPP・トワイライトPPも同じ）。表紙・カバーに利用可。分納代は1ヶ所追加分が無料。02/21(日)の自宅着も同じ締切。"
+    },
+    {
+      "fair_id": "comicmall-fukuoka-0228-pp-2027",
+      "fair_name": "イベント優待：2/28 マリンメッセ福岡（赤ブーブー通信社主催）",
+      "sources": [
+        "https://comicmall.jp/wiki.cgi?page=Events"
+      ],
+      "summary": "2027年2月28日にマリンメッセ福岡で開かれる赤ブーブー通信社主催のイベントの参加者は、クリアPP・マットPP加工と分納代1ヶ所分が無料になる。",
+      "benefit_summary": "対象イベント参加でPP加工・分納代無料",
+      "source_type": "official_campaign",
+      "end_date": "2027-02-28",
+      "end_date_text": "2027-2-28",
+      "end_date_precision": "day",
+      "usable_until": "2027-02-17",
+      "usable_until_text": "2/17日(水)午前11時までのご入稿分",
+      "usable_until_precision": "day",
+      "deadline_time": "11:00",
+      "deadline_type": "event",
+      "event_name": "赤ブーブー通信社主催 2/28 マリンメッセ福岡開催イベント",
+      "event_date": "2027-02-28",
+      "event_deadline": "2027-02-17",
+      "benefit_types": [
+        "free_process",
+        "free_option"
+      ],
+      "processes": [
+        "pp",
+        "matte_pp"
+      ],
+      "application_required": true,
+      "conditions_text": "同じ日・同じ会場のイベントはすべて対象。コメント欄に「2/28福岡優待利用」と書く。宅配搬入（陸路）でのPP加工無料の締切は2/17(水)午前11時（通常入稿・カバーのベルベットPP・トワイライトPPも同じ）。自宅配送（2/27着）は2/19(金)午前11時まで。表紙・カバーに利用可。分納代は1ヶ所追加分が無料。開催日は見出しの表記（2027-2-28）に合わせた。公式の本文では「2028年2月28日」となっており、食い違っている。"
+    }
+  ],
+  "issues": [
+    "multiple_fairs",
+    "conditions_unclear"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-12 再確認：新規2件（8年目の同窓会・2/28福岡）。Movies Paradise はカバーのベルベットPP・トワイライトPPの締切が02/12→02/15に変わった。Elysian47・グータッチは変更なし。8年目の同窓会の「通常入稿+ご自宅2/20着 02/20(火)」は着日と締切が同じ日で曜日も合わないため書かない。"
+}

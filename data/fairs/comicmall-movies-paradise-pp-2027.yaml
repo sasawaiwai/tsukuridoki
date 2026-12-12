@@ -14,7 +14,7 @@ end_date_precision: day
 usable_until: 2027-02-15
 usable_until_text: 02/15(月)午前11時まで
 usable_until_precision: day
-deadline_time: '11:00'
+deadline_time: 11:00
 deadline_type: event
 event_name: Movies Paradise
 event_date: 2027-02-20
@@ -27,13 +27,27 @@ processes:
 application_required: true
 conditions_text: |-
   コメント欄に「【Movies Paradise】イベントPP優待利用」と書く。
-  宅配搬入（到着は02/19）で、クリアPP・マットPPの締切は02/15(月)午前11時（通常入稿は02/16、カバーのベルベットPP・トワイライトPPは02/12）。
+  宅配搬入（到着は02/19）で、クリアPP・マットPPの締切は02/15(月)午前11時（通常入稿は02/16、カバーのベルベットPP・トワイライトPPも02/15）。
   カバーにも利用可。
   搬入要綱と搬入票の添付が必要。
 published_at: 2026-12-06
 discovered_at: 2026-12-06
-verified_at: 2026-12-06
+verified_at: 2026-12-12
 verification_status: verified
 history:
   - date: 2026-12-06
     type: published
+  - date: 2026-12-12
+    type: updated
+    field: conditions_text
+    old_value: |-
+      コメント欄に「【Movies Paradise】イベントPP優待利用」と書く。
+      宅配搬入（到着は02/19）で、クリアPP・マットPPの締切は02/15(月)午前11時（通常入稿は02/16、カバーのベルベットPP・トワイライトPPは02/12）。
+      カバーにも利用可。
+      搬入要綱と搬入票の添付が必要。
+    new_value: |-
+      コメント欄に「【Movies Paradise】イベントPP優待利用」と書く。
+      宅配搬入（到着は02/19）で、クリアPP・マットPPの締切は02/15(月)午前11時（通常入稿は02/16、カバーのベルベットPP・トワイライトPPも02/15）。
+      カバーにも利用可。
+      搬入要綱と搬入票の添付が必要。
+updated_at: 2026-12-12

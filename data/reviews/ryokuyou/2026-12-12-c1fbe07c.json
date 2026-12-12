@@ -1,0 +1,41 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign/atsuihon.html",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:3bfb550893b9bb88257d25138640925057668fd7666cf4a67ac9059e312b8d22",
+  "content_chars": 2006,
+  "extractor": "manual",
+  "extracted_at": "2026-12-12T15:40:00+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "ryokuyou-thick-book-10off-2027",
+      "fair_name": "春の分厚い本まつり 10%OFF",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/atsuihon.html",
+        "https://www.ryokuyou.co.jp/doujin/campaign"
+      ],
+      "summary": "漫画本100ページ以上・小説本200ページ以上などの分厚い本が10%OFFになる。",
+      "benefit_summary": "分厚い本が10%OFF",
+      "source_type": "official_fair",
+      "start_date": "2027-02-01",
+      "start_date_text": "2027.2.1納品分から",
+      "start_date_precision": "day",
+      "end_date": "2027-05-31",
+      "end_date_text": "2027.5.31納品分まで",
+      "end_date_precision": "day",
+      "benefit_types": [
+        "discount"
+      ],
+      "discount_rate": 10,
+      "combinable": true,
+      "application_required": true,
+      "tags": [
+        "limited_time"
+      ],
+      "conditions_text": "対象は漫画本100ページ以上・小説本200ページ以上・漫画と小説の混在は本文200ページ以上。スタンダードコース・デジタルコース・スペシャルコースはセット価格、カスタムコースは本文料金から10%OFF（上限金額40万円）。他の割引と併用でき、割引の合計の上限はスタンダード・カスタムが40%、デジタルが15%、スペシャルとデジタルブラックセットが10%。早割〜通常〆切まで利用可（割増〆切は対象外、〆切に遅れると割引なし）。自己申告制で、自動見積の「その他割引・加算」欄に「分厚い本フェア」「-10」「%」と入力（カスタムコースは個別見積フォームに記入）。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "新規ページ。ページ数の条件は開催中フェア一覧の表記による。個別ページ本文の「当フェアは終了しました」は非表示の要素なので終了の根拠にしない（2026-10-10の決定）。"
+}

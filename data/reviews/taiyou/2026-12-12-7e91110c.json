@@ -1,0 +1,37 @@
+{
+  "source_url": "https://www.taiyoushuppan.co.jp/doujin/discount/winter_fair.php",
+  "printer_id": "taiyou",
+  "content_hash": "sha256:46c4953d23e1e0a357ce8707a7b81e2f8f1aa39458965c4b5d2057541d3e984e",
+  "content_chars": 4759,
+  "extractor": "manual",
+  "extracted_at": "2026-12-12T15:40:00+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "taiyou-special-paper-campaign",
+      "fair_name": "特殊紙キャンペーン",
+      "sources": [
+        "https://www.taiyoushuppan.co.jp/doujin/discount/winter_fair.php"
+      ],
+      "summary": "オンデマンド表紙カラーセットで、角度によって色が変わるメタルペーパー（おとぎのくに）や漉き合わせの和紙など、期間限定の特殊紙を表紙に選べる。",
+      "benefit_summary": "期間限定の特殊紙を表紙に選べる",
+      "source_type": "official_campaign",
+      "benefit_types": [
+        "limited_product"
+      ],
+      "processes": [
+        "special_paper"
+      ],
+      "printing_methods": [
+        "ondemand"
+      ],
+      "tags": [
+        "limited_time"
+      ],
+      "conditions_text": "対象はオンデマンド表紙カラーセット。\n早割・同時割のみ併用可。\n〆切が早まる。\n白押さえが必須（ホログラムペーパー（ホワイトクリスタル）は白押さえ不要で、クリアかマットのPP加工が必須）。\n一部の紙は在庫限り。\n終了日の記載はない（2026/11/1に受付期間を延長と告知）。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-12 再確認：ホログラムペーパー（ホワイトクリスタル）が追加された（2026/12/8）。その紙だけ白押さえが不要・PP加工が必須なので条件に追記。"
+}

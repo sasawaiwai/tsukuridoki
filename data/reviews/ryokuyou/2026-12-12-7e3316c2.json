@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:c4aec8315e24a69544bf809d6877ce8f037ed4612a47cc1192dde27b26b8a442",
+  "content_chars": 2657,
+  "extractor": "manual",
+  "extracted_at": "2026-12-12T15:40:00+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "フェア一覧のページ。新しく「春の分厚い本まつり」「魔法のキラキラトレペ遊び紙」が載った（個別ページで登録）。"
+}
