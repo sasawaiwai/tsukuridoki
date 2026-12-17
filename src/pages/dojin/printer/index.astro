@@ -19,10 +19,10 @@ const printers = data.printers
   .sort((a, b) => a.printer.name.localeCompare(b.printer.name, 'ja'));
 ---
 
-<BaseLayout dated title="印刷所一覧" description="ツクリドキ！に掲載している同人誌印刷所の一覧です。印刷所ごとに、開催中のフェアを見られます。">
+<BaseLayout dated title="掲載印刷所一覧" description="ツクリドキ！に掲載している同人誌印刷所の一覧です。印刷所ごとに、開催中のフェアを見られます。">
   <div class="container printers">
     <header class="printers__header">
-      <h1>印刷所一覧</h1>
+      <h1>掲載印刷所一覧</h1>
       <p class="printers__lead">ツクリドキ！に掲載している印刷所です。印刷所名から、その印刷所のフェアを見られます。</p>
     </header>
 
@@ -54,6 +54,18 @@ const printers = data.printers
         ツクリドキ！では、各印刷所が公式に案内しているフェア・キャンペーン情報を掲載しています。
         掲載のご依頼や、掲載内容の訂正・削除のご依頼は、<a href="/contact/">お問い合わせ</a>からお送りください。
       </p>
+    </section>
+
+    <section class="printers__notice">
+      <h2>掲載印刷所について</h2>
+      <p>当サイトでは、日本同人誌印刷業組合の組合員一覧や、同人イベントNAVIの同人誌印刷所リンク集などを参考に、各印刷所の公式サイトを確認のうえ掲載しています。</p>
+      <p>特定の印刷所を推奨・評価するものではなく、掲載中のフェアの有無にかかわらず、幅広く印刷所をご紹介しています。</p>
+      <p>掲載印刷所は随時追加・更新しています。</p>
+      <p><strong>参考サイト</strong></p>
+      <ul>
+        <li><a href="https://www.doujin.gr.jp/members" target="_blank" rel="noopener">日本同人誌印刷業組合・組合員一覧</a></li>
+        <li><a href="https://shimeken.com/printers" target="_blank" rel="noopener">同人イベントNAVI・同人誌印刷所リンク集</a></li>
+      </ul>
     </section>
   </div>
 </BaseLayout>
