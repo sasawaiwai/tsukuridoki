@@ -1,0 +1,35 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign/designselecthaku.html",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:8d0380f8871e0aacc393c19d702295cd46f23d0a1983e403e7bb222d716d86b1",
+  "content_chars": 10576,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "ryokuyou-design-select-foil",
+      "fair_name": "デザインセレクト箔",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/designselecthaku.html"
+      ],
+      "summary": "10種の箔デザインと23種の箔・空押しから組み合わせを選んで、表紙に押せる定型の箔押し。",
+      "benefit_summary": "定型デザインの箔押しを手軽な価格で",
+      "source_type": "official_fair",
+      "timing_type": "ongoing",
+      "printing_methods": [
+        "offset"
+      ],
+      "processes": [
+        "foil",
+        "blind_emboss"
+      ],
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "デザインはテンプレートのまま使う（拡大・縮小・変形・反転・一部の移動は不可）。\n対象はカラーセット・色刷表紙セット・小説本セット・オールカラーセット。\n〆切は表紙+6営業日。\n料金は箔の種類により異なり、1か所分の価格（公式の価格表で確認）。\n自己申告制（予約時に申請）。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：内容に変更なし。"
+}

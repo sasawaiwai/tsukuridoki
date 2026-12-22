@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.kurieisha.co.jp/comicmarket_3/",
+  "printer_id": "kurieisha",
+  "content_hash": "sha256:68b93844f741d5b1a280633eff4ad17bf7e39d15562df745a1ae8dab6739b7dd",
+  "content_chars": 2506,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：コミックマーケット109の締切表。フェアのページではない。"
+}

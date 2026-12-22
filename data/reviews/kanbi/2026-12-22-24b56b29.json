@@ -1,0 +1,15 @@
+{
+  "source_url": "https://comic.kanbi-comic.com/fair/",
+  "printer_id": "kanbi",
+  "content_hash": "sha256:b4a19e82834427c4c28df0317e9104e01b57fe1b6f0eddbee8808fa7253ff6a8",
+  "content_chars": 112,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：フェアの一覧。新しく登録するフェアはない。"
+}

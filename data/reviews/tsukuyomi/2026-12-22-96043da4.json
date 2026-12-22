@@ -1,0 +1,33 @@
+{
+  "source_url": "https://www.tsuku-yomi.com/tsukuyomi/event/event-support/",
+  "printer_id": "tsukuyomi",
+  "content_hash": "sha256:7f9c6b943d9c87d5abc2e4f01ce51fc2a38bd3402c68080d0de839244776c064",
+  "content_chars": 3385,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "tsukuyomi-event-support",
+      "fair_name": "イベント支援特典",
+      "sources": [
+        "https://www.tsuku-yomi.com/tsukuyomi/event/event-support/",
+        "https://www.tsuku-yomi.com/tsukuyomi/tmi/"
+      ],
+      "summary": "ツクヨミが支援しているオンリーイベントに参加すると、次回使える2,000円分のクーポンがもらえる。",
+      "benefit_summary": "支援オンリー参加で次回2,000円引きクーポン",
+      "source_type": "official_campaign",
+      "timing_type": "recurring",
+      "submission_dates_text": "支援しているオンリーイベントごと（一覧は公式で確認）",
+      "benefit_types": [
+        "discount"
+      ],
+      "discount_amount": 2000,
+      "application_required": true,
+      "conditions_text": "どのセットでも可。\n発注時のイベント名の欄で参加イベントを選ぶ（一覧に無い支援イベントは備考欄に書く）。\nWeb開催イベントは納品先・申請方法・クーポンの受け取り時期が異なる（公式で確認）。\nクーポンは次回の発注に使え、1イベントにつき1枚、有効期限は対象イベント開催日の6か月後。\n日割プランと併用可。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：内容に変更なし。変化は支援対象イベントの一覧の更新。"
+}
