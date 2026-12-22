@@ -25,6 +25,7 @@ const validators = {
   tags: loadSchema('tags.schema.json'),
   crawlerState: loadSchema('crawler-state.schema.json'),
   extraction: loadSchema('extraction.schema.json'),
+  finishing: loadSchema('finishing.schema.json'),
 };
 
 const errors = [];
@@ -276,6 +277,46 @@ if (existsSync(reviewsDir)) {
     if (data && checkSchema('extraction', { file, data }) && !printerIds.has(data.printer_id)) {
       report(file, `printer_id「${data.printer_id}」の印刷所が data/printers/ にありません`);
     }
+  }
+}
+
+// 加工から印刷所を探す（装丁逆引き）の検索データ：IDのつながり・重複・リンク先のドメイン
+const finishingFile = 'finishing/search.json';
+const finishing = safeRead(() => JSON.parse(readFileSync(join(DATA_DIR, finishingFile), 'utf8')), finishingFile);
+if (finishing && checkSchema('finishing', { file: finishingFile, data: finishing })) {
+  const uniqueIds = (label, ids) => {
+    const seen = new Set();
+    for (const id of ids) {
+      if (seen.has(id)) report(finishingFile, `${label}「${id}」が重複しています`);
+      seen.add(id);
+    }
+    return seen;
+  };
+  const groupIds = uniqueIds('groups の', finishing.groups.map((g) => g.id));
+  const partIds = uniqueIds('parts の', finishing.parts.map((p) => p.id));
+  const termIds = uniqueIds('terms の', finishing.terms.map((t) => t.id));
+  const surveyedIds = uniqueIds('printers の', finishing.printers.map((p) => p.id));
+  uniqueIds('offers の', finishing.offers.map((o) => `${o.printer}×${o.term}`));
+
+  const known = (label, ids, id) => {
+    if (id !== undefined && !ids.has(id)) report(finishingFile, `${label}「${id}」が定義にありません`);
+  };
+  for (const t of finishing.terms) {
+    known(`${t.id} の group`, groupIds, t.group);
+    known(`${t.id} の broader`, termIds, t.broader);
+    known(`${t.id} の process`, processIds, t.process);
+    for (const id of t.includes ?? []) known(`${t.id} の includes`, termIds, id);
+  }
+  for (const p of finishing.printers) {
+    known('printers の（data/printers/）', printerIds, p.id);
+    checkUrls(finishingFile, `${p.id} の url`, [p.url]);
+    const printer = printerById.get(p.id);
+    if (printer && !hostMatches(p.url, printer.domains)) report(finishingFile, `${p.id} の url（${p.url}）が印刷所の domains と一致しません`);
+  }
+  for (const o of finishing.offers) {
+    known('offers の printer', surveyedIds, o.printer);
+    known('offers の term', termIds, o.term);
+    for (const id of Object.keys(o.parts)) known(`${o.printer}×${o.term} の parts`, partIds, id);
   }
 }
 

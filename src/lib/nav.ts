@@ -47,6 +47,9 @@ export const tabFragmentHref = (view: string) => `/dojin/tab/${view}/`;
 
 export const PRINTERS_HREF = '/dojin/printer/';
 
+/** 加工から印刷所を探す（装丁逆引き） */
+export const FINISHING_HREF = '/dojin/finishing/';
+
 /**
  * 加工・特典から探す。
  * 加工以外（印刷方式・特典）も含むため、リンク先は検索ページのクエリで受ける

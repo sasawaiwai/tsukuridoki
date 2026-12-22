@@ -7,7 +7,7 @@ import Chip from '../../components/Chip.astro';
 import Button from '../../components/Button.astro';
 import { loadSiteData } from '../../lib/data.ts';
 import { ATTRIBUTE_AXES, archiveYears, attributeValues } from '../../lib/lists.ts';
-import { LIST_PAGES, PRINTERS_HREF, SEARCH_HREF } from '../../lib/nav.ts';
+import { FINISHING_HREF, LIST_PAGES, PRINTERS_HREF, SEARCH_HREF } from '../../lib/nav.ts';
 import { todayJST } from '../../lib/period.ts';
 import { processCategoryKey } from '../../lib/categories.ts';
 
@@ -64,6 +64,7 @@ const viewLinks = Object.values(LIST_PAGES);
 
     <section class="find__section">
       <SectionHeader title="印刷所から探す" moreHref={PRINTERS_HREF} moreLabel="印刷所一覧" />
+      <p class="find__lead">使いたい加工が決まっているときは、<a href={FINISHING_HREF}>加工から印刷所を探す</a>こともできます。</p>
       <ul class="find__chips">
         {printers.map((p) => <li><Chip label={p.name} href={`/dojin/printer/${p.printer_id}/`} size="md" /></li>)}
       </ul>

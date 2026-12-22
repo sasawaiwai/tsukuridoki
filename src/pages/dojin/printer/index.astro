@@ -2,6 +2,7 @@
 // 印刷所一覧（仕様書34章）
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { loadSiteData } from '../../../lib/data.ts';
+import { FINISHING_HREF } from '../../../lib/nav.ts';
 import { getStatus, todayJST } from '../../../lib/period.ts';
 
 const today = todayJST();
@@ -24,6 +25,7 @@ const printers = data.printers
     <header class="printers__header">
       <h1>掲載印刷所一覧</h1>
       <p class="printers__lead">ツクリドキ！に掲載している印刷所です。印刷所名から、その印刷所のフェアを見られます。</p>
+      <p class="printers__lead"><a href={FINISHING_HREF}>加工から印刷所を探す →</a></p>
     </header>
 
     <ul class="printers__list">

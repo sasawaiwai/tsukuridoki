@@ -26,12 +26,14 @@ https://tsukuridoki.sasadokoro.online/
 | `data/processes/`・`data/tags/` | 加工マスター・自由タグ |
 | `data/crawler/state.yaml` | 巡回の記録（URL・ハッシュ・取得日時など。本文は保存しない。`npm run crawl:import` が書き換える） |
 | `data/reviews/` | 確認作業の記録（抽出結果。`npm run review -- apply` が保存する） |
+| `data/finishing/search.json` | 加工から印刷所を探す（`/dojin/finishing/`）の検索データ。手で書き換えない（検収済みの元データから作り直す） |
 | `schemas/` | データのルール（JSON Schema） |
 | `crawler/` | 巡回（取得・robots.txt・本文の取り出し・記録） |
 | `src/lib/period.ts` | 時期判定ロジック（状態ラベルの優先順位を含む） |
 | `src/lib/fair-display.ts` | フェアカードの表示データ（色・特典文・チップ・期限・確認日） |
 | `src/lib/lists.ts` | 一覧ページの定義（時期別・属性別・アーカイブ） |
 | `src/lib/search.ts` | 絞り込みの条件（属性別ページと検索ページで共用。カードの見た目とは分離） |
+| `src/lib/finishing.ts` | 加工から印刷所を探すページの検索処理（印刷所ごとの個別対応だけを見る。併用できるかは判定しない） |
 | `src/lib/site.ts` | サイト設定（運営者表記・お問い合わせフォームのURL・noindex） |
 | `src/lib/nav.ts` | ナビゲーションのリンク先 |
 | `src/styles/global.css` | デザイントークン（色・文字・余白・角丸） |
