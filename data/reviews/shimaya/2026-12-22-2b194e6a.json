@@ -1,0 +1,39 @@
+{
+  "source_url": "https://shimaya.net/fair/decospin/",
+  "printer_id": "shimaya",
+  "content_hash": "sha256:a091857c5c2a6379b3e613f657e2c94db87ddbd0259f1c3b6b4e6e076da31df5",
+  "content_chars": 5699,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:41:54+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "shimaya-decospin",
+      "fair_name": "スピン紐しおり［＋デコチャーム］",
+      "summary": "本に付けるスピン紐（しおり紐）に、特殊紙をレーザーカットしたチャームを付けられるオプション。紐の色は14色、チャームのデザインは30種類から選べる。",
+      "benefit_summary": "しおり紐に特殊紙のチャームを付けられる",
+      "source_type": "official_fair",
+      "sizes": [
+        "A5",
+        "B6",
+        "shinsho",
+        "bunko"
+      ],
+      "binding": [
+        "perfect"
+      ],
+      "specific_sets_only": true,
+      "application_required": true,
+      "conditions_text": "無線綴じの本のみで、文芸オンデセット・スタンダードセット・ベーシックセットなど対象セットのみ。\nチャームの用紙・印刷色は一覧から選ぶか、しまやおまかせ（希望は不可）。\nチャームは紐に付けずに納品（自分で取り付け）。\n料金は部数・仕様により異なる（公式の料金表で確認）。\n締切は対象セットの締切の10営業日前、特急入稿は不可。\n注文時に表紙オプションで選び、備考欄に注文内容を記入（申し込みがないと利用不可）。\n前入金制。\n小口染め・小口グラデーション印刷・トムソン加工・セパレーション加工・刺しゅう加工・UV厚盛り加工とは併用不可。",
+      "sources": [
+        "https://shimaya.net/fair/decospin/"
+      ]
+    }
+  ],
+  "issues": [
+    "other",
+    "no_end_date"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 訂正：併用できない加工のうち、「など」とまとめていた3つを書き足した。巡回では文字化けするため、公式ページをブラウザで表示して確認した。"
+}
