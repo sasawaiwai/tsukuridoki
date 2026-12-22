@@ -7,10 +7,10 @@
   content_chars: 1516
   etag: '"3b16-6610e914558dc"'
   last_modified: Wed, 25 Nov 2026 00:04:14 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://doujin-adp.sakura.ne.jp/eventshien.html
   printer_id: adp
@@ -19,10 +19,10 @@
   content_chars: 1840
   etag: '"9fe1-65e784bd878c8"'
   last_modified: Fri, 23 Oct 2026 01:57:01 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://doujin-adp.sakura.ne.jp/petit.html
   printer_id: adp
@@ -31,22 +31,22 @@
   content_chars: 4326
   etag: '"88f6-65e773f772026"'
   last_modified: Fri, 23 Oct 2026 00:41:59 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://doujin-adp.sakura.ne.jp/shimekiri.html
   printer_id: adp
-  content_hash: sha256:e865bbb9d7448d51162e3fe18c1e6ceba19ca89cbeb65fc4dc657406fe8282e0
+  content_hash: sha256:d9eb1c10500d6d9914a0438340f2e2730f05cc55487502db31ffc55398c3bb67
   reviewed_hash: sha256:e865bbb9d7448d51162e3fe18c1e6ceba19ca89cbeb65fc4dc657406fe8282e0
-  content_chars: 4537
-  etag: '"2b154-6617a3f3e2e5c"'
-  last_modified: Mon, 30 Nov 2026 08:32:15 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: not_modified
-  http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  content_chars: 5201
+  etag: '"2db09-662e0561acc73"'
+  last_modified: Fri, 18 Dec 2026 03:45:17 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: ok
+  http_status: 200
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://doujin-adp.sakura.ne.jp/touhyou.html
   printer_id: adp
@@ -55,10 +55,10 @@
   content_chars: 1110
   etag: '"2530-63149e0d302f2"'
   last_modified: Thu, 27 Mar 2025 02:40:34 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/
   printer_id: axis
@@ -67,22 +67,22 @@
   content_chars: 8878
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/event/
   printer_id: axis
-  content_hash: sha256:09d10c6f19d00db1e0e912a43b572d2ef1cc67eb9ef5124d9b255435eef56f9e
+  content_hash: sha256:40e7e0bf484f22de298bbbe469e3c05d3413efb1be21d6a7ef28ac1a99cfba8d
   reviewed_hash: sha256:09d10c6f19d00db1e0e912a43b572d2ef1cc67eb9ef5124d9b255435eef56f9e
-  content_chars: 2635
+  content_chars: 2726
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/akuriru_stand/
   printer_id: axis
@@ -91,10 +91,10 @@
   content_chars: 2738
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/asobi/
   printer_id: axis
@@ -103,10 +103,10 @@
   content_chars: 4021
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/autumn/
   printer_id: axis
@@ -115,10 +115,10 @@
   content_chars: 3690
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/embos_nisu/
   printer_id: axis
@@ -127,10 +127,10 @@
   content_chars: 2859
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/enamel_enamel_rame30/
   printer_id: axis
@@ -139,10 +139,10 @@
   content_chars: 3779
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/glitter_PP/
   printer_id: axis
@@ -151,10 +151,10 @@
   content_chars: 2711
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/holo_haku_gentei/
   printer_id: axis
@@ -163,10 +163,10 @@
   content_chars: 5365
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/holo_haku/
   printer_id: axis
@@ -175,10 +175,10 @@
   content_chars: 5351
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/holo_PP/
   printer_id: axis
@@ -187,10 +187,10 @@
   content_chars: 2769
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/kado_lace/
   printer_id: axis
@@ -199,10 +199,10 @@
   content_chars: 2866
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/koguchi/
   printer_id: axis
@@ -211,10 +211,10 @@
   content_chars: 15714
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/kuchie10/
   printer_id: axis
@@ -223,10 +223,10 @@
   content_chars: 2875
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/poster/
   printer_id: axis
@@ -235,10 +235,10 @@
   content_chars: 3215
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/royal/
   printer_id: axis
@@ -247,10 +247,10 @@
   content_chars: 3714
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/vivid_harowin/
   printer_id: axis
@@ -259,10 +259,10 @@
   content_chars: 4115
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/vivid/
   printer_id: axis
@@ -271,10 +271,10 @@
   content_chars: 5933
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.axis-publication.com/fair/winter/
   printer_id: axis
@@ -283,10 +283,10 @@
   content_chars: 3676
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.bestprints.biz/doujin/
   printer_id: bestprint
@@ -295,10 +295,10 @@
   content_chars: 640
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://booknext.ink/
   printer_id: booknext
@@ -307,10 +307,10 @@
   content_chars: 2333
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.bros-comic.co.jp/
   printer_id: bros
@@ -319,10 +319,10 @@
   content_chars: 527
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.bros-comic.co.jp/campaign/akaboo_touhyou.html
   printer_id: bros
@@ -331,10 +331,10 @@
   content_chars: 376
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.bros-comic.co.jp/campaign/dourebo_bakkit.html
   printer_id: bros
@@ -343,34 +343,34 @@
   content_chars: 1649
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.bros-comic.co.jp/campaign/kyosan.html
   printer_id: bros
-  content_hash: sha256:1032839988c306b43688bc8792d7dfbce49f9730796bab1c1f9b7d93d2569f09
+  content_hash: sha256:80031a91239f06684281811c0de19e0e225946c905f03b47315f307af1e1a713
   reviewed_hash: sha256:1032839988c306b43688bc8792d7dfbce49f9730796bab1c1f9b7d93d2569f09
-  content_chars: 2097
+  content_chars: 1995
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://choinoma.com/
   printer_id: choinoma
-  content_hash: sha256:5f23c3d1a97450a6628fc46c54dfc77570887cf0efd69b992b950c0f40a59399
+  content_hash: sha256:935fb6fa2958448cb61790934157b0caef9b641d3605718f912c069c190ab0a9
   reviewed_hash: sha256:5f23c3d1a97450a6628fc46c54dfc77570887cf0efd69b992b950c0f40a59399
   content_chars: 219
   etag: null
-  last_modified: Wed, 02 Dec 2026 07:30:52 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_modified: Thu, 17 Dec 2026 02:40:14 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://choinoma.com/eventsupport/
   printer_id: choinoma
@@ -379,10 +379,10 @@
   content_chars: 1085
   etag: null
   last_modified: Tue, 01 Sep 2026 08:32:44 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.chokotto.jp/
   printer_id: chokotto
@@ -391,10 +391,10 @@
   content_chars: 1446
   etag: '"3d46-60904684b1453"'
   last_modified: Tue, 31 Oct 2023 14:59:54 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.chokotto.jp/order_campaign_pre.php
   printer_id: chokotto
@@ -403,10 +403,10 @@
   content_chars: 327
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comflex-doujin.com/sale_infomation/
   printer_id: comflex
@@ -415,10 +415,10 @@
   content_chars: 1514
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=cppmpp%2Dakifuyu%2Dfair
   printer_id: comicmall
@@ -427,10 +427,10 @@
   content_chars: 1300
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=Events
   printer_id: comicmall
@@ -439,10 +439,10 @@
   content_chars: 2834
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=fair
   printer_id: comicmall
@@ -451,10 +451,10 @@
   content_chars: 268
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=fair%2Dlimited%2Demboss
   printer_id: comicmall
@@ -463,10 +463,10 @@
   content_chars: 612
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=fair%2Dlimited%2Dtime%2Dbook%2Djacket
   printer_id: comicmall
@@ -475,10 +475,10 @@
   content_chars: 942
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=fair%2Dlimited%2Dtime%2Dtwilight
   printer_id: comicmall
@@ -487,10 +487,10 @@
   content_chars: 269
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=fair%2Dlimited%2Dtime%2Dvelvet
   printer_id: comicmall
@@ -499,10 +499,10 @@
   content_chars: 314
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=fair%2Dmonday
   printer_id: comicmall
@@ -511,10 +511,10 @@
   content_chars: 178
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=fair%2Dreprint%2Dbenefits
   printer_id: comicmall
@@ -523,10 +523,10 @@
   content_chars: 759
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=Lame
   printer_id: comicmall
@@ -535,10 +535,10 @@
   content_chars: 327
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=present
   printer_id: comicmall
@@ -547,10 +547,10 @@
   content_chars: 1390
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=present2week
   printer_id: comicmall
@@ -559,10 +559,10 @@
   content_chars: 613
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comicmall.jp/wiki.cgi?page=summer%2Dautumn%2Dpp%2Dfair
   printer_id: comicmall
@@ -571,22 +571,22 @@
   content_chars: 1472
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://d-mate.net/
   printer_id: dmate
-  content_hash: sha256:cb016ad49178edf94df295e393138b7f9e71c3068dc48f2e1ed072e2ba9aa6dd
+  content_hash: sha256:7d4a61be242a74f4dfdea14df307a847096de45abb59d82f99e446468ddb9603
   reviewed_hash: sha256:8c381ced68efea1a31a30dd64192f558918310c22d5263e287f93e9bd440dd02
-  content_chars: 11458
-  etag: W/"13d7b-66256e8572a40"
-  last_modified: Fri, 11 Dec 2026 07:47:45 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 11729
+  etag: W/"142f4-6631983fd1f00"
+  last_modified: Sun, 20 Dec 2026 23:58:20 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://d-mate.net/guide/event_support.html
   printer_id: dmate
@@ -595,10 +595,10 @@
   content_chars: 2783
   etag: W/"98d6-64bdde048ffc0"
   last_modified: Sat, 28 Feb 2026 08:09:43 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://d-mate.net/mailform_campaign/mailform_hashtag.html
   printer_id: dmate
@@ -607,10 +607,10 @@
   content_chars: 1775
   etag: W/"82b7-65e5081b855c0"
   last_modified: Wed, 21 Oct 2026 02:28:47 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://d-mate.net/option_kakou/asobigami_autumn.html
   printer_id: dmate
@@ -619,10 +619,10 @@
   content_chars: 1934
   etag: W/"93ba-65d4dc7032140"
   last_modified: Thu, 08 Oct 2026 05:48:13 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://d-mate.net/option_kakou/asobigami_summer.html
   printer_id: dmate
@@ -631,10 +631,22 @@
   content_chars: 1885
   etag: W/"927d-656a0c8ddd040"
   last_modified: Wed, 15 Jul 2026 06:53:45 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 0
+- url: https://d-mate.net/option_kakou/asobigami_winter.html
+  printer_id: dmate
+  content_hash: sha256:8ca4e00e9c150d7e148d559dbdefa3a536c87c3dee11ce077ca8054c5d7a3137
+  reviewed_hash: sha256:8ca4e00e9c150d7e148d559dbdefa3a536c87c3dee11ce077ca8054c5d7a3137
+  content_chars: 2021
+  etag: W/"971b-66256e790cd00"
+  last_modified: Fri, 11 Dec 2026 07:47:32 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: ok
+  http_status: 200
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.doujinshi-p.com/
   printer_id: doujinshi-p
@@ -734,15 +746,15 @@
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/
   printer_id: editnet
-  content_hash: sha256:4cfc68235e0a36e78c46120ac7dcc59d4889f518dfe4ade833849541464dd9e2
+  content_hash: sha256:da97f633787b35a2685679f9dafc0f865ace3e23335e6701d1ae02714d54156a
   reviewed_hash: sha256:4cfc68235e0a36e78c46120ac7dcc59d4889f518dfe4ade833849541464dd9e2
-  content_chars: 1516
+  content_chars: 1504
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/200408/
   printer_id: editnet
@@ -751,10 +763,10 @@
   content_chars: 1118
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/221002/
   printer_id: editnet
@@ -763,10 +775,10 @@
   content_chars: 1606
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/221003/
   printer_id: editnet
@@ -775,10 +787,10 @@
   content_chars: 1687
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/221004/
   printer_id: editnet
@@ -787,10 +799,10 @@
   content_chars: 1481
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/221005/
   printer_id: editnet
@@ -799,10 +811,10 @@
   content_chars: 1992
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/221006/
   printer_id: editnet
@@ -811,10 +823,10 @@
   content_chars: 2221
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/240401/
   printer_id: editnet
@@ -823,10 +835,10 @@
   content_chars: 1670
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/240403/
   printer_id: editnet
@@ -835,10 +847,10 @@
   content_chars: 416
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/251201/
   printer_id: editnet
@@ -847,10 +859,10 @@
   content_chars: 741
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/251202/
   printer_id: editnet
@@ -859,10 +871,10 @@
   content_chars: 1270
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.editnet-p.jp/news/251205/
   printer_id: editnet
@@ -871,22 +883,22 @@
   content_chars: 2249
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.eikou.com/campaign/
   printer_id: eikou
-  content_hash: sha256:95731bbb51b4d3cdd955e2fe8db94e3800571796bf6e006869402d9d2db4c6a2
+  content_hash: sha256:b6ca4209856c52d6efbee071e0fc246564a302c3b0a12a7bfbc093719b99f366
   reviewed_hash: sha256:95731bbb51b4d3cdd955e2fe8db94e3800571796bf6e006869402d9d2db4c6a2
-  content_chars: 1695
+  content_chars: 1324
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/lineup/set/autumnset_2026/
   printer_id: hope21
@@ -895,10 +907,10 @@
   content_chars: 15523
   etag: W/"f0e2ee1118c5a7738a423af2c2c50af6"
   last_modified: Fri, 11 Dec 2026 04:29:52 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: ok
-  http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: not_modified
+  http_status: 304
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/
   printer_id: hope21
@@ -906,23 +918,23 @@
   reviewed_hash: sha256:bbaa77a9691f5d408c263ad557b4a56be9070a789711569f5a534b12f03eede7
   content_chars: 468
   etag: W/"c7ddd80dd038f205b9995b1d65e8a7cc"
-  last_modified: Fri, 11 Dec 2026 04:29:59 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_modified: Fri, 18 Dec 2026 06:43:34 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/2026dec-cp/
   printer_id: hope21
   content_hash: sha256:c3ca4395446c7936badf064cdfe61f7a0906969940e9ed6872e2cfc3d20f373e
-  reviewed_hash: sha256:02f2ad9ce473594ee66e47bd2815f55b562186c550749e8a25c6eec1699b17c9
+  reviewed_hash: sha256:c3ca4395446c7936badf064cdfe61f7a0906969940e9ed6872e2cfc3d20f373e
   content_chars: 1116
   etag: W/"d93eeb3079e70b69345323ca7cbf9534"
   last_modified: Fri, 11 Dec 2026 04:29:58 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: ok
-  http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: not_modified
+  http_status: 304
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/2026oct-artasobi/
   printer_id: hope21
@@ -931,10 +943,10 @@
   content_chars: 2089
   etag: W/"51a2ec3c3c5ad60142db805c68e29719"
   last_modified: Fri, 11 Dec 2026 04:30:00 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: ok
-  http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: not_modified
+  http_status: 304
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/2026oct-cp/
   printer_id: hope21
@@ -943,46 +955,46 @@
   content_chars: 975
   etag: W/"b616a4a0668bb4a572063ca2df573bac"
   last_modified: Fri, 11 Dec 2026 04:29:58 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: ok
-  http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: not_modified
+  http_status: 304
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/hayawari-event/
   printer_id: hope21
-  content_hash: sha256:a71e8db989dfbcdd8d794dbb5b90b4737e3abdce819f921946794a2c0038909b
+  content_hash: sha256:21f07ac13baa80970a4febed40939a8081a7d1076fde2c1a39f25531afa8bc39
   reviewed_hash: sha256:a71e8db989dfbcdd8d794dbb5b90b4737e3abdce819f921946794a2c0038909b
-  content_chars: 1760
-  etag: W/"47be08f2a26338423b3d98184c1854fd"
-  last_modified: Fri, 11 Dec 2026 04:29:59 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 1793
+  etag: W/"b9c32cd360240ab0cd3d076264585098"
+  last_modified: Fri, 18 Dec 2026 06:43:34 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/hayawari/
   printer_id: hope21
-  content_hash: sha256:a71e8db989dfbcdd8d794dbb5b90b4737e3abdce819f921946794a2c0038909b
+  content_hash: sha256:21f07ac13baa80970a4febed40939a8081a7d1076fde2c1a39f25531afa8bc39
   reviewed_hash: sha256:a71e8db989dfbcdd8d794dbb5b90b4737e3abdce819f921946794a2c0038909b
-  content_chars: 1760
-  etag: W/"47be08f2a26338423b3d98184c1854fd"
-  last_modified: Fri, 11 Dec 2026 04:29:59 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 1793
+  etag: W/"b9c32cd360240ab0cd3d076264585098"
+  last_modified: Fri, 18 Dec 2026 06:43:34 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/ivent_shien/
   printer_id: hope21
-  content_hash: sha256:25c21f8f48415b5448147a84f9575fbdb2e572eece3fbf0fdab72d680c8204e7
+  content_hash: sha256:8ddeed56af033331d15a0fe906285212e02844dda918105ab22c29bc39a5bf77
   reviewed_hash: sha256:7a0056c2a26b274f4f1834d8589987c1f53e9db9b971acabbaf493bcfa3063db
-  content_chars: 3642
-  etag: W/"33a62a648bb7addb7a578867920ddba7"
-  last_modified: Fri, 11 Dec 2026 04:29:59 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 3685
+  etag: W/"247e6e50947875ff8b9a1f6af856c39a"
+  last_modified: Fri, 18 Dec 2026 06:43:34 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/mihonshi-survice/
   printer_id: hope21
@@ -991,46 +1003,46 @@
   content_chars: 1460
   etag: W/"249be03bdcd024b5c6f85178da317d33"
   last_modified: Fri, 11 Dec 2026 04:30:00 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: ok
-  http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: not_modified
+  http_status: 304
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/nosenose_cp/
   printer_id: hope21
-  content_hash: sha256:4d555cd01299f44ac283d18c15f6261b4fbf9d8f14b11e0a32091b338a1d709a
+  content_hash: sha256:07c8783073ae803b86d0d4d4275679f8aa92a71cffd1618bc66f449b42144dfc
   reviewed_hash: sha256:4d555cd01299f44ac283d18c15f6261b4fbf9d8f14b11e0a32091b338a1d709a
-  content_chars: 9239
-  etag: W/"c2f583eb66553cfe83f0d5c03c96fa96"
-  last_modified: Fri, 11 Dec 2026 04:30:00 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 9396
+  etag: W/"5496ecc8e7bb5ca8910d55c4a98c77b3"
+  last_modified: Fri, 18 Dec 2026 06:43:36 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/nosenose_gold_cp/
   printer_id: hope21
-  content_hash: sha256:4d555cd01299f44ac283d18c15f6261b4fbf9d8f14b11e0a32091b338a1d709a
+  content_hash: sha256:07c8783073ae803b86d0d4d4275679f8aa92a71cffd1618bc66f449b42144dfc
   reviewed_hash: sha256:4d555cd01299f44ac283d18c15f6261b4fbf9d8f14b11e0a32091b338a1d709a
-  content_chars: 9239
-  etag: W/"c2f583eb66553cfe83f0d5c03c96fa96"
-  last_modified: Fri, 11 Dec 2026 04:30:00 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 9396
+  etag: W/"5496ecc8e7bb5ca8910d55c4a98c77b3"
+  last_modified: Fri, 18 Dec 2026 06:43:36 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/otasuke_choutan/
   printer_id: hope21
-  content_hash: sha256:6dfc302bb74a723372e6747d34ee220f466bdf32b6f9b6cea3f36adf5b3de44b
+  content_hash: sha256:5cd0bdeb515134e70f2605b7b7ea19d0652f02a139ee3e7e5657cdfb228beb22
   reviewed_hash: sha256:d467e681d0028d7210e66671ee44f61faf4c65e183fbe212407d4292332bef7f
-  content_chars: 7223
-  etag: W/"3d2db4e7878ebd03f482fff545e9343c"
-  last_modified: Fri, 11 Dec 2026 04:30:00 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 7237
+  etag: W/"d45a12517738fcacb116fd298a554e40"
+  last_modified: Fri, 18 Dec 2026 06:43:35 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://hope21.jp/pr/reprint/
   printer_id: hope21
@@ -1039,10 +1051,10 @@
   content_chars: 836
   etag: W/"67cb8b8a318c6c06c7d9bb9024267664"
   last_modified: Fri, 11 Dec 2026 04:30:00 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: ok
-  http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: not_modified
+  http_status: 304
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://print-jbf.jp/print/dojinshi_lp.html
   printer_id: jbf
@@ -1051,10 +1063,10 @@
   content_chars: 4960
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.k-k9.jp/campaign/
   printer_id: k9
@@ -1063,58 +1075,58 @@
   content_chars: 3174
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kanazawa-p.co.jp/fea/index.html
   printer_id: kanazawa-insatsu
-  content_hash: sha256:2bb31af76dbecc78a8cadcbd871cfcb28e4f76e3ca286c020b2afe30b0845386
+  content_hash: sha256:f67225872cbb66c4fb897123b3b612dfa031a5c322552289796e936307602be8
   reviewed_hash: sha256:5730b72ac1103213862d393e1751af5e968df3af6795f52fc1231c51eb4d60cb
-  content_chars: 15286
-  etag: '"11b8a-662556d5ab67d"'
-  last_modified: Fri, 11 Dec 2026 06:01:46 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 11656
+  etag: '"dc01-6631e9e72fdad"'
+  last_modified: Mon, 21 Dec 2026 06:03:38 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comic.kanbi-comic.com/fair/
   printer_id: kanbi
-  content_hash: sha256:ce97c49ecd70a34375a3dfca0841932adaf03cf4c220e2da6fe6d82ff38e8307
+  content_hash: sha256:b4a19e82834427c4c28df0317e9104e01b57fe1b6f0eddbee8808fa7253ff6a8
   reviewed_hash: sha256:ce97c49ecd70a34375a3dfca0841932adaf03cf4c220e2da6fe6d82ff38e8307
-  content_chars: 173
+  content_chars: 112
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comic.kanbi-comic.com/fair/c109-bookfair/
   printer_id: kanbi
-  content_hash: sha256:3c9581c340a83f0b4c96c39788bfa7cfdae766a486f1f165b28ab41609f2fd2b
+  content_hash: sha256:296309fd50d15144b9a88ae614248c359baf80e9c31096cac00659d13a085ff2
   reviewed_hash: sha256:3c9581c340a83f0b4c96c39788bfa7cfdae766a486f1f165b28ab41609f2fd2b
-  content_chars: 1503
+  content_chars: 1442
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comic.kanbi-comic.com/fair/c109-fair/
   printer_id: kanbi
-  content_hash: sha256:5b71bc575d9930ebf400e52bb3128f35daf2aa5342f6a4e3fbc39c6272295939
+  content_hash: sha256:a953acca479202e1c22664e75a25393aa9609c10c4fb8cfe74c34512d40d9c26
   reviewed_hash: sha256:5b71bc575d9930ebf400e52bb3128f35daf2aa5342f6a4e3fbc39c6272295939
-  content_chars: 1169
+  content_chars: 1108
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://comic.kanbi-comic.com/fair/c109-kaleido-book-fair/
   printer_id: kanbi
@@ -1124,10 +1136,10 @@
   etag: null
   last_modified: null
   last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: ok
-  http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
-  consecutive_failures: 0
+  fetch_status: not_found
+  http_status: 404
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 1
 - url: https://www.ko-sin.co.jp/syindex/
   printer_id: koshin
   content_hash: sha256:49d5bb4c4fc5f8b0b96ead512b61de07c5ac0ab91d380c2bf12c29ae869d77dd
@@ -1135,46 +1147,46 @@
   content_chars: 1279
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ko-sin.co.jp/syindex/info/
   printer_id: koshin
-  content_hash: sha256:d60adecfb25bc98db299a322564e762c040d62aee9e2d02da51de56681ea5988
+  content_hash: sha256:cc0e3f1c546ee41ad59ded4af1890de6545c8918f869a541bfc134955d4d33dc
   reviewed_hash: sha256:71575fb85b8cafcaf9fcc36616614a02cfd792f27f444ab65d4f5b3141a9b5b1
-  content_chars: 319
+  content_chars: 311
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/
   printer_id: kurieisha
-  content_hash: sha256:4af5b9b73fb34c7b432a85143afb98a63db171c73a16a482258ef76af09fb8e9
+  content_hash: sha256:911a6f5f501826863fd9963bc98aff5992b8f341b1d25047658c2af3a7228f05
   reviewed_hash: sha256:3ed9a44ac2a6b6520c5d06137364b18d03797364ae16ca0d49cba278078f8bff
-  content_chars: 471
+  content_chars: 465
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/allfullcolor_fair/
   printer_id: kurieisha
-  content_hash: sha256:a0fd3cdf48b2fffc029247494041a3b91ec1ae5cec0bd9228ebd0bc246bb8ebd
-  reviewed_hash: sha256:a0fd3cdf48b2fffc029247494041a3b91ec1ae5cec0bd9228ebd0bc246bb8ebd
-  content_chars: 1213
+  content_hash: sha256:b51e84d3e5ac561ed0c716048ca618c282ecdfba6db403b7a1d39c2810f1214f
+  reviewed_hash: sha256:b51e84d3e5ac561ed0c716048ca618c282ecdfba6db403b7a1d39c2810f1214f
+  content_chars: 1285
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/b5bazaar/
   printer_id: kurieisha
@@ -1183,10 +1195,10 @@
   content_chars: 1368
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/campaign/
   printer_id: kurieisha
@@ -1195,10 +1207,10 @@
   content_chars: 2771
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/campaign/jyanwari/
   printer_id: kurieisha
@@ -1207,10 +1219,10 @@
   content_chars: 3855
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/comiccitytokyo1129/
   printer_id: kurieisha
@@ -1219,10 +1231,10 @@
   content_chars: 2503
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/comicmarket_1/
   printer_id: kurieisha
@@ -1231,10 +1243,10 @@
   content_chars: 2499
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/comicmarket_2/
   printer_id: kurieisha
@@ -1243,22 +1255,22 @@
   content_chars: 2500
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/comicmarket_3/
   printer_id: kurieisha
-  content_hash: sha256:6fe32b575d3e96e4b531296c8e2b0b6a3fbe54f816e243a35625d081119f4bed
+  content_hash: sha256:68b93844f741d5b1a280633eff4ad17bf7e39d15562df745a1ae8dab6739b7dd
   reviewed_hash: sha256:6fe32b575d3e96e4b531296c8e2b0b6a3fbe54f816e243a35625d081119f4bed
-  content_chars: 2500
+  content_chars: 2506
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/dosen-rose-fes/
   printer_id: kurieisha
@@ -1267,10 +1279,10 @@
   content_chars: 2485
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/eventsupport_paper/
   printer_id: kurieisha
@@ -1282,8 +1294,8 @@
   last_fetched_at: 2026-10-16T01:24:55+09:00
   fetch_status: not_found
   http_status: 404
-  last_attempted_at: 2026-12-11T18:27:00+09:00
-  consecutive_failures: 2
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 3
 - url: https://www.kurieisha.co.jp/fullspecsale/
   printer_id: kurieisha
   content_hash: sha256:534707e5a4ecc6205e3f209ad99a90f49beb267a870c5c2150e621e707856caf
@@ -1291,10 +1303,10 @@
   content_chars: 1250
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/ginpara/
   printer_id: kurieisha
@@ -1303,10 +1315,10 @@
   content_chars: 1191
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/irotuke_campain/
   printer_id: kurieisha
@@ -1315,10 +1327,10 @@
   content_chars: 1398
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/itoshiori_fair/
   printer_id: kurieisha
@@ -1330,8 +1342,8 @@
   last_fetched_at: 2026-11-17T09:59:06+09:00
   fetch_status: not_found
   http_status: 404
-  last_attempted_at: 2026-12-11T18:27:00+09:00
-  consecutive_failures: 2
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 3
 - url: https://www.kurieisha.co.jp/paradisefair/
   printer_id: kurieisha
   content_hash: sha256:04a3008b3dc17cb55de85b6fd756c4658068713a89cc3f8fc32b898320b753c4
@@ -1339,10 +1351,10 @@
   content_chars: 991
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/super-comic-city-kansai/
   printer_id: kurieisha
@@ -1351,10 +1363,10 @@
   content_chars: 2348
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.kurieisha.co.jp/sweet-halloween-fes/
   printer_id: kurieisha
@@ -1363,10 +1375,10 @@
   content_chars: 2504
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.luck-pb.jp/
   printer_id: luck
@@ -1375,10 +1387,10 @@
   content_chars: 7621
   etag: '"9904-65f96d4001f39"'
   last_modified: Fri, 06 Nov 2026 07:47:46 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.luck-pb.jp/asobigamifair.html
   printer_id: luck
@@ -1387,10 +1399,10 @@
   content_chars: 1428
   etag: '"3182-65dad9b73da58"'
   last_modified: Tue, 13 Oct 2026 00:07:59 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.luck-pb.jp/carpsale.html
   printer_id: luck
@@ -1399,10 +1411,10 @@
   content_chars: 1139
   etag: '"272f-5ba3d6c854d00"'
   last_modified: Mon, 01 Feb 2021 02:51:00 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.luck-pb.jp/hajimemashite.html
   printer_id: luck
@@ -1411,10 +1423,10 @@
   content_chars: 1873
   etag: '"2fe8-64ec617e22326"'
   last_modified: Mon, 06 Apr 2026 08:02:51 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.luck-pb.jp/only.html
   printer_id: luck
@@ -1423,10 +1435,10 @@
   content_chars: 2550
   etag: '"384e-65b15764c0c28"'
   last_modified: Wed, 09 Sep 2026 23:46:37 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.luck-pb.jp/review.html
   printer_id: luck
@@ -1435,10 +1447,10 @@
   content_chars: 647
   etag: '"1b8b-59dce7973a880"'
   last_modified: Wed, 05 Feb 2020 06:43:30 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.luck-pb.jp/tokusyushifair.html
   printer_id: luck
@@ -1447,10 +1459,10 @@
   content_chars: 1239
   etag: '"292b-6595ae5d1a7d0"'
   last_modified: Tue, 18 Aug 2026 23:46:37 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.luck-pb.jp/zeroen.html
   printer_id: luck
@@ -1459,34 +1471,34 @@
   content_chars: 362
   etag: '"1982-5ff8da193a9b0"'
   last_modified: Mon, 03 Jul 2023 04:30:49 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.marusho-ink.co.jp/info
   printer_id: marusho
-  content_hash: sha256:5f443dd60ebbf27df963adbdedc38c98e625a931f88ffac0f95d4a77ac11ebdf
+  content_hash: sha256:5edebe94c262afa3cb121a08202056cdf42920b606bc26bda7d9477e710c0d29
   reviewed_hash: sha256:7c1ca9c1e43c5dd4d51da6147da2646f79585ba91d13eb62d0c750f1a5544247
-  content_chars: 2822
+  content_chars: 2846
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.marusho-ink.co.jp/info/shoten20261104
   printer_id: marusho
-  content_hash: sha256:ca785e0c5c53eee224c51f0e8a4e1583cafd00c5d64ecacd00648c5d14f2f334
+  content_hash: sha256:fdeb3a2c09dbdb8925ead4175a8196bf6c39f24a75212749bcfe2081f89882b8
   reviewed_hash: sha256:ca785e0c5c53eee224c51f0e8a4e1583cafd00c5d64ecacd00648c5d14f2f334
-  content_chars: 2342
+  content_chars: 2375
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://mikan-no-ki.com/
   printer_id: mikannoki
@@ -1495,10 +1507,10 @@
   content_chars: 522
   etag: '"1652-64d1db4fb2460"'
   last_modified: Mon, 16 Mar 2026 05:44:06 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://nanairodo.jp/
   printer_id: nanairodo
@@ -1507,10 +1519,10 @@
   content_chars: 2461
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://nanairodo.jp/campaign/
   printer_id: nanairodo
@@ -1519,10 +1531,10 @@
   content_chars: 191
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://nanairodo.jp/eventsupport/
   printer_id: nanairodo
@@ -1531,10 +1543,10 @@
   content_chars: 1429
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://nanairodo.jp/hashtagcampaign/
   printer_id: nanairodo
@@ -1543,10 +1555,10 @@
   content_chars: 837
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://nanairodo.jp/products/request_information/sample/
   printer_id: nanairodo
@@ -1555,94 +1567,94 @@
   content_chars: 1218
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shippo.co.jp/neko/
   printer_id: nekonoshippo
-  content_hash: sha256:60fe6c404a19a6945ef87f97e1fa0604037f2f4ca222126ee2d1a76545bd0797
+  content_hash: sha256:522e0bc1ae24e7eb4b0176d2362349c2cd47a7d04329f88ce60a69bd29a964c4
   reviewed_hash: sha256:44a267d1d11e1c27323f04b54cf6e36548a7df28e54ea4c2a77906377ed6d6ff
-  content_chars: 4286
+  content_chars: 4279
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shippo.co.jp/neko/info/2026_book_autumn.shtml
   printer_id: nekonoshippo
-  content_hash: sha256:6e907281ce2d901a3a4907dc853da69f18dd2dff2eed4fb01cb75b77b682e2ce
+  content_hash: sha256:03344780d131bacaffb7f94927a3466c5cd155905bdea9d693bdf68c986eb669
   reviewed_hash: sha256:6e907281ce2d901a3a4907dc853da69f18dd2dff2eed4fb01cb75b77b682e2ce
-  content_chars: 2000
+  content_chars: 1993
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shippo.co.jp/neko/info/2026_cal_autumn.shtml
   printer_id: nekonoshippo
-  content_hash: sha256:f9901c1403f3ed5566150b2303240505c29f738e031db80d735ecee7262776b1
+  content_hash: sha256:f45261013c163c36ec8d789be61f31d00cb9ca8959e8677daea51d6e2010747b
   reviewed_hash: sha256:f9901c1403f3ed5566150b2303240505c29f738e031db80d735ecee7262776b1
-  content_chars: 1734
+  content_chars: 1727
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shippo.co.jp/neko/info/campaign/
   printer_id: nekonoshippo
-  content_hash: sha256:19af3a2db15f2b592829ac5e14ede27892167253b5be86897f5c3d09a77f9d71
+  content_hash: sha256:05de799c8c9ea9e93ec74f56c4ecd9c4ba9cb717cd7e0fcf58db0534d50ab3fc
   reviewed_hash: sha256:19af3a2db15f2b592829ac5e14ede27892167253b5be86897f5c3d09a77f9d71
-  content_chars: 2073
+  content_chars: 2066
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shippo.co.jp/neko/info/saihan.shtml
   printer_id: nekonoshippo
-  content_hash: sha256:f641ab276b33c6b7d1af47860a80f8ce473ffbd7cb71fd0d2ee9115a3780abca
+  content_hash: sha256:b103a9707a6537d170b405beff12c559bf234f676106f366a5738dc8b49d080a
   reviewed_hash: sha256:f641ab276b33c6b7d1af47860a80f8ce473ffbd7cb71fd0d2ee9115a3780abca
-  content_chars: 2014
+  content_chars: 2007
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shippo.co.jp/neko/schedule/deliver.shtml
   printer_id: nekonoshippo
-  content_hash: sha256:e0a8bffa33679729fed517e9a3d93884a6c55c0a623e747b31f0f1fdcc244cb9
+  content_hash: sha256:0f8ae7e3065ba88fb201caf325d2181553b5e279162eaafceb4f12ca8cfd0684
   reviewed_hash: sha256:56deeb9c13e202cacf95b14a70f4cb072db4bc450b5ba6f1ab27c69770f5d59c
-  content_chars: 4311
+  content_chars: 4081
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shippo.co.jp/neko/schedule/event202610.shtml
   printer_id: nekonoshippo
-  content_hash: sha256:ce6de62438e5b6298ad0430e74516b1fa9f2f69475d9184747a4991ff58e9f27
+  content_hash: sha256:6ad6bc522af4530ce91c86e70e91b8c0642a8c5b3285c5f75fb0ad3e6c5a20f2
   reviewed_hash: sha256:de55aa6222f1b7769109be4f20b1ce637dae76af56f137e25a9b246d59a5e447
-  content_chars: 5901
+  content_chars: 5754
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/fair/ondekuchie
   printer_id: nikko-kikaku
@@ -1651,22 +1663,22 @@
   content_chars: 1663
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/
   printer_id: nikko-kikaku
-  content_hash: sha256:8992ee44d050f3f066cef4cbe2959b7e2d2e799e7cb8c47b4288767d00b12842
+  content_hash: sha256:bb6ec83ff94cd1cdaec95def409f06efd4a19ea5f9a3b56b4aa07adfbca440f8
   reviewed_hash: sha256:19672adc5c5d62ac55d5b52a71f7a40376e32fc65f2d329daa02b90b263c2c7e
-  content_chars: 1944
+  content_chars: 1948
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/12p/
   printer_id: nikko-kikaku
@@ -1675,10 +1687,10 @@
   content_chars: 1657
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-8p
   printer_id: nikko-kikaku
@@ -1687,10 +1699,10 @@
   content_chars: 1747
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-irumi/
   printer_id: nikko-kikaku
@@ -1699,10 +1711,10 @@
   content_chars: 62170
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-novels/
   printer_id: nikko-kikaku
@@ -1711,10 +1723,10 @@
   content_chars: 10577
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-ougon/
   printer_id: nikko-kikaku
@@ -1723,10 +1735,10 @@
   content_chars: 2413
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-smoky/
   printer_id: nikko-kikaku
@@ -1735,10 +1747,10 @@
   content_chars: 29108
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-souffle/
   printer_id: nikko-kikaku
@@ -1747,10 +1759,10 @@
   content_chars: 16187
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-sukeru1/
   printer_id: nikko-kikaku
@@ -1759,10 +1771,10 @@
   content_chars: 3787
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-sukeru2/
   printer_id: nikko-kikaku
@@ -1771,10 +1783,10 @@
   content_chars: 3572
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-syari/
   printer_id: nikko-kikaku
@@ -1783,10 +1795,10 @@
   content_chars: 118406
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-viva/
   printer_id: nikko-kikaku
@@ -1795,10 +1807,10 @@
   content_chars: 1646
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fair-white/
   printer_id: nikko-kikaku
@@ -1807,10 +1819,10 @@
   content_chars: 15421
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.nikko-pc.com/site/fc8p/
   printer_id: nikko-kikaku
@@ -1819,10 +1831,10 @@
   content_chars: 2120
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://nishimura-p.co.jp/news/
   printer_id: nishimura
@@ -1838,15 +1850,15 @@
   consecutive_failures: 0
 - url: https://nishimura-p.jp/fair/
   printer_id: nishimura
-  content_hash: sha256:e9e2f49b9d5ca5de2412e2241e4683e6012706aa275eceda22a34a8226f0a994
+  content_hash: sha256:fb75c81478167e1a098e67e362a03b55de589ce80ccd0a12004bf171e5699eea
   reviewed_hash: sha256:e9e2f49b9d5ca5de2412e2241e4683e6012706aa275eceda22a34a8226f0a994
-  content_chars: 77112
+  content_chars: 77103
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.print-norimatsu.com/
   printer_id: norimatsu
@@ -1855,10 +1867,10 @@
   content_chars: 2800
   etag: null
   last_modified: Fri, 04 Dec 2026 04:14:03 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.print-norimatsu.com/print/minikomi/grade/grade-fea02/index.html
   printer_id: norimatsu
@@ -1867,10 +1879,10 @@
   content_chars: 2403
   etag: null
   last_modified: Fri, 26 Dec 2014 09:59:03 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.print-norimatsu.com/print/minikomi/grade/grade-fea03/index.html
   printer_id: norimatsu
@@ -1879,10 +1891,10 @@
   content_chars: 2209
   etag: null
   last_modified: Fri, 26 Dec 2014 09:59:05 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.print-norimatsu.com/print/minikomi/minicomi/index.html
   printer_id: norimatsu
@@ -1891,10 +1903,10 @@
   content_chars: 3647
   etag: null
   last_modified: Fri, 26 Dec 2014 09:59:10 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.print-norimatsu.com/print/minikomi/minikomi-hyoushi/index.html
   printer_id: norimatsu
@@ -1903,10 +1915,10 @@
   content_chars: 2356
   etag: null
   last_modified: Fri, 26 Dec 2014 09:59:11 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.print-norimatsu.com/print/minikomi/omakase/index.html
   printer_id: norimatsu
@@ -1915,10 +1927,10 @@
   content_chars: 2429
   etag: null
   last_modified: Fri, 26 Dec 2014 09:59:44 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://red-train.co.jp/fair/260828_ppp-hologram/
   printer_id: onebooks
@@ -1928,21 +1940,21 @@
   etag: '"3d10-65bbe3f86be4c"'
   last_modified: Fri, 18 Sep 2026 09:08:47 GMT
   last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: not_modified
-  http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
-  consecutive_failures: 0
+  fetch_status: not_found
+  http_status: 404
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 1
 - url: https://red-train.co.jp/kikan
   printer_id: onebooks
-  content_hash: sha256:1c0820b358d5e59e1d8d10b49f199bf05270389659eeee6db3228e4372aeb95b
+  content_hash: sha256:abc3acf93bad83e29735c0096c3f6f6523c18a31d26d1d5492d1ae0872543bce
   reviewed_hash: sha256:1c0820b358d5e59e1d8d10b49f199bf05270389659eeee6db3228e4372aeb95b
-  content_chars: 117
+  content_chars: 16
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/goods/goods_acrylic_keyholder.php
   printer_id: orangekoubou
@@ -1951,10 +1963,10 @@
   content_chars: 6444
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair_20261025.php
   printer_id: orangekoubou
@@ -1963,10 +1975,10 @@
   content_chars: 22999
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair_20261129.php
   printer_id: orangekoubou
@@ -1975,10 +1987,10 @@
   content_chars: 24709
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair_20261220.php
   printer_id: orangekoubou
@@ -1987,10 +1999,10 @@
   content_chars: 23082
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair_20261227.php
   printer_id: orangekoubou
@@ -1999,10 +2011,10 @@
   content_chars: 23585
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair_20270110.php
   printer_id: orangekoubou
@@ -2011,10 +2023,10 @@
   content_chars: 23483
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair_20270117.php
   printer_id: orangekoubou
@@ -2023,10 +2035,34 @@
   content_chars: 22987
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 0
+- url: https://www.orangekoubou.com/special/limited_fair_20270221.php
+  printer_id: orangekoubou
+  content_hash: sha256:0b03516238e6a22f7916c31a02ba9987fd0d9f2b063ca9431894b1c1de7ddec0
+  reviewed_hash: sha256:0b03516238e6a22f7916c31a02ba9987fd0d9f2b063ca9431894b1c1de7ddec0
+  content_chars: 23005
+  etag: null
+  last_modified: null
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: ok
+  http_status: 200
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 0
+- url: https://www.orangekoubou.com/special/limited_fair_20270307.php
+  printer_id: orangekoubou
+  content_hash: sha256:cbcb1d89ff93a5344b94f871a290ddcea0db9376d029d2fe46f9abbefeb85773
+  reviewed_hash: sha256:cbcb1d89ff93a5344b94f871a290ddcea0db9376d029d2fe46f9abbefeb85773
+  content_chars: 23849
+  etag: null
+  last_modified: null
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: ok
+  http_status: 200
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair_novel_2026.php
   printer_id: orangekoubou
@@ -2035,10 +2071,10 @@
   content_chars: 1785
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair_onebook_nekoposu_202604.php
   printer_id: orangekoubou
@@ -2047,10 +2083,10 @@
   content_chars: 2093
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair_saihan_20261014.php
   printer_id: orangekoubou
@@ -2059,10 +2095,10 @@
   content_chars: 2078
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair_saihan_20261028.php
   printer_id: orangekoubou
@@ -2071,22 +2107,22 @@
   content_chars: 2080
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/limited_fair.php
   printer_id: orangekoubou
-  content_hash: sha256:625133fd5111bc409faab80af36620cf0d0856d2bc79b3e06191a6f033f236fa
+  content_hash: sha256:0ef61f8d147c50fb1b0b1599069f823090f09e94eb774c4b39fc951750a7f842
   reviewed_hash: sha256:625133fd5111bc409faab80af36620cf0d0856d2bc79b3e06191a6f033f236fa
-  content_chars: 1517
+  content_chars: 1666
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/orange_original_goods2023.php
   printer_id: orangekoubou
@@ -2095,10 +2131,10 @@
   content_chars: 248
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/privilege_draft_sp_02.php
   printer_id: orangekoubou
@@ -2107,10 +2143,10 @@
   content_chars: 310
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/privilege_draft.php
   printer_id: orangekoubou
@@ -2119,10 +2155,10 @@
   content_chars: 4589
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.orangekoubou.com/special/privilege_eventsupport.php
   printer_id: orangekoubou
@@ -2131,46 +2167,46 @@
   content_chars: 3710
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://otaclub.jp/
   printer_id: otaclub
-  content_hash: sha256:ada701279c035bba6a94e6a7104d6da9c1abef6580401b2301c6170d2a21ac57
+  content_hash: sha256:e34ef7967c942728e43c16db7f9347a679966f55c860f077d041b9fbd20f130a
   reviewed_hash: sha256:ada701279c035bba6a94e6a7104d6da9c1abef6580401b2301c6170d2a21ac57
-  content_chars: 7546
+  content_chars: 7536
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://pentaro.jp/
   printer_id: pentaro
-  content_hash: sha256:1035b44da44850264f550732566d9edad3ea6784aa6d1d04df7070bc4b14e412
+  content_hash: sha256:b85a30f795c8d572a9554718001f4d35c5902c647d5b5fff52cfb3474553dada
   reviewed_hash: sha256:6c04e61d3764171eefdac36b2a1f4d64e4aafae174004c60934eda4fc8c3b4b1
-  content_chars: 5035
+  content_chars: 5006
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/
   printer_id: pico
-  content_hash: sha256:0491c1f09ab1b18d1d6dbac2679a13ef3de9dcba395115b76fde1aa094f01754
+  content_hash: sha256:e8643b7c2fd3b433e236e0f7daa7bbff0ec6b281d4e7ecfe21f5d689647dadb6
   reviewed_hash: sha256:fbce94659b92716d2b1262ccb873e7625357e5f4642e35ed2578f0150efda958
-  content_chars: 5265
-  etag: '"12059-66251f50f8529"'
-  last_modified: Fri, 11 Dec 2026 01:53:23 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 5248
+  etag: '"1201a-663226962a0f2"'
+  last_modified: Mon, 21 Dec 2026 10:35:08 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/117.html
   printer_id: pico
@@ -2179,10 +2215,10 @@
   content_chars: 177
   etag: '"f2c-5b825a868858e"'
   last_modified: Tue, 05 Jan 2021 11:39:22 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/20261108-bunnhuritokyo43.html
   printer_id: pico
@@ -2191,10 +2227,10 @@
   content_chars: 177
   etag: '"f2c-5b825a868858e"'
   last_modified: Tue, 05 Jan 2021 11:39:22 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/akaboo-shinkancard.html
   printer_id: pico
@@ -2203,10 +2239,10 @@
   content_chars: 5136
   etag: '"fcc8-6619b6ad4c30c"'
   last_modified: Wed, 02 Dec 2026 00:06:40 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/event/
   printer_id: pico
@@ -2215,10 +2251,10 @@
   content_chars: 5034
   etag: '"10ca6-662518e693d23"'
   last_modified: Fri, 11 Dec 2026 01:24:41 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: ok
-  http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: not_modified
+  http_status: 304
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/event/shotaflow.html
   printer_id: pico
@@ -2227,10 +2263,10 @@
   content_chars: 177
   etag: '"f2c-5b825a868858e"'
   last_modified: Tue, 05 Jan 2021 11:39:22 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/hakuprint-yuuryoushi.html
   printer_id: pico
@@ -2239,10 +2275,10 @@
   content_chars: 4325
   etag: '"f15b-6619b6ad85521"'
   last_modified: Wed, 02 Dec 2026 00:06:40 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/service/doujin_print/ondemand/select_nisuhyoushi.html
   printer_id: pico
@@ -2251,10 +2287,10 @@
   content_chars: 9386
   etag: '"155eb-6619b50cc739d"'
   last_modified: Tue, 01 Dec 2026 23:59:23 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/service/doujin_print/original_embossing.html
   printer_id: pico
@@ -2263,10 +2299,10 @@
   content_chars: 10192
   etag: '"157af-6619b5056cdca"'
   last_modified: Tue, 01 Dec 2026 23:59:15 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/service/post_15.html
   printer_id: pico
@@ -2275,10 +2311,10 @@
   content_chars: 9895
   etag: '"142cd-64591f79cb4c5"'
   last_modified: Wed, 10 Dec 2025 05:04:47 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/service/setoption/binding/020.html
   printer_id: pico
@@ -2287,10 +2323,10 @@
   content_chars: 4957
   etag: '"11460-6619b53f09770"'
   last_modified: Wed, 02 Dec 2026 00:00:16 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/service/setoption/cover/004.html
   printer_id: pico
@@ -2299,10 +2335,10 @@
   content_chars: 6476
   etag: '"12947-6619b543fe88e"'
   last_modified: Wed, 02 Dec 2026 00:00:21 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.pico-net.com/doujinshi/shf2026.html
   printer_id: pico
@@ -2311,10 +2347,10 @@
   content_chars: 177
   etag: '"f2c-5b825a868858e"'
   last_modified: Tue, 05 Jan 2021 11:39:22 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/2026B5hon2.html
   printer_id: popls
@@ -2323,10 +2359,10 @@
   content_chars: 776
   etag: '"213bf724-3da4-65ddc671a8ce2"'
   last_modified: Thu, 15 Oct 2026 07:57:44 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/2026big_acrylic_figure.html
   printer_id: popls
@@ -2335,10 +2371,10 @@
   content_chars: 403
   etag: '"21521348-33bb-660c5529e33dc"'
   last_modified: Sat, 21 Nov 2026 08:41:11 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/2026calendar.html
   printer_id: popls
@@ -2347,10 +2383,10 @@
   content_chars: 599
   etag: '"213bf758-2473-65ef0e14176e7"'
   last_modified: Thu, 29 Oct 2026 01:48:44 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/2026minihon2.html
   printer_id: popls
@@ -2359,10 +2395,10 @@
   content_chars: 1800
   etag: '"213bf759-6dab-66150bc8a4db5"'
   last_modified: Sat, 28 Nov 2026 07:00:48 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/2026nuno3.html
   printer_id: popls
@@ -2371,10 +2407,10 @@
   content_chars: 428
   etag: '"213bf754-4276-65e69b8b505c5"'
   last_modified: Thu, 22 Oct 2026 08:33:43 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/2026option50_3.html
   printer_id: popls
@@ -2383,10 +2419,10 @@
   content_chars: 951
   etag: '"213bf7af-5f97-65e8bba495650"'
   last_modified: Sat, 24 Oct 2026 01:07:59 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/2026saihan20_2.html
   printer_id: popls
@@ -2395,10 +2431,10 @@
   content_chars: 751
   etag: '"2018ebe0-46f1-65edfb52504a9"'
   last_modified: Wed, 28 Oct 2026 05:19:30 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/2026summer.html
   printer_id: popls
@@ -2407,10 +2443,10 @@
   content_chars: null
   etag: '"214bc294-89b3-65b2bee0f3596"'
   last_modified: Fri, 11 Sep 2026 02:34:55 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/2026tamanuno2.html
   printer_id: popls
@@ -2419,10 +2455,10 @@
   content_chars: null
   etag: '"213bf721-4511-65b03e374fdfb"'
   last_modified: Wed, 09 Sep 2026 02:48:39 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/2026wabon.html
   printer_id: popls
@@ -2431,22 +2467,22 @@
   content_chars: null
   etag: '"213bf723-86e6-65bcf2864dfd8"'
   last_modified: Sat, 19 Sep 2026 05:19:14 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/index.html
   printer_id: popls
-  content_hash: sha256:8ada31d8817321fce8282bdb2b6caa2bc4009081b5c3326aaf54cf67f1e4ec53
+  content_hash: sha256:8c3a60043351d2dc248d4f809aea03269c9d91edd6e1e84f57bd07f6eeb54d18
   reviewed_hash: sha256:8ada31d8817321fce8282bdb2b6caa2bc4009081b5c3326aaf54cf67f1e4ec53
-  content_chars: 148
-  etag: '"21475ce2-143a-661deb5d9764e"'
-  last_modified: Sat, 05 Dec 2026 08:23:41 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 130
+  etag: '"21475ce2-120b-66267e2c1767e"'
+  last_modified: Sat, 12 Dec 2026 04:03:05 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/fair/saihan.html
   printer_id: popls
@@ -2455,10 +2491,10 @@
   content_chars: null
   etag: '"20041e84-46b0-6511cacddb215"'
   last_modified: Wed, 06 May 2026 02:11:01 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/shinchaku/s261017_2.html
   printer_id: popls
@@ -2467,10 +2503,10 @@
   content_chars: 441
   etag: '"60149f54-fa1-65dfe392bb7b6"'
   last_modified: Sat, 17 Oct 2026 00:18:42 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/shinchaku/s261017.html
   printer_id: popls
@@ -2479,10 +2515,10 @@
   content_chars: 427
   etag: '"60147ff2-f80-65dfe39295274"'
   last_modified: Sat, 17 Oct 2026 00:18:42 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www2.popls.co.jp/pop/shinchaku/s261202.html
   printer_id: popls
@@ -2491,10 +2527,10 @@
   content_chars: 436
   etag: '"601493c7-f89-661a05bb1dca3"'
   last_modified: Wed, 02 Dec 2026 06:00:21 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://printking.co.jp/doujin/campaign/betsu_mitsu_fes.php
   printer_id: printking
@@ -2503,10 +2539,10 @@
   content_chars: 979
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://printking.co.jp/doujin/campaign/early_bird_guide.php
   printer_id: printking
@@ -2515,10 +2551,10 @@
   content_chars: 1640
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://printking.co.jp/doujin/campaign/index.php
   printer_id: printking
@@ -2527,10 +2563,10 @@
   content_chars: 6486
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://print-mouse.com/archives/category/campaign
   printer_id: printmouse
@@ -2539,10 +2575,10 @@
   content_chars: 28
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://print-mouse.com/event-support
   printer_id: printmouse
@@ -2551,34 +2587,34 @@
   content_chars: 1518
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://odahara.jp/doujinshi/
   printer_id: printnet
-  content_hash: sha256:e06d76ec6b6c3978ea373304fd8c0baf00af461645323657be0764e096e22dd7
+  content_hash: sha256:e00626dbcd4714bddde97e8c4a7d9b6958fbdcfa8c1651282eef4e59d6d47a85
   reviewed_hash: sha256:e06d76ec6b6c3978ea373304fd8c0baf00af461645323657be0764e096e22dd7
-  content_chars: 5895
+  content_chars: 5083
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.print-on.jp/doujin/doujin_index.htm
   printer_id: printon
-  content_hash: sha256:664a63496f72b9e5138b358da179d16cff7f7769abd8b85af9ba959de8c51575
+  content_hash: sha256:01d3c84020ee7a122cfd12ee9f4df9ba3e5dfc7be75359318d22fdbea04e2e86
   reviewed_hash: sha256:650985e8569c6c9931cce9bd652af9c2b922b8d8cbe8575e3de6ecf851ee363b
-  content_chars: 13616
-  etag: W/"26263-6622f739a2f24"
-  last_modified: Wed, 09 Dec 2026 08:43:22 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  content_chars: 13409
+  etag: W/"264d0-66319ba86e9c0"
+  last_modified: Mon, 21 Dec 2026 00:13:35 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.print-on.jp/doujin/fair/fair_120.htm
   printer_id: printon
@@ -2587,10 +2623,10 @@
   content_chars: 3702
   etag: W/"b729-65ded9f8de229"
   last_modified: Fri, 16 Oct 2026 04:30:25 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.print-on.jp/doujin/fair/fair_97.htm
   printer_id: printon
@@ -2599,10 +2635,10 @@
   content_chars: 127
   etag: W/"59e6-65ded9fbc83b6"
   last_modified: Fri, 16 Oct 2026 04:30:28 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.printpac.co.jp/contents/lineup/doujinshi/index.html
   printer_id: printpac
@@ -2611,10 +2647,10 @@
   content_chars: 21877
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://pripela.com/
   printer_id: pripela
@@ -2623,10 +2659,10 @@
   content_chars: 4503
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://rururu-p.com/
   printer_id: rururu
@@ -2635,10 +2671,10 @@
   content_chars: 131
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign
   printer_id: ryokuyou
@@ -2647,10 +2683,10 @@
   content_chars: 2657
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/aquarium.html
   printer_id: ryokuyou
@@ -2659,10 +2695,10 @@
   content_chars: 28684
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/atsuihon.html
   printer_id: ryokuyou
@@ -2671,10 +2707,10 @@
   content_chars: 2006
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/bookstorefair2026w.html
   printer_id: ryokuyou
@@ -2683,10 +2719,10 @@
   content_chars: 1134
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/bouquet_asobi.html
   printer_id: ryokuyou
@@ -2695,10 +2731,10 @@
   content_chars: 6477
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/bu_bunhuri.html
   printer_id: ryokuyou
@@ -2707,10 +2743,10 @@
   content_chars: 3189
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/bungakusoutei.html
   printer_id: ryokuyou
@@ -2719,10 +2755,10 @@
   content_chars: 24054
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/bushido.html
   printer_id: ryokuyou
@@ -2731,22 +2767,22 @@
   content_chars: 15495
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/designselecthaku.html
   printer_id: ryokuyou
-  content_hash: sha256:3078d77dd48c6608f57bedac0e1b94f9f3158a1e7b3556b7c79170be77f1f6df
+  content_hash: sha256:8d0380f8871e0aacc393c19d702295cd46f23d0a1983e403e7bb222d716d86b1
   reviewed_hash: sha256:3078d77dd48c6608f57bedac0e1b94f9f3158a1e7b3556b7c79170be77f1f6df
-  content_chars: 10437
+  content_chars: 10576
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/digi_select202610.html
   printer_id: ryokuyou
@@ -2755,10 +2791,10 @@
   content_chars: 3344
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/digi_select202611.html
   printer_id: ryokuyou
@@ -2767,10 +2803,10 @@
   content_chars: 3223
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/digi_select2026w.html
   printer_id: ryokuyou
@@ -2779,22 +2815,22 @@
   content_chars: 3585
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/fair_color_change.html
   printer_id: ryokuyou
-  content_hash: sha256:cf32034e0971fdfba016669bf56543435addf8b00cd0967293b35aa52ba63ecc
+  content_hash: sha256:7671e4c2344c36f46ab95f2a44212bc3184f65151789e76706d7ab4b61e16fbe
   reviewed_hash: sha256:cf32034e0971fdfba016669bf56543435addf8b00cd0967293b35aa52ba63ecc
-  content_chars: 1298
+  content_chars: 1287
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/fair_select202610.html
   printer_id: ryokuyou
@@ -2815,10 +2851,10 @@
   content_chars: 1787
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-08T10:54:38+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-08T10:54:38+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/fair_select2026w.html
   printer_id: ryokuyou
@@ -2827,10 +2863,10 @@
   content_chars: 2196
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-08T10:54:38+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-08T10:54:38+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/glitterpp.html
   printer_id: ryokuyou
@@ -2839,10 +2875,10 @@
   content_chars: 3968
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-08T10:54:38+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-08T10:54:38+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/hotstamp_big.html
   printer_id: ryokuyou
@@ -2899,10 +2935,10 @@
   content_chars: 1917
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-08T10:54:38+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-08T10:54:38+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/starhaku.html
   printer_id: ryokuyou
@@ -2935,10 +2971,10 @@
   content_chars: 13163
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-08T10:54:38+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-08T10:54:38+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/twitterhashtag.html
   printer_id: ryokuyou
@@ -2947,10 +2983,10 @@
   content_chars: 1795
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-08T10:54:38+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-08T10:54:38+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.ryokuyou.co.jp/doujin/campaign/weddingkiss.html
   printer_id: ryokuyou
@@ -2959,10 +2995,10 @@
   content_chars: 25938
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-08T10:54:38+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-08T10:54:38+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: http://www.shima-pro.com/
   printer_id: shimapro
@@ -2971,10 +3007,10 @@
   content_chars: 727
   etag: '"1516-645b9edd16fc4"'
   last_modified: Fri, 12 Dec 2025 04:45:21 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://shimaya.net/fair/5colorhakuoshi/index.html
   printer_id: shimaya
@@ -2983,10 +3019,10 @@
   content_chars: 1377
   etag: '"30ae-6384872cb70c0"'
   last_modified: Tue, 24 Jun 2025 02:54:35 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://shimaya.net/fair/decospin/
   printer_id: shimaya
@@ -3077,12 +3113,12 @@
   content_hash: sha256:c2d11192dc4595a4ae11fe92b387e5b2371e3e5c49ee4710a94fb5282d7e7a4a
   reviewed_hash: sha256:c2d11192dc4595a4ae11fe92b387e5b2371e3e5c49ee4710a94fb5282d7e7a4a
   content_chars: 1203
-  etag: '"d58b-661879fa2f4c0"'
-  last_modified: Tue, 01 Dec 2026 00:29:47 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  etag: '"d4fa-66304bca1c000"'
+  last_modified: Sat, 19 Dec 2026 23:10:56 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/2021summer/kura_zarae_cutie.html
   printer_id: shimaya
@@ -3103,10 +3139,10 @@
   content_chars: 3198
   etag: '"9d33-65002b8ed9ac0"'
   last_modified: Wed, 22 Apr 2026 01:48:03 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/2021summer/washipp.html
   printer_id: shimaya
@@ -3151,10 +3187,10 @@
   content_chars: 1538
   etag: '"604f-65a90b3b5e9ea"'
   last_modified: Thu, 03 Sep 2026 09:23:17 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/autumn/haku/index.html
   printer_id: shimaya
@@ -3163,10 +3199,10 @@
   content_chars: 1881
   etag: '"5c58-65a68994f0f83"'
   last_modified: Tue, 01 Sep 2026 09:32:35 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/autumn/iroduri/index.html
   printer_id: shimaya
@@ -3175,10 +3211,10 @@
   content_chars: 1785
   etag: '"5d54-65ce699a2d1c1"'
   last_modified: Sat, 03 Oct 2026 02:42:30 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/autumn/tokusyushi/index.html
   printer_id: shimaya
@@ -3187,10 +3223,10 @@
   content_chars: 2749
   etag: '"923c-65b2dc48a1b57"'
   last_modified: Fri, 11 Sep 2026 04:46:29 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/autumn/tomuson/index.html
   printer_id: shimaya
@@ -3199,10 +3235,10 @@
   content_chars: 7153
   etag: '"15c86-65a7a8840da29"'
   last_modified: Wed, 02 Sep 2026 06:56:18 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/bunfuri/index.html
   printer_id: shimaya
@@ -3211,10 +3247,10 @@
   content_chars: 2350
   etag: '"5c15-65d5dea080600"'
   last_modified: Fri, 09 Oct 2026 01:03:20 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/cassette-tape_semiorder/
   printer_id: shimaya
@@ -3247,10 +3283,10 @@
   content_chars: null
   etag: '"87dd-634e7a32d2b00"'
   last_modified: Mon, 12 May 2025 03:09:00 GMT
-  last_fetched_at: 2026-11-17T09:59:06+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: null
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/dourevo_collab/index.html
   printer_id: shimaya
@@ -3403,10 +3439,10 @@
   content_chars: 2647
   etag: '"77e4-658bfed03b6aa"'
   last_modified: Tue, 11 Aug 2026 06:53:18 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/summer/haku/index.html
   printer_id: shimaya
@@ -3415,10 +3451,10 @@
   content_chars: 2212
   etag: '"5bd8-658bfeb2aa8c5"'
   last_modified: Tue, 11 Aug 2026 06:52:47 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/summer/iroduri/index.html
   printer_id: shimaya
@@ -3427,10 +3463,10 @@
   content_chars: 1855
   etag: '"7f0c-65cae7ee19764"'
   last_modified: Wed, 30 Sep 2026 07:46:23 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/summer/separeasobi/index.html
   printer_id: shimaya
@@ -3439,10 +3475,10 @@
   content_chars: 1710
   etag: '"5f80-658bfe529b43a"'
   last_modified: Tue, 11 Aug 2026 06:51:06 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/summer/tokusyushi/index.html
   printer_id: shimaya
@@ -3451,10 +3487,10 @@
   content_chars: 2131
   etag: '"7026-65985b323b026"'
   last_modified: Fri, 21 Aug 2026 02:50:31 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: not_modified
   http_status: 304
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.shimaya.net/fair/syoseki_paper/
   printer_id: shimaya
@@ -3492,6 +3528,66 @@
   http_status: 200
   last_attempted_at: null
   consecutive_failures: 0
+- url: https://www.shimaya.net/fair/winter/asobigami/index.html
+  printer_id: shimaya
+  content_hash: sha256:b36fe72799a47d3ce8ae6cdd98ffd1abac202174a3f2d6d7c015dd93ccd1d66d
+  reviewed_hash: sha256:b36fe72799a47d3ce8ae6cdd98ffd1abac202174a3f2d6d7c015dd93ccd1d66d
+  content_chars: 1821
+  etag: '"5bfe-660fcf8603fb2"'
+  last_modified: Tue, 24 Nov 2026 03:04:35 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: ok
+  http_status: 200
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 0
+- url: https://www.shimaya.net/fair/winter/haku/index.html
+  printer_id: shimaya
+  content_hash: sha256:b5ba9036b7149be872f3ce7efa4d2f7e41a574a787215c3b4f69a96c9630f9b6
+  reviewed_hash: sha256:b5ba9036b7149be872f3ce7efa4d2f7e41a574a787215c3b4f69a96c9630f9b6
+  content_chars: 2023
+  etag: '"5928-660746b45bec0"'
+  last_modified: Tue, 17 Nov 2026 08:09:52 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: ok
+  http_status: 200
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 0
+- url: https://www.shimaya.net/fair/winter/iroduri/index.html
+  printer_id: shimaya
+  content_hash: sha256:53ca17991aa942d74c46d09696ff02eb0790e9fd0384593666df259f05a73786
+  reviewed_hash: sha256:53ca17991aa942d74c46d09696ff02eb0790e9fd0384593666df259f05a73786
+  content_chars: 1810
+  etag: '"4da5-660746b4b3860"'
+  last_modified: Tue, 17 Nov 2026 08:09:52 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: ok
+  http_status: 200
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 0
+- url: https://www.shimaya.net/fair/winter/lace/index.html
+  printer_id: shimaya
+  content_hash: sha256:ecda0b2bcb99038c3423aa244f057ac68c6df07ca6dd1f0ddbfbd81fec52afbd
+  reviewed_hash: sha256:ecda0b2bcb99038c3423aa244f057ac68c6df07ca6dd1f0ddbfbd81fec52afbd
+  content_chars: 2339
+  etag: '"7753-660746b4e99cf"'
+  last_modified: Tue, 17 Nov 2026 08:09:53 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: ok
+  http_status: 200
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 0
+- url: https://www.shimaya.net/fair/winter/tokusyushi/index.html
+  printer_id: shimaya
+  content_hash: sha256:6cf6a8a4d56b125591bb5cc724b72c67210f504918c9ae3bfa76c9d886b38806
+  reviewed_hash: null
+  content_chars: 30
+  etag: '"be76-660746b5875fd"'
+  last_modified: Tue, 17 Nov 2026 08:09:53 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
+  fetch_status: ok
+  http_status: 200
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 0
 - url: https://sungroup.co.jp/campaign/
   printer_id: sungroup
   content_hash: sha256:003e2e1142a0adee1fab07a5ef58e39fd060a355e413bb5898cc227dd6b3699b
@@ -3499,58 +3595,58 @@
   content_chars: 1083
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.sunrisep.co.jp/event/?terms=ALL
   printer_id: sunrise
-  content_hash: sha256:38b763688b374d370433985ea5b1224bc33720f7dd2439caeb3a9575d2aa3be2
+  content_hash: sha256:25abfd9b0e80124e0358326dd1becaf90ff0fe2649d97eb817023ed8e53d2ad1
   reviewed_hash: sha256:6db19cbd3a6df0ca2d15f4deb755b771e50e53edbfc2ca98cda8f3df7da7cad0
-  content_chars: 1026
+  content_chars: 1103
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.sunrisep.co.jp/event/202612poster/
   printer_id: sunrise
   content_hash: sha256:df2bf35de0a134e8f554649fc7c1dcccd3c1be2e2b6b292d7496b9a8f2c614f7
   reviewed_hash: sha256:df2bf35de0a134e8f554649fc7c1dcccd3c1be2e2b6b292d7496b9a8f2c614f7
   content_chars: 1722
-  etag: W/"426d9-662391a3dfbac"
-  last_modified: Wed, 09 Dec 2026 20:14:13 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  etag: W/"42c3e-6630278bac47d"
+  last_modified: Sat, 19 Dec 2026 20:28:46 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.sunrisep.co.jp/event/40anniversary-1/
   printer_id: sunrise
   content_hash: sha256:b8c9fbe5415cec29db1f11bf9d2fa734089679372e1274747645e784c0687e2c
   reviewed_hash: sha256:b8c9fbe5415cec29db1f11bf9d2fa734089679372e1274747645e784c0687e2c
   content_chars: 5263
-  etag: W/"50cb6-6624c8c9b07dd"
-  last_modified: Thu, 10 Dec 2026 19:26:16 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  etag: W/"50d02-66316182e400a"
+  last_modified: Sun, 20 Dec 2026 19:53:26 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.sunrisep.co.jp/event/annni-40off/
   printer_id: sunrise
   content_hash: sha256:35d3137e7dfdb7fbdf240e524de195d327756c19d08abfe1470296499e76556b
   reviewed_hash: sha256:35d3137e7dfdb7fbdf240e524de195d327756c19d08abfe1470296499e76556b
   content_chars: 1297
-  etag: W/"42075-6623dd52ddd9e"
-  last_modified: Thu, 10 Dec 2026 01:52:49 GMT
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  etag: W/"425da-66301a70adf1c"
+  last_modified: Sat, 19 Dec 2026 19:30:08 GMT
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.taiyoushuppan.co.jp/doujin/discount/index.php
   printer_id: taiyou
@@ -3559,10 +3655,10 @@
   content_chars: 2538
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.taiyoushuppan.co.jp/doujin/discount/kisetu_fair_2.php
   printer_id: taiyou
@@ -3571,10 +3667,10 @@
   content_chars: 6479
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.taiyoushuppan.co.jp/doujin/discount/winter_fair.php
   printer_id: taiyou
@@ -3583,10 +3679,10 @@
   content_chars: 4759
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.teis-p.com/html/discount_list.html
   printer_id: teis
@@ -3596,21 +3692,21 @@
   etag: null
   last_modified: null
   last_fetched_at: 2026-12-11T18:27:00+09:00
-  fetch_status: ok
-  http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
-  consecutive_failures: 0
+  fetch_status: error
+  http_status: null
+  last_attempted_at: 2026-12-22T09:59:58+09:00
+  consecutive_failures: 1
 - url: https://www.teis-p.com/html/xreview.html
   printer_id: teis
-  content_hash: sha256:407ca77c7278c65010a01735267f8b7247e19953eb95285ece47480a7985c909
+  content_hash: sha256:a73e3bba0da455c49d99d38d9762013a5f8a039459ed67ba0446eeba55d5d5fd
   reviewed_hash: sha256:407ca77c7278c65010a01735267f8b7247e19953eb95285ece47480a7985c909
-  content_chars: 1155
+  content_chars: 36
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.tomshuppan.co.jp/topics/event_now.html
   printer_id: tomshuppan
@@ -3619,10 +3715,10 @@
   content_chars: 2967
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.tomshuppan.co.jp/topics/event.html
   printer_id: tomshuppan
@@ -3631,70 +3727,70 @@
   content_chars: 1776
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.tsuku-yomi.com/tsukuyomi/event/discount/
   printer_id: tsukuyomi
-  content_hash: sha256:8db4e35179ac532ef89c2af5be13735e97f1894a80afae4740d0cf0468cebc2b
+  content_hash: sha256:5cfd720a76cc73547c6f292c15852e03277a63b51df8511dd6180ffcc28e34c8
   reviewed_hash: sha256:8db4e35179ac532ef89c2af5be13735e97f1894a80afae4740d0cf0468cebc2b
-  content_chars: 2081
+  content_chars: 2083
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.tsuku-yomi.com/tsukuyomi/event/event-support/
   printer_id: tsukuyomi
-  content_hash: sha256:922ffe9a433e7b8d0b17b3783ebde3dd73f090ea12e0eeb5af7dd6245b281f5f
+  content_hash: sha256:7f9c6b943d9c87d5abc2e4f01ce51fc2a38bd3402c68080d0de839244776c064
   reviewed_hash: sha256:b4c28f45c9f56aa4ac27214feff28d44f21d4f15f718a768afc4b060372c4ffc
-  content_chars: 3499
+  content_chars: 3385
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.tsuku-yomi.com/tsukuyomi/manual/information/
   printer_id: tsukuyomi
-  content_hash: sha256:5f593fc364b1253a0b94cca5bd3d044de28977a3a3ad5f2259aef5ae4bf0af87
+  content_hash: sha256:8b7e7067c306e2a9cb3c30324cd896466f4202f4592217580f716adc602c62e2
   reviewed_hash: sha256:5f593fc364b1253a0b94cca5bd3d044de28977a3a3ad5f2259aef5ae4bf0af87
-  content_chars: 44439
+  content_chars: 46328
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.tsuku-yomi.com/tsukuyomi/manual/referral-program/
   printer_id: tsukuyomi
-  content_hash: sha256:114d6eaf93065515108a6978e18c2120834a4b09a2f0e59c2130bf1686853092
+  content_hash: sha256:04a1fca9f46770d829e2320361a4c63b3cba32050618fba0a90aa13902667211
   reviewed_hash: sha256:114d6eaf93065515108a6978e18c2120834a4b09a2f0e59c2130bf1686853092
-  content_chars: 1703
+  content_chars: 1705
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.tsuku-yomi.com/tsukuyomi/manual/trial_print/
   printer_id: tsukuyomi
-  content_hash: sha256:e7636757a7a067609d5d49cb47fca1e31dd75da693820023edcace0c6ec5d93e
+  content_hash: sha256:873b74b43472d698e951d5ec8123eba6dced691e1eb577a6f33a7cea4cbcaaaa
   reviewed_hash: sha256:e7636757a7a067609d5d49cb47fca1e31dd75da693820023edcace0c6ec5d93e
-  content_chars: 4201
+  content_chars: 4203
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.tsuku-yomi.com/tsukuyomi/tmi/
   printer_id: tsukuyomi
@@ -3703,10 +3799,10 @@
   content_chars: 93
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://www.unicolor.jp/doujinshi/
   printer_id: unicolor
@@ -3715,10 +3811,10 @@
   content_chars: 3271
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0
 - url: https://yumekoubou-m.net/
   printer_id: yumekoubou
@@ -3727,8 +3823,8 @@
   content_chars: 2853
   etag: null
   last_modified: null
-  last_fetched_at: 2026-12-11T18:27:00+09:00
+  last_fetched_at: 2026-12-22T09:59:58+09:00
   fetch_status: ok
   http_status: 200
-  last_attempted_at: 2026-12-11T18:27:00+09:00
+  last_attempted_at: 2026-12-22T09:59:58+09:00
   consecutive_failures: 0

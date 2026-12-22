@@ -1,0 +1,38 @@
+fair_id: shimaya-winter-foil-2026
+slug: shimaya-winter-foil-2026
+fair_name: Winter Book Fair：箔押し
+printer_id: shimaya
+category: dojinshi
+series_id: shimaya-winter-book-fair
+sources:
+  - https://www.shimaya.net/fair/winter/haku/index.html
+source_type: official_fair
+start_date: null
+start_date_text: 2026年11月
+start_date_precision: unknown
+end_date: 2027-03-31
+end_date_text: 2027年3月末受付分まで
+end_date_precision: month
+specific_sets_only: true
+application_required: true
+tags:
+  - limited_time
+  - seasonal
+summary: 細かな粒子が光る「プリズムゴールド」と、星が瞬くような「ステラゴールド」の2種類の箔を、冬フェア限定で表紙に押せる。
+benefit_summary: 冬限定の金色の箔2種
+processes:
+  - foil
+conditions_text: |-
+  スタンダードセット・オンデ表紙セット・文芸オンデセットなど対象セットのみ（各プレミアムも対象。文芸カラーカバーセットなどはカバーのみ）。
+  箔押しサイズは5×10cmか、5×20cm／10×10cm（超える場合や複数箇所は見積り）。
+  エンボス紙・特殊紙などへの箔押しはヌケやツブレが起こることがある。
+  料金は公式の料金表で確認。
+  締切は各セットの表紙（またはカバー）の締切の7営業日前。
+  申し込みがないと利用不可、前入金制、特急入稿は不可。
+published_at: 2026-12-22
+discovered_at: 2026-12-22
+verified_at: 2026-12-22
+verification_status: verified
+history:
+  - date: 2026-12-22
+    type: published
