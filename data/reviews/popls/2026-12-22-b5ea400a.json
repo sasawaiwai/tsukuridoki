@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www2.popls.co.jp/pop/fair/index.html",
+  "printer_id": "popls",
+  "content_hash": "sha256:8c3a60043351d2dc248d4f809aea03269c9d91edd6e1e84f57bd07f6eeb54d18",
+  "content_chars": 130,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：フェアの一覧。掲載中のフェアは登録済み。"
+}

@@ -1,0 +1,44 @@
+{
+  "source_url": "https://shimaya.net/fair/koiiro_2024/index.html",
+  "printer_id": "shimaya",
+  "content_hash": "sha256:f7718793fec72674df0ddc563bcccee34c22c00ddfcebef9188b88e6204d352b",
+  "content_chars": 6052,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "shimaya-koiiro-endpaper",
+      "fair_name": "推せ推せ!恋色遊び紙フェア2024",
+      "source_type": "official_fair",
+      "specific_sets_only": true,
+      "application_required": true,
+      "summary": "ピンク色の特殊紙の遊び紙6種に、ネオンピンク・ピュアホワイト・シャインゴールドのいずれかで印刷できる（印刷なしも可）。セミオーダーならタイトルとカップリング名を入れてもらえる。",
+      "benefit_summary": "ピンクの特殊紙の遊び紙に特色印刷",
+      "sizes": [
+        "B5",
+        "A5",
+        "B6",
+        "shinsho",
+        "bunko"
+      ],
+      "printing_methods": [
+        "ondemand"
+      ],
+      "processes": [
+        "endpaper",
+        "special_paper",
+        "spot_color_printing"
+      ],
+      "conditions_text": "スタンダードセット・文芸オンデセットなど対象セットのみ（各プレミアムも対象）。\n遊び紙はモフル・レザック16・ミランダなど6種から選び、前のみ。\n印刷はネオンピンク・ピュアホワイト・シャインゴールドから1色（印刷なしも可）。\nセミオーダーデザインの利用は無料（備考欄で申し込み）。\n料金は用紙・印刷色・部数により異なる（公式の料金表で確認）。\n締切は各セットの本文の締切。\n遊び紙のみの納品は不可。\n申し込みがないと利用不可、前入金制、特急入稿は不可。",
+      "sources": [
+        "https://shimaya.net/fair/koiiro_2024/index.html"
+      ]
+    }
+  ],
+  "issues": [
+    "no_end_date"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：内容に変更なし。"
+}

@@ -1,0 +1,29 @@
+{
+  "source_url": "https://www.tsuku-yomi.com/tsukuyomi/event/discount/",
+  "printer_id": "tsukuyomi",
+  "content_hash": "sha256:5cfd720a76cc73547c6f292c15852e03277a63b51df8511dd6180ffcc28e34c8",
+  "content_chars": 2083,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "tsukuyomi-nichiwari",
+      "fair_name": "日割（にちわり）",
+      "sources": [
+        "https://www.tsuku-yomi.com/tsukuyomi/event/discount/",
+        "https://www.tsuku-yomi.com/tsukuyomi/manual/FAQ/"
+      ],
+      "summary": "発注時に締切日を自由に選べる早期入稿割引のプラン。締切を納品日から早めに設定するほど値引きが大きくなる。",
+      "benefit_summary": "早めの締切設定で値引き（早期入稿割引）",
+      "source_type": "official_campaign",
+      "benefit_types": [
+        "discount"
+      ],
+      "conditions_text": "締切日は発注後もお客さまページから変更でき、早めるとさらに値引きが大きくなる（値引き額は最終部材の入稿時点の設定で決まる）。\n1日の枠数に上限があり、満了になる場合がある。\n値引き額には上限がある。\n初回納品日は変更できない。\n値引き額は見積・発注フォームで確認。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：内容に変更なし。"
+}

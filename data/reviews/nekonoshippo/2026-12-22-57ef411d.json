@@ -1,0 +1,16 @@
+{
+  "source_url": "https://www.shippo.co.jp/neko/info/2026_cal_autumn.shtml",
+  "printer_id": "nekonoshippo",
+  "content_hash": "sha256:f45261013c163c36ec8d789be61f31d00cb9ca8959e8677daea51d6e2010747b",
+  "content_chars": 1727,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair",
+    "ended"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：秋のカレンダーキャンペーンは終了の表示（グッズのみで対象外）。"
+}

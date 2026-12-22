@@ -1,0 +1,15 @@
+{
+  "source_url": "https://comic.kanbi-comic.com/fair/c109-fair/",
+  "printer_id": "kanbi",
+  "content_hash": "sha256:a953acca479202e1c22664e75a25393aa9609c10c4fb8cfe74c34512d40d9c26",
+  "content_chars": 1108,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：対象はグッズのみのため対象外（前回の判断のまま）。"
+}

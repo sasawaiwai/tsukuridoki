@@ -1,0 +1,36 @@
+{
+  "source_url": "https://nanairodo.jp/eventsupport/",
+  "printer_id": "nanairodo",
+  "content_hash": "sha256:8c6099dfb868e179c8aa8cf93a6dcefb1da19f3a70342e3d7b889884e21bfa7a",
+  "content_chars": 1429,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "nanairodo-event-support",
+      "fair_name": "イベント支援特典",
+      "sources": [
+        "https://nanairodo.jp/eventsupport/"
+      ],
+      "summary": "協賛登録されたイベントで頒布する冊子を注文すると、冊子と同じ枚数のポストカードを無料で付けられる。",
+      "benefit_summary": "冊子と同じ枚数のポストカード無料",
+      "source_type": "official_campaign",
+      "timing_type": "recurring",
+      "submission_dates_text": "協賛登録イベントごと（PICREA・pictSQUAREのイベントは常時支援）",
+      "benefit_types": [
+        "novelty"
+      ],
+      "free_options": [
+        "ポストカード（冊子と同じ枚数）"
+      ],
+      "specific_sets_only": true,
+      "combinable": false,
+      "application_required": true,
+      "conditions_text": "協賛登録イベントに参加し、そこで頒布する新刊・既刊の再版が対象（イベントの一覧は公式で確認）。\nフルカラー・本文単色カラー・スタンダード・モノクロの各パックが対象。\nポストカードはアートポスト180kg、裏はモノクロの郵便枠。\n自己申告制で、注文時に特典を選び備考にイベント名を書く。\n無料ポストカード12枚サービスと併用不可。\n1イベント1作品につき1回。\n申込は開催日の3週間前まで（原則イベント前の注文が対象）。\nイベント側のサイトからなないろ堂への相互リンクが必要（確認できるまで特典の適用は保留）。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：内容に変更なし。変化は支援対象イベントの一覧の更新。"
+}

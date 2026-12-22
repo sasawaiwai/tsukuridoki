@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.sunrisep.co.jp/event/?terms=ALL",
+  "printer_id": "sunrise",
+  "content_hash": "sha256:25abfd9b0e80124e0358326dd1becaf90ff0fe2649d97eb817023ed8e53d2ad1",
+  "content_chars": 1103,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：フェア・企画の一覧。同レボ合わせの1,000円キャンペーンはグッズのみで対象外。"
+}

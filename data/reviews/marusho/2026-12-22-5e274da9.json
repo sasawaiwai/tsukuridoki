@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.marusho-ink.co.jp/info",
+  "printer_id": "marusho",
+  "content_hash": "sha256:5edebe94c262afa3cb121a08202056cdf42920b606bc26bda7d9477e710c0d29",
+  "content_chars": 2846,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：お知らせの一覧。新しいフェアの告知は見当たらない。"
+}

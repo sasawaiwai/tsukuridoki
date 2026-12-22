@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.tsuku-yomi.com/tsukuyomi/manual/trial_print/",
+  "printer_id": "tsukuyomi",
+  "content_hash": "sha256:873b74b43472d698e951d5ec8123eba6dced691e1eb577a6f33a7cea4cbcaaaa",
+  "content_chars": 4203,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:30:39+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "ended"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：無料お試し印刷は受付終了（前回の判断のまま）。"
+}
