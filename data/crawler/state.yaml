@@ -639,7 +639,7 @@
 - url: https://d-mate.net/option_kakou/asobigami_winter.html
   printer_id: dmate
   content_hash: sha256:8ca4e00e9c150d7e148d559dbdefa3a536c87c3dee11ce077ca8054c5d7a3137
-  reviewed_hash: null
+  reviewed_hash: sha256:8ca4e00e9c150d7e148d559dbdefa3a536c87c3dee11ce077ca8054c5d7a3137
   content_chars: 2021
   etag: W/"971b-66256e790cd00"
   last_modified: Fri, 11 Dec 2026 07:47:32 GMT
@@ -927,7 +927,7 @@
 - url: https://hope21.jp/pr/2026dec-cp/
   printer_id: hope21
   content_hash: sha256:c3ca4395446c7936badf064cdfe61f7a0906969940e9ed6872e2cfc3d20f373e
-  reviewed_hash: sha256:02f2ad9ce473594ee66e47bd2815f55b562186c550749e8a25c6eec1699b17c9
+  reviewed_hash: sha256:c3ca4395446c7936badf064cdfe61f7a0906969940e9ed6872e2cfc3d20f373e
   content_chars: 1116
   etag: W/"d93eeb3079e70b69345323ca7cbf9534"
   last_modified: Fri, 11 Dec 2026 04:29:58 GMT
@@ -1179,7 +1179,7 @@
 - url: https://www.kurieisha.co.jp/allfullcolor_fair/
   printer_id: kurieisha
   content_hash: sha256:b51e84d3e5ac561ed0c716048ca618c282ecdfba6db403b7a1d39c2810f1214f
-  reviewed_hash: sha256:a0fd3cdf48b2fffc029247494041a3b91ec1ae5cec0bd9228ebd0bc246bb8ebd
+  reviewed_hash: sha256:b51e84d3e5ac561ed0c716048ca618c282ecdfba6db403b7a1d39c2810f1214f
   content_chars: 1285
   etag: null
   last_modified: null
@@ -2043,7 +2043,7 @@
 - url: https://www.orangekoubou.com/special/limited_fair_20270221.php
   printer_id: orangekoubou
   content_hash: sha256:0b03516238e6a22f7916c31a02ba9987fd0d9f2b063ca9431894b1c1de7ddec0
-  reviewed_hash: null
+  reviewed_hash: sha256:0b03516238e6a22f7916c31a02ba9987fd0d9f2b063ca9431894b1c1de7ddec0
   content_chars: 23005
   etag: null
   last_modified: null
@@ -2055,7 +2055,7 @@
 - url: https://www.orangekoubou.com/special/limited_fair_20270307.php
   printer_id: orangekoubou
   content_hash: sha256:cbcb1d89ff93a5344b94f871a290ddcea0db9376d029d2fe46f9abbefeb85773
-  reviewed_hash: null
+  reviewed_hash: sha256:cbcb1d89ff93a5344b94f871a290ddcea0db9376d029d2fe46f9abbefeb85773
   content_chars: 23849
   etag: null
   last_modified: null
@@ -3531,7 +3531,7 @@
 - url: https://www.shimaya.net/fair/winter/asobigami/index.html
   printer_id: shimaya
   content_hash: sha256:b36fe72799a47d3ce8ae6cdd98ffd1abac202174a3f2d6d7c015dd93ccd1d66d
-  reviewed_hash: null
+  reviewed_hash: sha256:b36fe72799a47d3ce8ae6cdd98ffd1abac202174a3f2d6d7c015dd93ccd1d66d
   content_chars: 1821
   etag: '"5bfe-660fcf8603fb2"'
   last_modified: Tue, 24 Nov 2026 03:04:35 GMT
@@ -3543,7 +3543,7 @@
 - url: https://www.shimaya.net/fair/winter/haku/index.html
   printer_id: shimaya
   content_hash: sha256:b5ba9036b7149be872f3ce7efa4d2f7e41a574a787215c3b4f69a96c9630f9b6
-  reviewed_hash: null
+  reviewed_hash: sha256:b5ba9036b7149be872f3ce7efa4d2f7e41a574a787215c3b4f69a96c9630f9b6
   content_chars: 2023
   etag: '"5928-660746b45bec0"'
   last_modified: Tue, 17 Nov 2026 08:09:52 GMT
@@ -3555,7 +3555,7 @@
 - url: https://www.shimaya.net/fair/winter/iroduri/index.html
   printer_id: shimaya
   content_hash: sha256:53ca17991aa942d74c46d09696ff02eb0790e9fd0384593666df259f05a73786
-  reviewed_hash: null
+  reviewed_hash: sha256:53ca17991aa942d74c46d09696ff02eb0790e9fd0384593666df259f05a73786
   content_chars: 1810
   etag: '"4da5-660746b4b3860"'
   last_modified: Tue, 17 Nov 2026 08:09:52 GMT
@@ -3567,7 +3567,7 @@
 - url: https://www.shimaya.net/fair/winter/lace/index.html
   printer_id: shimaya
   content_hash: sha256:ecda0b2bcb99038c3423aa244f057ac68c6df07ca6dd1f0ddbfbd81fec52afbd
-  reviewed_hash: null
+  reviewed_hash: sha256:ecda0b2bcb99038c3423aa244f057ac68c6df07ca6dd1f0ddbfbd81fec52afbd
   content_chars: 2339
   etag: '"7753-660746b4e99cf"'
   last_modified: Tue, 17 Nov 2026 08:09:53 GMT

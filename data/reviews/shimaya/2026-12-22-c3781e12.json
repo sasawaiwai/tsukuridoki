@@ -1,0 +1,52 @@
+{
+  "source_url": "https://www.shimaya.net/fair/winter/lace/index.html",
+  "printer_id": "shimaya",
+  "content_hash": "sha256:ecda0b2bcb99038c3423aa244f057ac68c6df07ca6dd1f0ddbfbd81fec52afbd",
+  "content_chars": 2339,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T17:57:42+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "shimaya-winter-lace-endpaper-2026",
+      "series_id": "shimaya-winter-book-fair",
+      "fair_name": "Winter Book Fair：レース遊び紙",
+      "sources": [
+        "https://www.shimaya.net/fair/winter/lace/index.html"
+      ],
+      "source_type": "official_fair",
+      "start_date": null,
+      "start_date_text": "2026年11月",
+      "start_date_precision": "unknown",
+      "end_date": "2027-03-31",
+      "end_date_text": "2027年3月末受付分まで",
+      "end_date_precision": "month",
+      "specific_sets_only": true,
+      "application_required": true,
+      "tags": [
+        "limited_time",
+        "seasonal"
+      ],
+      "summary": "トレーシングペーパーに白いレース柄を印刷した遊び紙を、冬フェア限定で使える。柄は全5種類。",
+      "benefit_summary": "白いレース柄の遊び紙5種",
+      "sizes": [
+        "B5",
+        "A5",
+        "B6",
+        "shinsho",
+        "bunko"
+      ],
+      "binding": [
+        "perfect",
+        "saddle"
+      ],
+      "processes": [
+        "endpaper"
+      ],
+      "conditions_text": "スタンダードセット・オンデ表紙セット・文芸オンデセットなど対象セットのみ（各プレミアムも対象）。無線綴じ・中綴じに対応。遊び紙は前のみ・後のみ・前後から選べる。色の薄い紙で印刷がないと、レースの形は見えづらい。料金は全5柄共通で、部数と入れる位置により異なる（公式の料金表で確認）。締切は各セットの本文の締切まで。申し込みがないと利用不可、前入金制、特急入稿は不可。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-22 新規：公式の対象期間は「2026年11月〜」で開始日の記載がないため、開始日は原文だけ残す。"
+}
