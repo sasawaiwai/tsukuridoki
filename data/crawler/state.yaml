@@ -39,7 +39,7 @@
 - url: https://doujin-adp.sakura.ne.jp/shimekiri.html
   printer_id: adp
   content_hash: sha256:d9eb1c10500d6d9914a0438340f2e2730f05cc55487502db31ffc55398c3bb67
-  reviewed_hash: sha256:e865bbb9d7448d51162e3fe18c1e6ceba19ca89cbeb65fc4dc657406fe8282e0
+  reviewed_hash: sha256:d9eb1c10500d6d9914a0438340f2e2730f05cc55487502db31ffc55398c3bb67
   content_chars: 5201
   etag: '"2db09-662e0561acc73"'
   last_modified: Fri, 18 Dec 2026 03:45:17 GMT
@@ -1083,7 +1083,7 @@
 - url: https://www.kanazawa-p.co.jp/fea/index.html
   printer_id: kanazawa-insatsu
   content_hash: sha256:f67225872cbb66c4fb897123b3b612dfa031a5c322552289796e936307602be8
-  reviewed_hash: sha256:5730b72ac1103213862d393e1751af5e968df3af6795f52fc1231c51eb4d60cb
+  reviewed_hash: sha256:f67225872cbb66c4fb897123b3b612dfa031a5c322552289796e936307602be8
   content_chars: 11656
   etag: '"dc01-6631e9e72fdad"'
   last_modified: Mon, 21 Dec 2026 06:03:38 GMT
@@ -2175,7 +2175,7 @@
 - url: https://otaclub.jp/
   printer_id: otaclub
   content_hash: sha256:e34ef7967c942728e43c16db7f9347a679966f55c860f077d041b9fbd20f130a
-  reviewed_hash: sha256:ada701279c035bba6a94e6a7104d6da9c1abef6580401b2301c6170d2a21ac57
+  reviewed_hash: sha256:e34ef7967c942728e43c16db7f9347a679966f55c860f077d041b9fbd20f130a
   content_chars: 7536
   etag: null
   last_modified: null
@@ -2607,7 +2607,7 @@
 - url: https://www.print-on.jp/doujin/doujin_index.htm
   printer_id: printon
   content_hash: sha256:01d3c84020ee7a122cfd12ee9f4df9ba3e5dfc7be75359318d22fdbea04e2e86
-  reviewed_hash: sha256:650985e8569c6c9931cce9bd652af9c2b922b8d8cbe8575e3de6ecf851ee363b
+  reviewed_hash: sha256:01d3c84020ee7a122cfd12ee9f4df9ba3e5dfc7be75359318d22fdbea04e2e86
   content_chars: 13409
   etag: W/"264d0-66319ba86e9c0"
   last_modified: Mon, 21 Dec 2026 00:13:35 GMT
@@ -3027,7 +3027,7 @@
 - url: https://shimaya.net/fair/decospin/
   printer_id: shimaya
   content_hash: sha256:a091857c5c2a6379b3e613f657e2c94db87ddbd0259f1c3b6b4e6e076da31df5
-  reviewed_hash: sha256:3a62f747a5adffe48bd1d52394b2f39d7a59356232a1ec0b8f2fead03a35fa91
+  reviewed_hash: sha256:a091857c5c2a6379b3e613f657e2c94db87ddbd0259f1c3b6b4e6e076da31df5
   content_chars: 5699
   etag: '"a383-66101d0bf80be"'
   last_modified: Tue, 24 Nov 2026 08:51:25 GMT
@@ -3579,7 +3579,7 @@
 - url: https://www.shimaya.net/fair/winter/tokusyushi/index.html
   printer_id: shimaya
   content_hash: sha256:6cf6a8a4d56b125591bb5cc724b72c67210f504918c9ae3bfa76c9d886b38806
-  reviewed_hash: null
+  reviewed_hash: sha256:6cf6a8a4d56b125591bb5cc724b72c67210f504918c9ae3bfa76c9d886b38806
   content_chars: 30
   etag: '"be76-660746b5875fd"'
   last_modified: Tue, 17 Nov 2026 08:09:53 GMT
@@ -3699,7 +3699,7 @@
 - url: https://www.teis-p.com/html/xreview.html
   printer_id: teis
   content_hash: sha256:a73e3bba0da455c49d99d38d9762013a5f8a039459ed67ba0446eeba55d5d5fd
-  reviewed_hash: sha256:407ca77c7278c65010a01735267f8b7247e19953eb95285ece47480a7985c909
+  reviewed_hash: sha256:a73e3bba0da455c49d99d38d9762013a5f8a039459ed67ba0446eeba55d5d5fd
   content_chars: 36
   etag: null
   last_modified: null

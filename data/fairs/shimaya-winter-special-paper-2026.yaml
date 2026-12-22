@@ -1,0 +1,51 @@
+fair_id: shimaya-winter-special-paper-2026
+slug: shimaya-winter-special-paper-2026
+fair_name: Winter Book Fair：特殊紙表紙
+printer_id: shimaya
+category: dojinshi
+series_id: shimaya-winter-book-fair
+sources:
+  - https://www.shimaya.net/fair/winter/tokusyushi/index.html
+source_type: official_fair
+start_date: null
+start_date_text: 2026年11月
+start_date_precision: unknown
+end_date: 2027-03-31
+end_date_text: 2027年3月末受付分まで
+end_date_precision: month
+specific_sets_only: true
+application_required: true
+tags:
+  - limited_time
+  - seasonal
+summary: 光沢のある白い紙や、赤・紺・黒のマットな紙など、冬フェア限定の特殊紙6種（キュリアスメタル・五感紙・シェルルック・プライク）を表紙に使える。
+benefit_summary: 冬限定の特殊紙6種を表紙に使える
+sizes:
+  - B5
+  - A5
+  - B6
+  - shinsho
+  - bunko
+binding:
+  - perfect
+  - saddle
+printing_methods:
+  - ondemand
+processes:
+  - special_paper
+conditions_text: |-
+  オンデ表紙セット・オンデマンドセット 極匠・文芸オンデセットなど対象セットのみ（漫画・イラスト集向けは各プレミアムも対象。文芸カラーカバーセット・文芸オンデカラーカバーセット・ラノベセットは表紙のみ）。
+  キュリアスメタル ホワイトは在庫なしの表示あり（2026年12月22日時点）。
+  白い紙3種はオンデマンドフルカラー・スミ・単色など、プライク3種は白おさえ＋フルカラー・スミ・特色で印刷できる。
+  濃い色の紙は、白おさえがないと印刷の色が沈んで見える。
+  料金はセット料金に加算で、用紙・印刷方法・部数により異なる（公式の料金表で確認）。
+  締切は各セットの表紙の締切の2日前まで。
+  しまやオンラインの表紙オプションで選ぶ（事前にマイページの登録が必要）。
+  申し込みがないと利用不可、前入金制、特急入稿は不可。
+published_at: 2026-12-22
+discovered_at: 2026-12-22
+verified_at: 2026-12-22
+verification_status: verified
+history:
+  - date: 2026-12-22
+    type: published

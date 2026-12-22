@@ -1,0 +1,15 @@
+{
+  "source_url": "https://otaclub.jp/",
+  "printer_id": "otaclub",
+  "content_hash": "sha256:e34ef7967c942728e43c16db7f9347a679966f55c860f077d041b9fbd20f130a",
+  "content_chars": 7536,
+  "extractor": "manual",
+  "extracted_at": "2026-12-22T18:41:54+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-22 再確認：トップページ。新しいフェアの告知は見当たらない。"
+}
