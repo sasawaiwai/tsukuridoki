@@ -48,7 +48,7 @@ const { tabs, groups, total, tickets = [], ticketHeading = '' } = Astro.props;
     }
   </ul>
 
-  <!-- 読み上げるのは件数の行だけ（一覧全体を読み上げ対象にしない） -->
+  {/* 読み上げるのは件数の行だけ（一覧全体を読み上げ対象にしない） */}
   <p class="view-tabs__status" aria-live="polite" aria-atomic="true" data-tab-status>
     <strong data-tab-title>{tabs[0].title}</strong> <span data-tab-total>{total}</span>件
   </p>
@@ -58,7 +58,7 @@ const { tabs, groups, total, tickets = [], ticketHeading = '' } = Astro.props;
     <FairList groups={groups} />
   </div>
 
-  <!-- 長い一覧の途中から、タブとカテゴリへの移動に戻る（JavaScript なしで動くページ内リンク） -->
+  {/* 長い一覧の途中から、タブとカテゴリへの移動に戻る（JavaScript なしで動くページ内リンク） */}
   <p class="view-tabs__back">
     <a href={`#${FAIRS_SECTION_ID}`}><span aria-hidden="true">↑</span><span class="view-tabs__back-text">タブ・カテゴリへ</span></a>
   </p>
