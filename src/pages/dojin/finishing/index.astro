@@ -1,0 +1,785 @@
+---
+// 加工から印刷所を探す（装丁逆引き）。フェアの有無にかかわらず、加工に個別に対応している印刷所を探すページ。
+// 印刷所×加工の対応データ（data/finishing/search.json）をページに埋め込み、ブラウザの中だけで検索する
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Button from '../../../components/Button.astro';
+import CategoryIcon from '../../../components/CategoryIcon.astro';
+import finishingJson from '../../../../data/finishing/search.json';
+import { formatJpDateFull } from '../../../lib/fair-display.ts';
+import { termTree, type FinishingData } from '../../../lib/finishing.ts';
+import { loadSiteData } from '../../../lib/data.ts';
+import { byPublishedDesc } from '../../../lib/lists.ts';
+import { PRINTERS_HREF } from '../../../lib/nav.ts';
+import { getStatus, todayJST } from '../../../lib/period.ts';
+import { isExpired } from '../../../lib/search.ts';
+
+const finishing = finishingJson as FinishingData;
+const today = todayJST();
+const data = loadSiteData();
+const listed = data.printers.filter((p) => p.crawl_policy !== 'forbidden');
+const printerById = new Map(listed.map((p) => [p.printer_id, p]));
+const surveyed = finishing.printers.filter((p) => printerById.has(p.id));
+const tree = termTree(finishing);
+
+/** 分類の図柄。既存の16種から近いものを使う（合うものがない分類は「その他」） */
+const GROUP_ICONS: Record<string, string> = {
+  foil_cover: 'foil',
+  surface: 'pp',
+  edge: 'book-edge',
+  cutting: 'die-cut-other',
+  body: 'color-printing',
+  print_color: 'color-printing',
+  cover_print: 'color-printing',
+  cover_inner: 'color-printing',
+  paper: 'special-paper',
+  flyleaf: 'endpaper',
+};
+const iconOf = (group: string) => GROUP_ICONS[group] ?? 'other';
+
+// ブラウザに渡すデータ。関連フェアは、開催中・開催前で加工が登録されているものだけ
+const payload = {
+  finishing: { ...finishing, printers: surveyed },
+  printers: surveyed
+    .map(({ id, url }) => {
+      const open = data.fairs.filter((f) => f.printer_id === id && !isExpired(f, today)).sort(byPublishedDesc);
+      return {
+        id,
+        url,
+        name: printerById.get(id)!.name,
+        openCount: open.length,
+        fairs: open
+          .filter((f) => (f.processes ?? []).length > 0)
+          .map((f) => ({ name: f.fair_name, slug: f.slug, processes: f.processes, upcoming: getStatus(f, today) === 'upcoming' })),
+      };
+    })
+    .sort((a, b) => a.name.localeCompare(b.name, 'ja')),
+};
+const payloadJson = JSON.stringify(payload).replaceAll('<', '\\u003c');
+---
+
+<BaseLayout dated title="加工から印刷所を探す" description="箔押し・PP加工・小口染め・遊び紙など、本に使いたい加工から、個別に対応している同人誌印刷所を探せます。">
+  <div class="container finish">
+    <header class="finish__header">
+      <h1>加工から印刷所を探す</h1>
+      <p class="finish__lead">使いたい加工を選ぶと、その加工に対応している印刷所が分かります。フェアをしていない時期でも探せます。</p>
+    </header>
+
+    <div class="finish__layout">
+      <form class="finish__picker" aria-label="加工を選ぶ" data-finish-form>
+        <label class="finish__find">
+          <span>加工名で探す</span>
+          <input type="search" placeholder="例：箔、マット、遊び紙" autocomplete="off" data-finish-find />
+        </label>
+        <p class="finish__find-empty" role="status" data-finish-find-empty hidden>当てはまる加工名はありません。</p>
+
+        {
+          tree.map(({ group, nodes }) => (
+            <details class="finish-group" data-finish-group data-cat={iconOf(group.id)}>
+              <summary>
+                <CategoryIcon category={iconOf(group.id)} size={28} class="finish-group__icon" />
+                <span class="finish-group__name">{group.name}</span>
+                <span class="finish-group__count" data-finish-group-count hidden />
+              </summary>
+              <ul>
+                {nodes.map(({ term, level }) => (
+                  <li data-level={level} data-finish-term={term.name}>
+                    <label>
+                      <input type="checkbox" name="finish" value={term.id} />
+                      {term.name}
+                    </label>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          ))
+        }
+
+        <div class="finish__jump" data-finish-jump hidden>
+          <p><span data-finish-jump-selected></span>選択中／<strong data-finish-jump-count></strong></p>
+          <Button href="#finish-count">結果を見る</Button>
+        </div>
+      </form>
+
+      <section class="finish__results" id="finish-results" aria-labelledby="finish-results-title" tabindex="-1">
+        <h2 id="finish-results-title">対応している印刷所</h2>
+
+        <noscript><p class="finish__empty">このページの検索にはJavaScriptが必要です。印刷所は<a href={PRINTERS_HREF}>掲載印刷所一覧</a>から見られます。</p></noscript>
+
+        <div class="finish__conditions" data-finish-conditions hidden>
+          <h3>選んだ加工</h3>
+          <ul class="finish-selected" data-finish-selected></ul>
+          <fieldset class="finish__mode">
+            <legend>探し方</legend>
+            <label><input type="radio" name="mode" value="and" checked />選んだ加工すべてに対応</label>
+            <label><input type="radio" name="mode" value="or" />どれか1つでも対応</label>
+          </fieldset>
+          <label class="finish__confirmed"><input type="checkbox" name="confirmed" value="1" />「個別対応あり」だけに絞る（条件あり・要相談を除く）</label>
+          <Button variant="ghost" data-finish-reset>条件をクリア</Button>
+        </div>
+
+        <p class="finish__dropped" role="status" data-finish-dropped hidden>URLにあった条件のうち、今のデータにないものは外しました。</p>
+        <p id="finish-count" class="finish__count" role="status" data-finish-count>加工を選ぶと、対応している印刷所がここに出ます。</p>
+        <div class="finish__notice">
+          <p>{finishing.notice}</p>
+          <p>
+            掲載{listed.length}社のうち、公開情報を確認できた{surveyed.length}社から探します（{formatJpDateFull(finishing.as_of)}時点）。
+            残りの{listed.length - surveyed.length}社はまだ確認できていないだけで、対応していないという意味ではありません。
+            <a href={PRINTERS_HREF}>掲載印刷所一覧</a>
+          </p>
+        </div>
+        <p class="finish__empty" data-finish-empty hidden></p>
+        <ul class="finish-list" data-finish-list></ul>
+      </section>
+    </div>
+  </div>
+  <script type="application/json" id="finishing-data" is:inline set:html={payloadJson} />
+</BaseLayout>
+
+<script>
+  import {
+    OFFER_STATUS_LABELS,
+    buildIndex,
+    normalizeName,
+    parseFinishingQuery,
+    partOptions,
+    relatedProcesses,
+    searchPrinters,
+    toFinishingQueryString,
+    type FinishingData,
+    type FinishingQuery,
+    type Hit,
+    type OfferStatus,
+    type PrinterResult,
+    type Selection,
+  } from '../../../lib/finishing.ts';
+
+  interface PrinterView {
+    id: string;
+    url: string;
+    name: string;
+    openCount: number;
+    fairs: { name: string; slug: string; processes: string[]; upcoming: boolean }[];
+  }
+
+  const payload = JSON.parse(document.getElementById('finishing-data')!.textContent!) as { finishing: FinishingData; printers: PrinterView[] };
+  const index = buildIndex(payload.finishing);
+  const printers = new Map(payload.printers.map((p) => [p.id, p]));
+  const order = payload.printers.map((p) => p.id);
+  const partNames = new Map(payload.finishing.parts.map((p) => [p.id, p.name]));
+  const termName = (id: string) => index.terms.get(id)!.name;
+
+  const $ = <T extends HTMLElement>(name: string) => document.querySelector<T>(`[data-finish-${name}]`)!;
+  const form = $<HTMLFormElement>('form');
+  const find = $<HTMLInputElement>('find');
+  const conditions = $('conditions');
+  const boxes = [...form.querySelectorAll<HTMLInputElement>('input[name="finish"]')];
+  const groups = [...form.querySelectorAll<HTMLDetailsElement>('[data-finish-group]')];
+  const confirmedBox = conditions.querySelector<HTMLInputElement>('input[name="confirmed"]')!;
+  const modes = [...conditions.querySelectorAll<HTMLInputElement>('input[name="mode"]')];
+
+  /** 要素を作る。文字は必ずテキストとして入れる */
+  function el<K extends keyof HTMLElementTagNameMap>(tag: K, className = '', ...children: (Node | string)[]): HTMLElementTagNameMap[K] {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    node.append(...children);
+    return node;
+  }
+
+  let query: FinishingQuery = { selections: [], mode: 'and', confirmedOnly: false };
+
+  // ---- 結果 ----
+
+  const statusChip = (status: OfferStatus) => el('span', `finish-status finish-status--${status}`, OFFER_STATUS_LABELS[status]);
+
+  /** 部位の表示。部位ごとに状態が違うときは、その状態も書く */
+  function partsText(hit: Hit): string {
+    const parts = payload.finishing.parts.filter((p) => hit.parts[p.id]);
+    if (parts.length === 0) return '部位：不明';
+    return `部位：${parts.map((p) => p.name + (hit.parts[p.id] !== hit.status ? `（${OFFER_STATUS_LABELS[hit.parts[p.id]]}）` : '')).join('、')}`;
+  }
+
+  function resultCard(result: PrinterResult): HTMLLIElement {
+    const printer = printers.get(result.printer)!;
+    const body = el('div', 'finish-card__body');
+
+    for (const { selection, hits } of result.matches) {
+      const name = termName(selection.term);
+      const block = el('div', 'finish-match');
+      const title = el('h4', '', name);
+      if (selection.part) title.append(`（${partNames.get(selection.part)}）`);
+      block.append(title);
+      if (!hits.some((h) => h.term === selection.term)) block.append(el('p', 'finish-match__note', `「${name}」のうち、次の加工で対応`));
+      const list = el('ul');
+      for (const hit of hits) {
+        const row = el('li');
+        if (hits.length > 1 || hit.term !== selection.term) row.append(el('span', 'finish-match__term', termName(hit.term)));
+        row.append(statusChip(hit.status), el('span', 'finish-match__parts', partsText(hit)));
+        list.append(row);
+      }
+      block.append(list);
+      body.append(block);
+    }
+
+    if (result.missing.length > 0) {
+      const names = result.missing.map((s) => termName(s.term) + (s.part ? `（${partNames.get(s.part)}）` : '')).join('、');
+      const label = query.confirmedOnly ? '「個別対応あり」の情報が見つかっていない加工' : '対応情報が見つかっていない加工';
+      body.append(el('p', 'finish-card__missing', `${label}：${names}`));
+    }
+
+    const processes = relatedProcesses(index, result.matches.map((m) => m.selection));
+    const fairs = printer.fairs.filter((f) => f.processes.some((p) => processes.has(p)));
+    if (fairs.length > 0) {
+      const list = el('ul');
+      for (const fair of fairs.slice(0, 3)) {
+        const link = el('a', '', fair.name);
+        link.href = `/dojin/fairs/${fair.slug}/`;
+        list.append(el('li', '', link, fair.upcoming ? '（開催前）' : ''));
+      }
+      body.append(el('div', 'finish-card__fairs', el('h4', '', '関連するフェア'), list));
+    }
+
+    const official = el('a', '', '公式サイト', el('span', 'visually-hidden', `（${printer.name}・新しいタブで開く）`));
+    official.href = printer.url;
+    official.target = '_blank';
+    official.rel = 'noopener';
+    const page = el('a', '', `この印刷所のフェア（${printer.openCount}件）`);
+    page.href = `/dojin/printer/${printer.id}/`;
+    body.append(el('p', 'finish-card__links', official, page));
+
+    return el('li', 'finish-card', el('h3', '', printer.name), body);
+  }
+
+  // ---- 選んだ加工 ----
+
+  function selectedRow(selection: Selection): HTMLLIElement {
+    const { term, part } = selection;
+    const name = termName(term);
+    const row = el('li', '', el('span', 'finish-selected__name', name));
+    const options = partOptions(index, term);
+    if (options.length > 1) {
+      const select = el('select');
+      select.setAttribute('aria-label', `${name}の部位`);
+      select.append(new Option('部位の指定なし', ''), ...options.map((p) => new Option(p.name, p.id)));
+      select.value = part ?? '';
+      select.addEventListener('change', () => {
+        update({ selections: query.selections.map((s) => (s.term === term ? (select.value ? { term, part: select.value } : { term }) : s)) }, false);
+      });
+      row.append(select);
+    }
+    const remove = el('button', '', '外す');
+    remove.type = 'button';
+    remove.setAttribute('aria-label', `${name}を外す`);
+    remove.addEventListener('click', () => {
+      update({ selections: query.selections.filter((s) => s.term !== term) });
+      // 押したボタンが消えるので、次の「外す」か結果の見出しへフォーカスを移す
+      ($('selected').querySelector<HTMLElement>('button') ?? document.getElementById('finish-results')!).focus();
+    });
+    row.append(remove);
+    const includes = index.terms.get(term)!.includes;
+    if (includes) {
+      row.append(el('details', '', el('summary', '', `次の${includes.length}種類も含めて探します`), el('p', '', includes.map(termName).join('、'))));
+    }
+    return row;
+  }
+
+  // ---- 表示の更新 ----
+
+  function renderResults() {
+    const results = searchPrinters(index, query, order);
+    const selected = query.selections.length;
+    $('count').textContent = selected === 0 ? '加工を選ぶと、対応している印刷所がここに出ます。' : `${results.length}社が見つかりました`;
+    $('list').replaceChildren(...results.map(resultCard));
+
+    const empty = $('empty');
+    empty.hidden = selected === 0 || results.length > 0;
+    const hints = [
+      query.mode === 'and' && selected > 1 && '「どれか1つでも対応」に変える',
+      query.selections.some((s) => s.part) && '部位の指定を外す',
+      query.confirmedOnly && '「個別対応あり」だけの絞り込みを外す',
+      selected > 1 && '加工を減らす',
+    ].filter(Boolean);
+    empty.textContent =
+      '確認できた範囲では、条件に合う印刷所が見つかりませんでした。作れないという意味ではありません。' + (hints.length > 0 ? `次も試せます：${hints.join('／')}` : '');
+
+    $('jump').hidden = selected === 0;
+    $('jump-selected').textContent = `${selected}つ`;
+    $('jump-count').textContent = `${results.length}社`;
+  }
+
+  function renderConditions() {
+    conditions.hidden = query.selections.length === 0;
+    $('selected').replaceChildren(...query.selections.map(selectedRow));
+    const chosen = new Set(query.selections.map((s) => s.term));
+    for (const box of boxes) box.checked = chosen.has(box.value);
+    for (const group of groups) {
+      const count = group.querySelectorAll('input:checked').length;
+      const badge = group.querySelector<HTMLElement>('[data-finish-group-count]')!;
+      badge.hidden = count === 0;
+      badge.textContent = `${count}つ選択中`;
+    }
+    for (const radio of modes) radio.checked = radio.value === query.mode;
+    confirmedBox.checked = query.confirmedOnly;
+  }
+
+  /** 条件が変わったら、結果とURLを更新する（URLを共有すると同じ結果になる） */
+  function update(change: Partial<FinishingQuery>, conditionsToo = true) {
+    query = { ...query, ...change };
+    const qs = toFinishingQueryString(query);
+    history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+    $('dropped').hidden = true;
+    if (conditionsToo) renderConditions();
+    renderResults();
+  }
+
+  const initial = parseFinishingQuery(new URLSearchParams(location.search), index);
+  query = initial.query;
+  $('dropped').hidden = !initial.dropped;
+  renderConditions();
+  renderResults();
+  for (const group of groups) group.open = group.querySelector('input:checked') !== null;
+
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('change', (e) => {
+    const box = e.target as HTMLInputElement;
+    if (box.name !== 'finish') return;
+    const rest = query.selections.filter((s) => s.term !== box.value);
+    update({ selections: box.checked ? [...rest, { term: box.value }] : rest });
+  });
+  for (const radio of modes) radio.addEventListener('change', () => update({ mode: radio.value === 'or' ? 'or' : 'and' }));
+  confirmedBox.addEventListener('change', () => update({ confirmedOnly: confirmedBox.checked }));
+  conditions.querySelector('[data-finish-reset]')!.addEventListener('click', () => {
+    update({ selections: [], mode: 'and', confirmedOnly: false });
+    document.getElementById('finish-results')!.focus();
+  });
+
+  // 加工名で探す：当てはまる加工だけを残し、その分類を開く。空にしたら、選んだ加工のある分類だけ開いた状態に戻す
+  find.addEventListener('input', () => {
+    const word = normalizeName(find.value);
+    form.toggleAttribute('data-finding', word !== '');
+    let found = 0;
+    for (const group of groups) {
+      let shown = 0;
+      for (const item of group.querySelectorAll<HTMLElement>('[data-finish-term]')) {
+        item.hidden = !normalizeName(item.dataset.finishTerm!).includes(word);
+        if (!item.hidden) shown++;
+      }
+      group.hidden = shown === 0;
+      group.open = word ? shown > 0 : group.querySelector('input:checked') !== null;
+      found += shown;
+    }
+    $('find-empty').hidden = found > 0;
+  });
+</script>
+
+<style is:global>
+  .finish {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+    padding-top: var(--space-5);
+  }
+
+  .finish [hidden] {
+    display: none !important;
+  }
+
+  .finish__header {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .finish__lead {
+    color: var(--color-text-muted);
+    font-size: var(--fs-sm);
+  }
+
+  .finish__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+
+  .finish input[type='checkbox'],
+  .finish input[type='radio'] {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: var(--navy);
+  }
+
+  /* 加工を選ぶ */
+  .finish__picker {
+    display: grid;
+    align-content: start;
+    gap: var(--space-2);
+  }
+
+  .finish__find {
+    display: grid;
+    gap: var(--space-1);
+    margin-bottom: var(--space-2);
+    font-size: var(--fs-sm);
+    font-weight: 700;
+  }
+
+  .finish__find input {
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+    font-size: 1rem; /* iPhoneで入力時に画面が拡大しないように16px */
+    font-weight: normal;
+  }
+
+  .finish__find-empty {
+    color: var(--color-text-muted);
+    font-size: var(--fs-sm);
+  }
+
+  .finish-group {
+    border: var(--line);
+    border-left: 7px solid var(--cat-color);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+  }
+
+  .finish-group summary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 44px;
+    padding: 6px var(--space-3);
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .finish-group summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .finish-group summary::after {
+    content: '＋';
+    margin-left: auto;
+  }
+
+  .finish-group[open] summary::after {
+    content: '－';
+  }
+
+  .finish-group__icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .finish-group__count {
+    padding: 0 8px;
+    border: 1px solid var(--navy);
+    border-radius: 3px;
+    background: var(--yellow);
+    font-size: var(--fs-xs);
+    white-space: nowrap;
+  }
+
+  .finish-group ul {
+    margin: 0;
+    padding: 0 var(--space-3) var(--space-2);
+    border-top: 1px dashed #a7b8c5;
+    list-style: none;
+  }
+
+  .finish-group li[data-level='1'] {
+    padding-left: 20px;
+  }
+
+  .finish-group li[data-level='2'] {
+    padding-left: 40px;
+  }
+
+  /* 加工名で絞っている間は、親が隠れることがあるので字下げしない */
+  .finish__picker[data-finding] li[data-level] {
+    padding-left: 0;
+  }
+
+  .finish-group li label {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 40px;
+    font-size: var(--fs-sm);
+    line-height: 1.5;
+    cursor: pointer;
+  }
+
+  /* スマホ：選んでいる間だけ、画面の下に件数と「結果を見る」を出す（加工の欄を過ぎると消える） */
+  .finish__jump {
+    position: sticky;
+    bottom: 8px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding: var(--space-2) var(--space-3);
+    border: var(--line);
+    border-radius: var(--radius);
+    background: var(--warm);
+    box-shadow: var(--shadow-hard);
+    font-size: var(--fs-sm);
+  }
+
+  /* 結果 */
+  .finish__results {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: var(--space-4);
+    scroll-margin-top: var(--space-3);
+  }
+
+  .finish__results:focus {
+    outline: none;
+  }
+
+  .finish__notice {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-4);
+    border: 1.5px dashed var(--navy);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    font-size: var(--fs-sm);
+    line-height: 1.7;
+  }
+
+  .finish__conditions {
+    display: grid;
+    justify-items: start;
+    gap: var(--space-3);
+    padding: var(--space-4);
+    border: var(--line);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    font-size: var(--fs-sm);
+  }
+
+  .finish__conditions h3 {
+    font-size: var(--fs-base);
+  }
+
+  .finish-selected {
+    display: grid;
+    gap: var(--space-2);
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .finish-selected li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1) var(--space-3);
+    padding-bottom: var(--space-2);
+    border-bottom: 1px dashed #a7b8c5;
+  }
+
+  .finish-selected__name {
+    margin-right: auto;
+    font-weight: 700;
+  }
+
+  .finish-selected select,
+  .finish-selected button {
+    min-height: 40px;
+    padding: 4px 10px;
+    border: var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+  }
+
+  .finish-selected select {
+    max-width: 100%;
+    font-size: 1rem;
+  }
+
+  .finish-selected button {
+    cursor: pointer;
+  }
+
+  .finish-selected button:hover {
+    background: var(--warm);
+  }
+
+  .finish-selected details {
+    flex-basis: 100%;
+    color: var(--color-text-muted);
+    font-size: var(--fs-xs);
+  }
+
+  .finish-selected summary {
+    padding: 4px 0;
+    cursor: pointer;
+  }
+
+  .finish__mode {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--space-4);
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .finish__mode legend {
+    padding: 0;
+    font-weight: 700;
+  }
+
+  .finish__mode label,
+  .finish__confirmed {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 36px;
+    line-height: 1.5;
+    cursor: pointer;
+  }
+
+  .finish__count {
+    font-weight: 700;
+    scroll-margin-top: var(--space-3);
+  }
+
+  .finish__dropped {
+    padding: var(--space-2) var(--space-3);
+    border: var(--line);
+    border-radius: var(--radius);
+    background: var(--warm);
+    font-size: var(--fs-sm);
+  }
+
+  .finish__empty {
+    padding: var(--space-5);
+    border: 1.5px dashed var(--navy);
+    border-radius: var(--radius);
+    color: var(--color-text-muted);
+  }
+
+  .finish-list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .finish-list:empty {
+    display: none;
+  }
+
+  /* 印刷所一覧と同じ、暖色の見出しのカード */
+  .finish-card {
+    overflow: hidden;
+    border: var(--line);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-hard);
+  }
+
+  .finish-card h3 {
+    padding: var(--space-3) var(--space-4);
+    border-bottom: var(--line);
+    background: var(--warm);
+  }
+
+  .finish-card h4 {
+    font-size: var(--fs-sm);
+  }
+
+  .finish-card ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .finish-card__body {
+    display: grid;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4) var(--space-4);
+    font-size: var(--fs-sm);
+  }
+
+  .finish-match {
+    padding-bottom: var(--space-3);
+    border-bottom: 1px dashed #a7b8c5;
+  }
+
+  .finish-match__note,
+  .finish-match__parts,
+  .finish-card__missing {
+    color: var(--color-text-muted);
+    font-size: var(--fs-xs);
+  }
+
+  .finish-match li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px var(--space-2);
+    padding-top: var(--space-1);
+  }
+
+  /* 状態は文字で伝え、枠線の種類でも見分けられるようにする */
+  .finish-status {
+    padding: 0 8px;
+    border: 1px solid var(--navy);
+    border-radius: 3px;
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .finish-status--confirmed {
+    background: var(--blue);
+  }
+
+  .finish-status--conditional {
+    border-style: dashed;
+    background: var(--color-surface);
+  }
+
+  .finish-card__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+  }
+
+  @media (min-width: 1024px) {
+    .finish__layout {
+      grid-template-columns: 300px minmax(0, 1fr);
+      align-items: start;
+    }
+
+    .finish__picker {
+      position: sticky;
+      top: var(--space-4);
+      max-height: calc(100vh - var(--space-6));
+      padding: 3px;
+      overflow-y: auto;
+    }
+
+    .finish__jump {
+      display: none;
+    }
+  }
+</style>

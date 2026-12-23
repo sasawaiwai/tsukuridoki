@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "finishing.schema.json",
+  "title": "加工から印刷所を探す（装丁逆引き）の検索データ。公開してよい項目だけを許可する",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["as_of", "version", "notice", "groups", "parts", "terms", "printers", "offers"],
+  "definitions": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+([_-][a-z0-9]+)*$" },
+    "status": { "enum": ["confirmed", "conditional"] },
+    "named": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name"],
+        "properties": { "id": { "$ref": "#/definitions/id" }, "name": { "type": "string", "minLength": 1 } }
+      }
+    }
+  },
+  "properties": {
+    "as_of": { "type": "string", "format": "date" },
+    "version": { "type": "string", "minLength": 1 },
+    "notice": { "type": "string", "minLength": 1 },
+    "groups": { "$ref": "#/definitions/named" },
+    "parts": { "$ref": "#/definitions/named" },
+    "terms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "group"],
+        "properties": {
+          "id": { "$ref": "#/definitions/id" },
+          "name": { "type": "string", "minLength": 1 },
+          "group": { "$ref": "#/definitions/id" },
+          "broader": { "$ref": "#/definitions/id" },
+          "includes": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/definitions/id" } },
+          "process": { "$ref": "#/definitions/id" }
+        }
+      }
+    },
+    "printers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "url"],
+        "properties": { "id": { "$ref": "#/definitions/id" }, "url": { "type": "string", "pattern": "^https?://" } }
+      }
+    },
+    "offers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["printer", "term", "status", "parts"],
+        "properties": {
+          "printer": { "$ref": "#/definitions/id" },
+          "term": { "$ref": "#/definitions/id" },
+          "status": { "$ref": "#/definitions/status" },
+          "parts": { "type": "object", "additionalProperties": { "$ref": "#/definitions/status" } }
+        }
+      }
+    }
+  }
+}
