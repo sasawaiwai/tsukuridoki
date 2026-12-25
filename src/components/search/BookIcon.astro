@@ -1,0 +1,13 @@
+---
+// 目的カードの図柄（飾り。読み上げには出さない）
+interface Props { name: 'thick' | 'one' | 'size' | 'binding' | 'finish' }
+const { name } = Astro.props;
+---
+
+<svg class="ps-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" fill="none" stroke="#294866" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  {name === 'thick' && (<><path d="M8 12h26v26H8z" fill="#f5c744" /><path d="M34 12l6-4v26l-6 4z" fill="#fff" /><path d="M8 12l6-4h26" fill="#fff" /><path d="M36 13v23M38 11.500v23" stroke-width="1" /><path d="M13 19h16M13 24h10" /></>)}
+  {name === 'one' && (<><path d="M13 8h20a2 2 0 0 1 2 2v28a2 2 0 0 1-2 2H13z" fill="#b9dce5" /><path d="M13 8v32" /><path d="M21 19l4-3v15M20 31h9" stroke-width="2.500" /></>)}
+  {name === 'size' && (<><path d="M7 7h28v34H7z" fill="#fff" /><path d="M7 17h20v24H7z" fill="#b9dce5" /><path d="M7 27h12v14H7z" fill="#f5c744" /><path d="M41 7v34M38.500 9.500L41 7l2.500 2.500M38.500 38.500L41 41l2.500-2.500" /></>)}
+  {name === 'binding' && (<><path d="M24 13C19 9 12 9 6 10v28c6-1 13-1 18 3 5-4 12-4 18-3V10c-6-1-13-1-18 3z" fill="#fff" /><path d="M24 13v28" /><path d="M21 19h6M21 26h6M21 33h6" stroke="#c2401e" /></>)}
+  {name === 'finish' && (<><path d="M10 8h28v32H10z" fill="#e5b3ca" /><path d="M24 14l2.500 6.500L33 23l-6.500 2.500L24 32l-2.500-6.500L15 23l6.500-2.500z" fill="#f5c744" /></>)}
+</svg>

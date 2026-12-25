@@ -1,0 +1,13 @@
+---
+// 見本データのときだけ出す断り書き（公開用のデータでは何も出ない）
+import { publicData } from '../../lib/purposes.ts';
+---
+
+{
+  publicData.sample && (
+    <p class="ps-sample">
+      <strong>実際に動く試作品（公開前の仮）</strong>
+      印刷所名・商品・数字はすべて架空です。本物の印刷所の調査と検収のあとで、文言や項目が変わることがあります。
+    </p>
+  )
+}
