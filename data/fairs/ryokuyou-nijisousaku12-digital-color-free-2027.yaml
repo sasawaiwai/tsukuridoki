@@ -1,0 +1,45 @@
+fair_id: ryokuyou-nijisousaku12-digital-color-free-2027
+slug: ryokuyou-nijisousaku12-digital-color-free-2027
+fair_name: 「#にじそうさく12」入稿応援フェア：プレシャスカラーorスターリーカラー無料
+printer_id: ryokuyou
+category: dojinshi
+summary: 4/25開催「#にじそうさく12」に納品するデジタル印刷の新刊で、プレシャスカラーかスターリーカラー（シルバー系10色）のどちらかが無料になる。
+benefit_summary: プレシャスカラーかスターリーカラーが無料
+sources:
+  - https://www.ryokuyou.co.jp/doujin/campaign/bu_nijisousaku.html
+source_type: official_fair
+end_date: 2027-04-25
+end_date_text: 2027.4.25納品限定
+end_date_precision: day
+deadline_type: event
+event_name: "#にじそうさく12"
+event_date: 2027-04-25
+event_delivery_only: true
+application_required: true
+benefit_types:
+  - free_option
+free_options:
+  - プレシャスカラー
+  - スターリーカラー
+sizes:
+  - B5
+  - A5
+  - B6
+  - bunko
+  - shinsho
+specific_sets_only: true
+conditions_text: |-
+  どちらか1つ（併用不可）。
+  B5以下・ハイマッキンレーポスト（クリアPPまたはマットPP）表紙限定。
+  〆切はプレシャスカラーが表紙・本文とも+1営業日、スターリーカラーが+3営業日。
+  対象はデジタルオールカラーセット・デジタル小説本セット（カラー表紙のみ）・デジタルミックスセット。
+  4/25「#にじそうさく12」に納品する新刊が対象（ほかの納品先があっても、イベントへの分納があれば可）。
+  このフェアの5つの特典は併用できる。
+  自己申告制（予約時に申請）。
+published_at: 2026-12-25
+discovered_at: 2026-12-25
+verified_at: 2026-12-25
+verification_status: verified
+history:
+  - date: 2026-12-25
+    type: published

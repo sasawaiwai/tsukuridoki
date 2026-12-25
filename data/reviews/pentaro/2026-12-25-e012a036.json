@@ -1,0 +1,15 @@
+{
+  "source_url": "https://pentaro.jp/",
+  "printer_id": "pentaro",
+  "content_hash": "sha256:39226135bdf9460e0f75738c26235c657b82ac8d5385a93502ffe30355a6e6dd",
+  "content_chars": 4965,
+  "extractor": "manual",
+  "extracted_at": "2026-12-25T14:52:24+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-25 トップページ。年末の受付の案内。新しいフェアの告知は見当たらない。"
+}

@@ -1,0 +1,157 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign/bu_nijisousaku.html",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:c831106f17f6b3b003023341ab4b929038777ca7a1c9a54bed71eba4b5bcb294",
+  "content_chars": 47939,
+  "extractor": "manual",
+  "extracted_at": "2026-12-25T14:52:24+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "ryokuyou-nijisousaku12-all-sets-5off-2027",
+      "fair_name": "「#にじそうさく12」入稿応援フェア：全セット5%OFF",
+      "summary": "4/25開催「#にじそうさく12」に納品する新刊の印刷が、オフセット・デジタルとも5%OFFになる。ほかの割引と合わせて最大40%OFFまで。",
+      "benefit_summary": "全セット5%OFF",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/bu_nijisousaku.html"
+      ],
+      "source_type": "official_fair",
+      "end_date": "2027-04-25",
+      "end_date_text": "2027.4.25納品限定",
+      "end_date_precision": "day",
+      "deadline_type": "event",
+      "event_name": "#にじそうさく12",
+      "event_date": "2027-04-25",
+      "event_delivery_only": true,
+      "application_required": true,
+      "benefit_types": [
+        "discount"
+      ],
+      "discount_rate": 5,
+      "combinable": true,
+      "specific_sets_only": true,
+      "conditions_text": "スタンダード・デジタル・スペシャルの各コースはセット価格から、カスタムコースは本文料金から5%OFF（スタンダード・カスタムは上限金額40万円）。通常〆切まで利用可（割増は対象外）。4/25「#にじそうさく12」に納品する新刊が対象（ほかの納品先があっても、イベントへの分納があれば可）。このフェアの5つの特典は併用できる。自己申告制（予約時に申請）。"
+    },
+    {
+      "fair_id": "ryokuyou-nijisousaku12-foil-5off-2027",
+      "fair_name": "「#にじそうさく12」入稿応援フェア：箔押し5%OFF",
+      "summary": "4/25開催「#にじそうさく12」に納品する新刊で、箔押し・空押しのオプション価格が5%OFFになる。",
+      "benefit_summary": "箔押し・空押し5%OFF",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/bu_nijisousaku.html"
+      ],
+      "source_type": "official_fair",
+      "end_date": "2027-04-25",
+      "end_date_text": "2027.4.25納品限定",
+      "end_date_precision": "day",
+      "deadline_type": "event",
+      "event_name": "#にじそうさく12",
+      "event_date": "2027-04-25",
+      "event_delivery_only": true,
+      "application_required": true,
+      "benefit_types": [
+        "discount"
+      ],
+      "discount_rate": 5,
+      "processes": [
+        "foil",
+        "blind_emboss"
+      ],
+      "printing_methods": [
+        "offset"
+      ],
+      "specific_sets_only": true,
+      "conditions_text": "常備23色の箔と空押しが対象。〆切は表紙+6営業日。対象はスタンダードコースのカラーセット・色刷表紙セット・小説本セット・オールカラーセット・A4オールカラーセット・コミックスパック。高精細箔は別途見積。4/25「#にじそうさく12」に納品する新刊が対象（ほかの納品先があっても、イベントへの分納があれば可）。このフェアの5つの特典は併用できる。自己申告制（予約時に申請）。"
+    },
+    {
+      "fair_id": "ryokuyou-nijisousaku12-digital-color-free-2027",
+      "fair_name": "「#にじそうさく12」入稿応援フェア：プレシャスカラーorスターリーカラー無料",
+      "summary": "4/25開催「#にじそうさく12」に納品するデジタル印刷の新刊で、プレシャスカラーかスターリーカラー（シルバー系10色）のどちらかが無料になる。",
+      "benefit_summary": "プレシャスカラーかスターリーカラーが無料",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/bu_nijisousaku.html"
+      ],
+      "source_type": "official_fair",
+      "end_date": "2027-04-25",
+      "end_date_text": "2027.4.25納品限定",
+      "end_date_precision": "day",
+      "deadline_type": "event",
+      "event_name": "#にじそうさく12",
+      "event_date": "2027-04-25",
+      "event_delivery_only": true,
+      "application_required": true,
+      "benefit_types": [
+        "free_option"
+      ],
+      "free_options": [
+        "プレシャスカラー",
+        "スターリーカラー"
+      ],
+      "sizes": [
+        "B5",
+        "A5",
+        "B6",
+        "bunko",
+        "shinsho"
+      ],
+      "specific_sets_only": true,
+      "conditions_text": "どちらか1つ（併用不可）。B5以下・ハイマッキンレーポスト（クリアPPまたはマットPP）表紙限定。〆切はプレシャスカラーが表紙・本文とも+1営業日、スターリーカラーが+3営業日。対象はデジタルオールカラーセット・デジタル小説本セット（カラー表紙のみ）・デジタルミックスセット。4/25「#にじそうさく12」に納品する新刊が対象（ほかの納品先があっても、イベントへの分納があれば可）。このフェアの5つの特典は併用できる。自己申告制（予約時に申請）。"
+    },
+    {
+      "fair_id": "ryokuyou-nijisousaku12-postcard-stand-free-2027",
+      "fair_name": "「#にじそうさく12」入稿応援フェア：デジタルポストカードorポスタースタンド無料",
+      "summary": "4/25開催「#にじそうさく12」に納品する新刊に、冊子と同じ枚数（最大50枚）のポストカードか、ポスタースタンドのどちらかを無料で付ける。",
+      "benefit_summary": "ポストカードかポスタースタンドが無料",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/bu_nijisousaku.html"
+      ],
+      "source_type": "official_fair",
+      "end_date": "2027-04-25",
+      "end_date_text": "2027.4.25納品限定",
+      "end_date_precision": "day",
+      "deadline_type": "event",
+      "event_name": "#にじそうさく12",
+      "event_date": "2027-04-25",
+      "event_delivery_only": true,
+      "application_required": true,
+      "benefit_types": [
+        "novelty"
+      ],
+      "free_options": [
+        "デジタルポストカード",
+        "ポスタースタンド"
+      ],
+      "conditions_text": "どちらか1つ（併用不可）。全セットが対象。ポストカードは絵柄1種・表のみフルカラー。どちらも〆切は後日公開（冊子の〆切とは別）。新刊と一括で会場に搬入する場合のみ。本文の入稿がない場合、ポストカードは代金を請求、ポスタースタンドは納品キャンセル。4/25「#にじそうさく12」に納品する新刊が対象（ほかの納品先があっても、イベントへの分納があれば可）。このフェアの5つの特典は併用できる。自己申告制（予約時に申請）。"
+    },
+    {
+      "fair_id": "ryokuyou-nijisousaku12-delivery-free-2027",
+      "fair_name": "「#にじそうさく12」入稿応援フェア：搬入代すべて無料",
+      "summary": "「#にじそうさく12」はバックアップイベントのため、新刊・在庫の搬入代がすべて無料。セットに含まれる納品代1か所分と合わせて2か所分が無料になる。",
+      "benefit_summary": "新刊・在庫の搬入代が無料",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/bu_nijisousaku.html"
+      ],
+      "source_type": "official_fair",
+      "end_date": "2027-04-25",
+      "end_date_text": "2027.4.25納品限定",
+      "end_date_precision": "day",
+      "deadline_type": "event",
+      "event_name": "#にじそうさく12",
+      "event_date": "2027-04-25",
+      "event_delivery_only": true,
+      "application_required": true,
+      "benefit_types": [
+        "free_option"
+      ],
+      "free_options": [
+        "搬入代"
+      ],
+      "conditions_text": "入稿の際に分納がある旨を伝える。4/25「#にじそうさく12」に納品する新刊が対象（ほかの納品先があっても、イベントへの分納があれば可）。このフェアの5つの特典は併用できる。自己申告制（予約時に申請）。"
+    }
+  ],
+  "issues": [
+    "multiple_fairs"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-25 新規：特典ごとに対象セット・サイズ・加工が違うため5件に分けた。ポストカードとポスタースタンドの〆切は「後日公開」。"
+}

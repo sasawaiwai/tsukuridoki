@@ -1,0 +1,34 @@
+fair_id: ryokuyou-nijisousaku12-delivery-free-2027
+slug: ryokuyou-nijisousaku12-delivery-free-2027
+fair_name: 「#にじそうさく12」入稿応援フェア：搬入代すべて無料
+printer_id: ryokuyou
+category: dojinshi
+summary: 「#にじそうさく12」はバックアップイベントのため、新刊・在庫の搬入代がすべて無料。セットに含まれる納品代1か所分と合わせて2か所分が無料になる。
+benefit_summary: 新刊・在庫の搬入代が無料
+sources:
+  - https://www.ryokuyou.co.jp/doujin/campaign/bu_nijisousaku.html
+source_type: official_fair
+end_date: 2027-04-25
+end_date_text: 2027.4.25納品限定
+end_date_precision: day
+deadline_type: event
+event_name: "#にじそうさく12"
+event_date: 2027-04-25
+event_delivery_only: true
+application_required: true
+benefit_types:
+  - free_option
+free_options:
+  - 搬入代
+conditions_text: |-
+  入稿の際に分納がある旨を伝える。
+  4/25「#にじそうさく12」に納品する新刊が対象（ほかの納品先があっても、イベントへの分納があれば可）。
+  このフェアの5つの特典は併用できる。
+  自己申告制（予約時に申請）。
+published_at: 2026-12-25
+discovered_at: 2026-12-25
+verified_at: 2026-12-25
+verification_status: verified
+history:
+  - date: 2026-12-25
+    type: published

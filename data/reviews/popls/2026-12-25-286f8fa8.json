@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www2.popls.co.jp/pop/fair/2027freecushion.html",
+  "printer_id": "popls",
+  "content_hash": "sha256:26e94a7e07993651979b8b1f9b5ba60a3c4ec65b8c284d323b4adf88d62046f2",
+  "content_chars": 1229,
+  "extractor": "manual",
+  "extracted_at": "2026-12-25T14:52:24+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "other"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-25 フリークッション半額（1/8〜1/30）。グッズ単体のため対象外。"
+}
