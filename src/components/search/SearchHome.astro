@@ -1,0 +1,68 @@
+---
+// 目的別印刷所検索の入口（目的カード＋条件の組み合わせ）
+import '../../styles/purpose-search.css';
+import SectionHeader from '../SectionHeader.astro';
+import BookIcon from './BookIcon.astro';
+import SampleNotice from './SampleNotice.astro';
+import SearchTool from './SearchTool.astro';
+import { FINISHING_HREF } from '../../lib/nav.ts';
+import { todayJST } from '../../lib/period.ts';
+import { countText, lookUp } from '../../lib/purpose-search.ts';
+import { linkedPages, publicData } from '../../lib/purposes.ts';
+const today = todayJST();
+const ICONS: Record<string, 'thick' | 'one'> = { '500-pages': 'thick', 'one-copy': 'one' };
+const main = linkedPages.map((p) => ({ ...p, count: countText(lookUp(publicData, p.conditions, today)) }));
+const others = [
+  { icon: 'size', title: '判型・サイズから探す', lead: 'A5・B6・文庫・変形など', open: 'ps-format' },
+  { icon: 'binding', title: '製本方法から探す', lead: '上製本・中綴じ・和綴じなど', open: 'ps-structure' },
+  { icon: 'finish', title: '特殊加工・装丁から探す', lead: '箔押し・小口染めなど', href: FINISHING_HREF },
+] as const;
+---
+
+<div class="container ps">
+  <header class="ps-head">
+    <h1>目的別印刷所検索<span class="visually-hidden">｜</span><span class="ps-head__sub">〇〇な本、<wbr />どこなら作れる？</span></h1>
+    <p class="ps-head__lead">作りたい本の条件から、公式サイトで確認できた印刷所を探せます。</p>
+  </header>
+  <SampleNotice />
+
+  <section>
+    <SectionHeader title="作りたい本から探す" />
+    <ul class="ps-cards">
+      {main.map((p) => (
+        <li class="ps-goal ps-goal--main">
+          <BookIcon name={ICONS[p.slug] ?? 'thick'} />
+          <div>
+            <h3><a href={p.href}>{p.card}</a></h3>
+            <p>{p.card_lead}</p>
+            <p class="ps-goal__count">{p.count}</p>
+          </div>
+        </li>
+      ))}
+      {others.map((o) => (
+        <li class="ps-goal">
+          <BookIcon name={o.icon} />
+          <div>
+            <h3>{'href' in o ? <a href={o.href}>{o.title}</a> : <a href={`#${o.open}`} data-ps-open={o.open}>{o.title}</a>}</h3>
+            <p>{o.lead}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section>
+    <SectionHeader title="条件を組み合わせて探す" />
+    <SearchTool />
+  </section>
+
+  <section class="ps-about">
+    <SectionHeader title="この検索について" />
+    <ul>
+      <li>印刷所の公式サイトで確認できた内容だけを「条件に合う」としています。確認できていない印刷所は、「作れない」とは扱いません。</li>
+      <li>複数の条件を選んだときは、同じ商品で同時に注文できると確認できたものだけを「条件に合う」に出します。</li>
+      <li>成人向け・二次創作などの受付条件は、各印刷所の公式の規約を確かめてください。</li>
+      <li>内容は変わることがあります。注文の前に、公式サイトで最新の案内を確かめてください。</li>
+    </ul>
+  </section>
+</div>

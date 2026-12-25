@@ -1,0 +1,77 @@
+---
+// 目的別のまとめページ。公開の条件を満たした目的だけを作る（草稿はURLを作らない）。すべてビルド時に書き出すので、JavaScriptなしで読める
+import '../../../styles/purpose-search.css';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SectionHeader from '../../../components/SectionHeader.astro';
+import SampleNotice from '../../../components/search/SampleNotice.astro';
+import { FINISHING_HREF, PRINTERS_HREF } from '../../../lib/nav.ts';
+import { todayJST } from '../../../lib/period.ts';
+import { breakdown, conditionText, countText, groupHtml, jpDate, lookUp, restHtml } from '../../../lib/purpose-search.ts';
+import { linkedPages, publicData, purposePages, SEARCH_ROOT, type Purpose } from '../../../lib/purposes.ts';
+
+export const getStaticPaths = () => purposePages.map((page) => ({ params: { purpose: page.slug }, props: { page } }));
+const page = Astro.props.page as Purpose & { href: string; hold: boolean };
+const out = lookUp(publicData, page.conditions, todayJST());
+const checked = out.groups.flatMap((g) => g.printers.flatMap((p) => p.hits.flatMap((h) => h.judged.flatMap((j) => j.spec!.evidence.map((e) => e.checked))))).sort();
+const sureNames = out.groups.find((g) => g.tier === (out.sure > 0 ? 'match' : 'match_conditional'))?.printers.map((p) => p.name) ?? [];
+const query = new URLSearchParams(page.conditions.flatMap((c) => (c.type === 'pages_at_least' ? [['pages', String(c.n)]] : c.type === 'copies_exact' ? [['copies', String(c.n)]] : []))).toString();
+const crumbs = [
+  { name: 'ツクリドキ！', href: '/' },
+  { name: '目的別印刷所検索', href: SEARCH_ROOT },
+  { name: page.title, href: page.href },
+];
+// 画面に見えているパンくずと同じ内容だけを、検索エンジンにも伝える
+const breadcrumb = JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.href, Astro.site).href })) }).replaceAll('<', '\\u003c');
+---
+
+<BaseLayout dated title={page.title} description={page.description} noindex={publicData.sample || !page.indexable}>
+  <article class="container ps ps-page">
+    <nav class="ps-crumbs" aria-label="パンくず">
+      <ol>{crumbs.map((c, i) => <li>{i < crumbs.length - 1 ? <a href={c.href}>{c.name}</a> : <span aria-current="page">{c.name}</span>}</li>)}</ol>
+    </nav>
+    <h1>{page.h1}</h1>
+    <SampleNotice />
+
+    <section class="ps-answer">
+      <p class="ps-answer__main">{out.sure === 0 && out.conditional > 0 ? <>{page.answer_noun}を条件付きで作れると確認できているのは、いまのところ<strong>{out.conditional}社</strong>です。</> : <>{page.answer_noun}を作れると確認できているのは、いまのところ<strong>{out.sure}社</strong>です。{out.conditional > 0 && <>ほかに、条件付きで作れるところが<strong>{out.conditional}社</strong>あります。</>}</>}</p>
+      {sureNames.length > 0 && <p>{sureNames.join('、')}</p>}
+      <p class="ps-answer__date">条件：{page.conditions.map(conditionText).join('・')}{checked.length > 0 && <>／公式サイトの確認日：{jpDate(checked[0])}{checked.at(-1) !== checked[0] && <>〜{jpDate(checked.at(-1)!)}</>}</>}</p>
+      <p class="ps-answer__date">ツクリドキ！に載せている{publicData.printers.length}社のうち、まだ確認できていない印刷所が<strong>{out.unknown.length}社</strong>あります。「作れない」という意味ではありません。（{breakdown(out)}）</p>
+    </section>
+
+    <section>
+      <SectionHeader title="選び方" />
+      <div class="ps-points">{page.points.map((x) => <div><h3>{x.h}</h3><p>{x.p}</p></div>)}</div>
+    </section>
+
+    <div class="ps-static" set:html={out.groups.map((g) => groupHtml(publicData, g)).join('')} />
+    <p class="ps-refine"><a class="ps-button" href={`${SEARCH_ROOT}#${query}`}>判型や冊数を足して絞り込む</a></p>
+
+    <section>
+      <SectionHeader title="注文の前に" />
+      <ul class="ps-bullets">{page.cautions.map((c) => <li>{c}</li>)}</ul>
+    </section>
+
+    <Fragment set:html={restHtml(out, page.conditions, publicData.printers)} />
+
+    <section>
+      <SectionHeader title="関連するページ" />
+      <ul class="ps-links">
+        {linkedPages.filter((p) => page.related.includes(p.slug)).map((p) => <li><a href={p.href}>{p.title}</a>（{countText(lookUp(publicData, p.conditions, todayJST()))}）</li>)}
+        <li><a href={SEARCH_ROOT}>ほかの条件で探す（目的別印刷所検索）</a></li>
+        <li><a href={FINISHING_HREF}>加工から印刷所を探す（逆引き装丁辞典）</a></li>
+        <li><a href={PRINTERS_HREF}>掲載印刷所一覧</a></li>
+      </ul>
+    </section>
+
+    {
+      page.updates.length > 0 && (
+        <section>
+          <SectionHeader title="更新の記録" />
+          <ul class="ps-bullets">{page.updates.map((u) => <li>{jpDate(u.date)}：{u.text}</li>)}</ul>
+        </section>
+      )
+    }
+  </article>
+  <script is:inline type="application/ld+json" set:html={breadcrumb} />
+</BaseLayout>

@@ -1,0 +1,430 @@
+{
+  "data_version": "printer-specs-first-release",
+  "checked_on": "2026-12-25",
+  "stale_days": 90,
+  "printers": [
+    {
+      "id": "adp",
+      "name": "ADP",
+      "url": "https://doujin-adp.sakura.ne.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "booknext",
+      "name": "booknext",
+      "url": "https://booknext.ink/",
+      "group": "auto"
+    },
+    {
+      "id": "dmate",
+      "name": "Dメイト",
+      "url": "https://d-mate.net/",
+      "group": "auto"
+    },
+    {
+      "id": "editnet",
+      "name": "EditNetプリンテック",
+      "url": "https://www.editnet-p.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "pico",
+      "name": "PICO",
+      "url": "https://www.pico-net.com/doujinshi/",
+      "group": "auto"
+    },
+    {
+      "id": "starbooks",
+      "name": "STARBOOKS",
+      "url": "https://www.starbooks.jp/",
+      "group": "human"
+    },
+    {
+      "id": "axis",
+      "name": "アクシス出版",
+      "url": "https://www.axis-publication.com/",
+      "group": "auto"
+    },
+    {
+      "id": "otaclub",
+      "name": "おたクラブ",
+      "url": "https://otaclub.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "orangekoubou",
+      "name": "オレンジ工房.com",
+      "url": "https://www.orangekoubou.com/",
+      "group": "auto"
+    },
+    {
+      "id": "kurieisha",
+      "name": "くりえい社",
+      "url": "https://www.kurieisha.co.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "k9",
+      "name": "ケーナイン",
+      "url": "https://www.k-k9.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "koshin",
+      "name": "コーシン出版",
+      "url": "https://www.ko-sin.co.jp/syindex/",
+      "group": "auto"
+    },
+    {
+      "id": "comigra",
+      "name": "コミグラ",
+      "url": "https://www.graphic.jp/comic",
+      "group": "human"
+    },
+    {
+      "id": "comicmall",
+      "name": "コミックモール",
+      "url": "https://comicmall.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "comflex",
+      "name": "コムフレックス",
+      "url": "https://comflex-doujin.com/",
+      "group": "auto"
+    },
+    {
+      "id": "sungroup",
+      "name": "サングループ",
+      "url": "https://sungroup.co.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "sunrise",
+      "name": "サンライズ",
+      "url": "https://www.sunrisep.co.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "jetstyle",
+      "name": "ジェットスタイル",
+      "url": "https://www.jetstyle.co.jp/",
+      "group": "human"
+    },
+    {
+      "id": "shimaya",
+      "name": "しまや出版",
+      "url": "https://www.shimaya.net/",
+      "group": "auto"
+    },
+    {
+      "id": "speedcomic",
+      "name": "スピードコミック.com",
+      "url": "https://speed-comic.com/",
+      "group": "human"
+    },
+    {
+      "id": "chokotto",
+      "name": "ちょ古っ都製本工房",
+      "url": "https://www.chokotto.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "tsukuyomi",
+      "name": "ツクヨミ",
+      "url": "https://www.tsuku-yomi.com/",
+      "group": "auto"
+    },
+    {
+      "id": "teis",
+      "name": "テイズプリント",
+      "url": "https://www.teis-p.com/",
+      "group": "auto"
+    },
+    {
+      "id": "tomshuppan",
+      "name": "トム出版",
+      "url": "https://www.tomshuppan.co.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "nanairodo",
+      "name": "なないろ堂",
+      "url": "https://nanairodo.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "nekonoshippo",
+      "name": "ねこのしっぽ",
+      "url": "https://www.shippo.co.jp/neko/",
+      "group": "auto"
+    },
+    {
+      "id": "norimatsu",
+      "name": "のりまつ印刷",
+      "url": "https://www.print-norimatsu.com/",
+      "group": "auto"
+    },
+    {
+      "id": "pripela",
+      "name": "プリペラ",
+      "url": "https://www.pripela.com/",
+      "group": "auto"
+    },
+    {
+      "id": "printon",
+      "name": "プリントオン",
+      "url": "https://www.print-on.jp/doujin/doujin_index.htm",
+      "group": "auto"
+    },
+    {
+      "id": "printking",
+      "name": "プリントキング",
+      "url": "https://printking.co.jp/doujin/",
+      "group": "auto"
+    },
+    {
+      "id": "printnet",
+      "name": "プリントネット",
+      "url": "https://odahara.jp/doujinshi/",
+      "group": "auto"
+    },
+    {
+      "id": "printpac",
+      "name": "プリントパック",
+      "url": "https://www.printpac.co.jp/contents/lineup/doujinshi/index.html",
+      "group": "auto"
+    },
+    {
+      "id": "printmouse",
+      "name": "プリントマウス",
+      "url": "https://print-mouse.com/",
+      "group": "auto"
+    },
+    {
+      "id": "bros",
+      "name": "ブロス",
+      "url": "https://www.bros-comic.co.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "bestprint",
+      "name": "ベストプリント",
+      "url": "https://www.bestprints.biz/doujin/",
+      "group": "auto"
+    },
+    {
+      "id": "pentaro",
+      "name": "ペンタロー",
+      "url": "https://pentaro.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "hope21",
+      "name": "ホープツーワン",
+      "url": "https://hope21.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "popls",
+      "name": "ポプルス",
+      "url": "https://www.popls.co.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "mikannoki",
+      "name": "みかんの樹",
+      "url": "https://mikan-no-ki.com/",
+      "group": "auto"
+    },
+    {
+      "id": "unicolor",
+      "name": "ユニカラー",
+      "url": "https://www.unicolor.jp/doujinshi/",
+      "group": "auto"
+    },
+    {
+      "id": "luck",
+      "name": "ラック出版",
+      "url": "https://www.luck-pb.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "onebooks",
+      "name": "ワンブックス",
+      "url": "https://red-train.co.jp/onebooks",
+      "group": "auto"
+    },
+    {
+      "id": "jbf",
+      "name": "印刷通販JBF",
+      "url": "https://print-jbf.jp/print/dojinshi_lp.html",
+      "group": "auto"
+    },
+    {
+      "id": "choinoma",
+      "name": "印刷通販ちょいのま",
+      "url": "https://choinoma.com/",
+      "group": "auto"
+    },
+    {
+      "id": "eikou",
+      "name": "栄光",
+      "url": "https://www.eikou.com/",
+      "group": "auto"
+    },
+    {
+      "id": "kanbi",
+      "name": "関西美術印刷",
+      "url": "https://comic.kanbi-comic.com/",
+      "group": "auto"
+    },
+    {
+      "id": "marusho",
+      "name": "丸正インキ",
+      "url": "https://www.marusho-ink.co.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "kanazawa-insatsu",
+      "name": "金沢印刷",
+      "url": "https://www.kanazawa-p.co.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "ueno",
+      "name": "上野印刷所",
+      "url": "https://ueno-p.co.jp/doujin2/",
+      "group": "human"
+    },
+    {
+      "id": "nishimura",
+      "name": "西村謄写堂",
+      "url": "https://nishimura-p.jp/",
+      "group": "auto"
+    },
+    {
+      "id": "taiyou",
+      "name": "大陽出版",
+      "url": "https://www.taiyoushuppan.co.jp/doujin/index.php",
+      "group": "auto"
+    },
+    {
+      "id": "shimapro",
+      "name": "島プロ",
+      "url": "http://www.shima-pro.com/",
+      "group": "auto"
+    },
+    {
+      "id": "rururu",
+      "name": "同人誌印刷 るるる",
+      "url": "https://rururu-p.com/",
+      "group": "auto"
+    },
+    {
+      "id": "doujinshi-p",
+      "name": "同人誌印刷.com",
+      "url": "https://www.doujinshi-p.com/",
+      "group": "human"
+    },
+    {
+      "id": "nikko-kikaku",
+      "name": "日光企画",
+      "url": "https://www.nikko-pc.com/",
+      "group": "auto"
+    },
+    {
+      "id": "yumekoubou",
+      "name": "夢工房まつやま",
+      "url": "https://yumekoubou-m.net/",
+      "group": "auto"
+    },
+    {
+      "id": "ryokuyou",
+      "name": "緑陽社",
+      "url": "https://www.ryokuyou.co.jp/doujin/",
+      "group": "auto"
+    }
+  ],
+  "updates": {},
+  "pages": [
+    {
+      "slug": "500-pages",
+      "path": "/dojin/search/500-pages/",
+      "state": "indexed_public",
+      "sitemap": true,
+      "counts": {
+        "match": 1,
+        "conditional": 1,
+        "all": 2,
+        "unknown": 55,
+        "unknown_human": 6,
+        "stale": 0,
+        "total": 57
+      },
+      "surveys": [
+        {
+          "attribute": "page_count",
+          "done": 0,
+          "target": 51
+        }
+      ],
+      "problems": [],
+      "waiting": []
+    },
+    {
+      "slug": "one-copy",
+      "path": "/dojin/search/one-copy/",
+      "state": "indexed_public",
+      "sitemap": true,
+      "counts": {
+        "match": 1,
+        "conditional": 2,
+        "all": 3,
+        "unknown": 54,
+        "unknown_human": 6,
+        "stale": 0,
+        "total": 57
+      },
+      "surveys": [
+        {
+          "attribute": "copies",
+          "done": 0,
+          "target": 51
+        }
+      ],
+      "problems": [],
+      "waiting": []
+    },
+    {
+      "slug": "custom-size",
+      "path": "/dojin/search/custom-size/",
+      "state": "draft",
+      "sitemap": false,
+      "counts": {
+        "match": 0,
+        "conditional": 0,
+        "all": 0,
+        "unknown": 57,
+        "unknown_human": 6,
+        "stale": 0,
+        "total": 57
+      },
+      "surveys": [
+        {
+          "attribute": "custom_trim",
+          "done": 0,
+          "target": 51
+        }
+      ],
+      "problems": [
+        "選び方の説明が2つ未満",
+        "注意点がない",
+        "関連ページがない",
+        "公開の承認（承認した人と日付）がない",
+        "確認できた印刷所が0社（1社以上が必要）"
+      ],
+      "waiting": []
+    }
+  ]
+}

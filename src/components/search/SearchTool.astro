@@ -1,0 +1,67 @@
+---
+// 条件で探す道具（よく使う3つの条件＋折りたたんだ細かい条件）
+import { FASTENINGS, FORMATS, STRUCTURES } from '../../lib/purpose-search.ts';
+import { linkedPages, publicData } from '../../lib/purposes.ts';
+const payload = JSON.stringify({ data: publicData, pages: linkedPages.map((p) => ({ href: p.href, title: p.title, conditions: p.conditions })) }).replaceAll('<', '\\u003c');
+const formats = Object.entries(FORMATS);
+const pagePresets = [100, 300, 500, 700];
+const copyPresets = [1, 10, 30, 100];
+---
+
+<noscript><style>.ps-tool { display: none !important; }</style><p class="ps-noscript">条件を選んで探すには、JavaScriptを有効にしてください。目的別のまとめページと、加工から探すページは、そのまま読めます。</p></noscript>
+
+<div class="ps-tool" data-ps-tool>
+  <form class="ps-form" id="ps-form" tabindex="-1" aria-label="条件を選ぶ" autocomplete="off">
+    <div class="ps-field">
+      <label for="ps-pages">本文のページ数</label>
+      <p class="ps-number"><input id="ps-pages" name="pages" type="number" inputmode="numeric" min="1" max="5000" /> ページ以上</p>
+      <div class="ps-presets" role="group" aria-label="ページ数の候補">{pagePresets.map((n) => <button type="button" data-set="pages" data-value={n} aria-pressed="false">{n}</button>)}</div>
+    </div>
+    <div class="ps-field">
+      <label for="ps-copies">作りたい冊数</label>
+      <p class="ps-number"><input id="ps-copies" name="copies" type="number" inputmode="numeric" min="1" max="100000" /> 冊</p>
+      <div class="ps-presets" role="group" aria-label="冊数の候補">{copyPresets.map((n) => <button type="button" data-set="copies" data-value={n} aria-pressed="false">{n}</button>)}</div>
+    </div>
+    <div class="ps-field">
+      <label for="ps-format">判型</label>
+      <select id="ps-format" name="format"><option value="">指定なし</option>{formats.map(([id, name]) => <option value={id}>{name}</option>)}</select>
+    </div>
+    <details class="ps-more" id="ps-more">
+      <summary>製本・寸法でも絞る</summary>
+      <div class="ps-more__body">
+        <div class="ps-field">
+          <label for="ps-structure">本の作り</label>
+          <select id="ps-structure" name="structure"><option value="">指定なし</option>{Object.entries(STRUCTURES).map(([id, name]) => <option value={id}>{name}</option>)}</select>
+        </div>
+        <div class="ps-field">
+          <label for="ps-fastening">綴じ方</label>
+          <select id="ps-fastening" name="fastening"><option value="">指定なし</option>{Object.entries(FASTENINGS).map(([id, name]) => <option value={id}>{name}</option>)}</select>
+        </div>
+        <fieldset class="ps-field">
+          <legend>仕上がり寸法（幅と高さの両方）</legend>
+          <p class="ps-number"><label>幅 <input name="w" type="number" inputmode="numeric" min="1" max="1000" /></label><label>高さ <input name="h" type="number" inputmode="numeric" min="1" max="1000" /></label> mm</p>
+          <p class="ps-error" data-ps-size-error hidden>幅と高さの両方を入れると、寸法で絞ります。</p>
+        </fieldset>
+        <label class="ps-check"><input type="checkbox" name="trim" value="1" />変形サイズに裁断できる</label>
+      </div>
+    </details>
+    <p class="ps-form__reset" data-ps-reset hidden><button type="button" data-clear="all">条件をすべて外す</button></p>
+  </form>
+
+  <p class="ps-jump" data-ps-jump hidden><span data-ps-jump-text></span><a href="#ps-results">結果を見る</a></p>
+
+  <div class="ps-results" id="ps-results" tabindex="-1" aria-label="検索の結果" role="region">
+    <div class="ps-now" data-ps-now hidden>
+      <p class="ps-now__count" data-ps-count role="status"></p>
+      <ul class="ps-now__chips" data-ps-chips aria-label="選んでいる条件"></ul>
+      <p class="ps-now__back"><a href="#ps-form">条件の欄に戻る</a></p>
+      <p class="ps-now__page" data-ps-page hidden></p>
+    </div>
+    <p class="ps-empty" data-ps-empty>条件を1つ選ぶと、ここに印刷所が出ます。</p>
+    <div data-ps-out></div>
+  </div>
+</div>
+<script type="application/json" id="ps-data" is:inline set:html={payload} />
+<script>
+  import '../../lib/purpose-client.ts';
+</script>

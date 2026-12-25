@@ -1,0 +1,10 @@
+---
+// 目的別印刷所検索の入口。条件つきのURL（?pages=500 など）は、このページを正規URLとして示す
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SearchHome from '../../../components/search/SearchHome.astro';
+import { linkedPages, publicData } from '../../../lib/purposes.ts';
+---
+
+<BaseLayout title="目的別印刷所検索｜〇〇な本、どこなら作れる？" description="「500ページ以上の本」「1冊だけの本」など、作りたい本の条件から同人誌印刷所を探せます。ページ数・冊数・判型・製本を、公式サイトで確認した日つきで載せています。" noindex={publicData.sample || !linkedPages.some((p) => p.indexable)}>
+  <SearchHome />
+</BaseLayout>

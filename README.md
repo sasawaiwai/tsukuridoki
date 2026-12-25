@@ -27,6 +27,7 @@ https://tsukuridoki.sasadokoro.online/
 | `data/crawler/state.yaml` | 巡回の記録（URL・ハッシュ・取得日時など。本文は保存しない。`npm run crawl:import` が書き換える） |
 | `data/reviews/` | 確認作業の記録（抽出結果。`npm run review -- apply` が保存する） |
 | `data/finishing/search.json` | 加工から印刷所を探す（`/dojin/finishing/`）の検索データ。手で書き換えない（検収済みの元データから作り直す） |
+| `data/search/` | 作りたい本の条件から印刷所を探す（`/dojin/search/`）のデータ。`public.json`（公開してよい値だけ）と `gate.json`（組み立てのたびに作り直す判定）は手で書き換えない。`purposes.json` はページの文と公開の基準。元データはリポジトリに置かない |
 | `schemas/` | データのルール（JSON Schema） |
 | `crawler/` | 巡回（取得・robots.txt・本文の取り出し・記録） |
 | `src/lib/period.ts` | 時期判定ロジック（状態ラベルの優先順位を含む） |

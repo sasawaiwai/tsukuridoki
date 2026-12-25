@@ -1,0 +1,130 @@
+/* 目的別印刷所検索。色・線・影・角丸は global.css の決まり（仕様書64章）をそのまま使う */
+.ps { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); padding-top: var(--space-5); }
+.ps [hidden] { display: none !important; }
+.ps ul, .ps ol, .ps dl, .ps dd, .ps fieldset { margin: 0; padding: 0; }
+.ps fieldset { min-width: 0; border: 0; }
+
+.ps-head { display: grid; gap: var(--space-1); }
+.ps-head__sub { display: block; margin-top: var(--space-1); font-size: var(--fs-lg); font-weight: 700; word-break: keep-all; }
+.ps-head__lead { color: var(--color-text-muted); font-size: var(--fs-sm); }
+
+.ps-sample { padding: var(--space-2) var(--space-3); border: 1.5px dashed var(--navy); border-radius: var(--radius); background: var(--color-surface); font-size: var(--fs-xs); line-height: 1.7; }
+.ps-sample strong { display: block; font-size: var(--fs-sm); }
+
+/* 目的カード */
+.ps-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); list-style: none; }
+.ps-goal { position: relative; display: flex; align-items: center; gap: var(--space-3); min-height: 72px; padding: var(--space-3) var(--space-4); border: var(--line); border-radius: var(--radius); background: var(--color-surface); }
+.ps-goal h3 { font-size: var(--fs-base); }
+.ps-goal h3 a { text-decoration: none; }
+/* カード全体を押せるようにする */
+.ps-goal h3 a::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius); }
+.ps-goal h3 a:focus-visible { outline: none; }
+.ps-goal h3 a:focus-visible::after { outline: 3px solid var(--navy); outline-offset: 2px; }
+.ps-goal:hover { background: var(--warm); }
+.ps-goal p { color: var(--color-text-muted); font-size: var(--fs-sm); line-height: 1.6; }
+.ps-goal--main { padding-block: var(--space-4); background: var(--warm); box-shadow: var(--shadow-hard); }
+.ps-goal--main:hover { background: var(--yellow); }
+.ps-goal--main:hover p { color: var(--navy); }
+.ps-goal .ps-goal__count { margin-top: var(--space-1); color: var(--navy); font-weight: 700; }
+.ps-icon { flex-shrink: 0; }
+
+/* 条件を選ぶ */
+.ps-form { scroll-margin-top: var(--space-3); }
+.ps-tool { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+.ps-form { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--space-4); padding: var(--space-4); border: var(--line); border-radius: var(--radius); background: var(--color-surface); }
+.ps-form legend, .ps-field > label { display: block; margin-bottom: var(--space-1); padding: 0; font-size: var(--fs-sm); font-weight: 700; }
+.ps-field input[type='number'], .ps-field select { min-height: 44px; padding: 6px 10px; border: var(--line); border-radius: var(--radius-sm); background: var(--color-surface); color: var(--color-text); font: inherit; font-size: 1rem; }
+.ps-field select { width: 100%; }
+.ps-number { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); font-size: var(--fs-sm); }
+.ps-number input { width: 6.5em; }
+.ps-number label { display: inline-flex; align-items: center; gap: var(--space-1); }
+.ps-number label input { width: 5em; }
+.ps-presets { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }
+.ps-presets button, .ps-now__chips button, .ps-form__reset button { min-width: 44px; min-height: 44px; padding: 4px 12px; border: var(--line); border-radius: var(--radius-sm); background: var(--color-surface); color: var(--navy); font: inherit; font-size: var(--fs-sm); cursor: pointer; }
+.ps-presets button:hover, .ps-now__chips button:hover, .ps-form__reset button:hover { background: var(--warm); }
+.ps-presets button[aria-pressed='true'] { background: var(--yellow); font-weight: 700; box-shadow: inset 0 0 0 1px var(--navy); }
+.ps-check { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; font-size: var(--fs-sm); cursor: pointer; }
+.ps-form input[type='checkbox'] { flex-shrink: 0; width: 18px; height: 18px; margin: 0; accent-color: var(--navy); }
+.ps-more { border-top: 1.5px dashed var(--navy); }
+.ps-more summary { min-height: 44px; padding: 10px 0; font-size: var(--fs-sm); font-weight: 700; cursor: pointer; }
+.ps-more__body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+.ps-error { margin-top: var(--space-1); font-size: var(--fs-xs); }
+.ps-noscript { padding: var(--space-3) var(--space-4); border: 1.5px dashed var(--navy); border-radius: var(--radius); font-size: var(--fs-sm); }
+
+/* 結果 */
+.ps-results { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--space-4); scroll-margin-top: var(--space-3); }
+.ps-results:focus, .ps-form:focus { outline: none; }
+.ps-now { display: grid; gap: var(--space-2); }
+.ps-now__count { font-size: var(--fs-lg); font-weight: 700; }
+.ps-now__chips { display: flex; flex-wrap: wrap; gap: var(--space-2); list-style: none; }
+.ps-now__chips button { background: var(--blue); }
+.ps-now__page, .ps-now__back { font-size: var(--fs-sm); }
+.ps-now__back a { display: inline-flex; align-items: center; min-height: 44px; }
+.ps-empty { padding: var(--space-5); border: 1.5px dashed var(--navy); border-radius: var(--radius); color: var(--color-text-muted); font-size: var(--fs-sm); }
+.ps-results > [data-ps-out], .ps-static { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+.ps-results > [data-ps-out]:empty { display: none; }
+.ps-group { display: grid; gap: var(--space-2); }
+.ps-group__title { display: flex; align-items: baseline; gap: var(--space-2); padding-left: var(--space-2); border-left: 7px solid var(--yellow); font-size: var(--fs-lg); }
+.ps-group__title span { font-size: var(--fs-sm); }
+.ps-group__lead { color: var(--color-text-muted); font-size: var(--fs-sm); }
+.ps .ps-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin-top: var(--space-1); list-style: none; }
+
+.ps-card { overflow: hidden; border: var(--line); border-radius: var(--radius); background: var(--color-surface); box-shadow: var(--shadow-hard); }
+.ps-card__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-1) var(--space-3); padding: var(--space-3) var(--space-4); border-bottom: var(--line); background: var(--warm); }
+/* 状態は記号と文字で伝え、枠線の種類でも見分けられるようにする */
+.ps-status { padding: 0 8px; border: 1.5px solid var(--navy); border-radius: 3px; background: var(--color-surface); font-size: var(--fs-xs); font-weight: 700; }
+.ps-status--match { background: var(--blue); }
+.ps-status--match_conditional { border-style: dashed; }
+.ps-status--other_basis, .ps-status--basis_unknown { border-style: dotted; }
+.ps-card__body { display: grid; gap: var(--space-3); padding: var(--space-3) var(--space-4) var(--space-4); font-size: var(--fs-sm); }
+.ps-row { display: grid; gap: var(--space-2); padding-bottom: var(--space-3); border-bottom: 1px dashed #a7b8c5; line-height: 1.6; }
+.ps-row__name { display: flex; flex-wrap: wrap; gap: 0 var(--space-3); }
+.ps-row__name span { color: var(--color-text-muted); }
+.ps-row dl { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.ps-row dl > div { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: var(--space-2); padding: 3px 8px; border-left: 3px solid transparent; }
+.ps-row dl > .ps-key { border-left-color: var(--navy); background: var(--color-surface-sunken); }
+.ps-row dt { color: var(--color-text-muted); }
+.ps-row dd span { display: block; }
+.ps-row dd .ps-hit { font-weight: 700; }
+.ps-row__note, .ps-row__evi { color: var(--color-text-muted); font-size: var(--fs-xs); }
+.ps-card__links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+.ps-off { color: var(--color-text-muted); }
+
+.ps-separate, .ps-rest { display: grid; gap: var(--space-2); padding: var(--space-4); border: 1.5px dashed var(--navy); border-radius: var(--radius); background: var(--color-surface); font-size: var(--fs-sm); line-height: 1.7; }
+.ps-separate { background: var(--color-surface-sunken); }
+.ps-separate h2, .ps-rest h2 { font-size: var(--fs-base); }
+.ps-rest summary { min-height: 44px; padding: 9px 0; font-weight: 700; cursor: pointer; }
+.ps-rest__total { color: var(--color-text-muted); font-size: var(--fs-xs); }
+
+/* 条件を選んでいる間だけ、件数と「結果を見る」を画面の下に出す（条件の欄を過ぎると消える） */
+.ps-jump { position: sticky; bottom: 8px; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding: var(--space-2) var(--space-3); border: var(--line); border-radius: var(--radius); background: var(--warm); box-shadow: var(--shadow-hard); font-size: var(--fs-sm); }
+.ps-jump a, .ps-button { display: inline-flex; flex-shrink: 0; align-items: center; min-height: 44px; padding: 8px 16px; border: var(--line); border-radius: var(--radius-sm); background: var(--yellow); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.ps-button { box-shadow: 2px 2px 0 var(--navy); font-size: var(--fs-sm); }
+
+.ps .ps-bullets, .ps .ps-links, .ps .ps-about ul { display: grid; gap: var(--space-2); padding-left: 1.3em; font-size: var(--fs-sm); }
+
+/* まとめページ */
+.ps-crumbs ol { display: flex; flex-wrap: wrap; gap: 0 var(--space-2); list-style: none; font-size: var(--fs-xs); }
+.ps-crumbs li + li::before { content: '›'; margin-right: var(--space-2); }
+.ps-page { gap: var(--space-5); }
+.ps-page > section { margin-top: var(--space-3); }
+.ps-page h1 { font-size: clamp(1.3rem, 3.5vw + 0.5rem, 1.75rem); }
+.ps-page > .ps-answer { display: grid; gap: var(--space-2); margin-top: 0; padding: var(--space-4); border: var(--line); border-left: 6px solid var(--yellow); border-radius: var(--radius); background: var(--warm); }
+.ps-answer__main strong { font-size: var(--fs-xl); }
+.ps-answer__date { font-size: var(--fs-xs); }
+.ps-points { display: grid; gap: var(--space-4); }
+.ps-points h3 { font-size: var(--fs-base); }
+.ps-points p { font-size: var(--fs-sm); }
+
+@media (min-width: 768px) {
+  .ps-cards { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .ps-goal { grid-column: span 2; }
+  .ps-goal--main { grid-column: span 3; }
+  .ps-goal--main h3 { font-size: var(--fs-lg); }
+  .ps-row dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ps-points { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  /* よく使う3つを横1列に */
+  .ps-form { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ps-more, .ps-form__reset { grid-column: 1 / -1; }
+  .ps-more__body { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
