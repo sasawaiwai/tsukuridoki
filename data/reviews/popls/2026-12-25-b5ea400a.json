@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www2.popls.co.jp/pop/fair/index.html",
+  "printer_id": "popls",
+  "content_hash": "sha256:51176d4e320b9f53d979bf7cbf6d4d1e7e222d72089a6652fd89e12f28358916",
+  "content_chars": 153,
+  "extractor": "manual",
+  "extracted_at": "2026-12-25T14:52:24+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-25 一覧ページ。追加はフリークッション（グッズ単体で対象外）のみ。"
+}

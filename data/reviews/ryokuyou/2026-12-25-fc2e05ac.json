@@ -1,0 +1,47 @@
+{
+  "source_url": "https://www.ryokuyou.co.jp/doujin/campaign/fair_select202702.html",
+  "printer_id": "ryokuyou",
+  "content_hash": "sha256:71a36ec8adaeb29d6ec019fd397ce13432b4340ab8260344d66ccae32ea5d5ce",
+  "content_chars": 1781,
+  "extractor": "manual",
+  "extracted_at": "2026-12-25T14:52:24+09:00",
+  "result": "fairs",
+  "fairs": [
+    {
+      "fair_id": "ryokuyou-poster-stand-free-2027-02",
+      "series_id": "ryokuyou-poster-stand-free",
+      "fair_name": "大判ポスターorポスタースタンド 無料フェア（2/21納品）",
+      "sources": [
+        "https://www.ryokuyou.co.jp/doujin/campaign/fair_select202702.html"
+      ],
+      "summary": "2027/2/21に東京ビッグサイトへ直接搬入するオフセット印刷の新刊に、大判ポスターかポスタースタンドのどちらか1つを無料で付ける。",
+      "benefit_summary": "大判ポスターまたはポスタースタンドが無料",
+      "source_type": "official_fair",
+      "end_date": "2027-02-21",
+      "end_date_text": "2027/2/21納品限定",
+      "end_date_precision": "day",
+      "deadline_type": "event",
+      "event_delivery_only": true,
+      "specific_sets_only": true,
+      "application_required": true,
+      "usable_until": "2027-02-12",
+      "usable_until_text": "ポスタースタンドの予約〆切 2/12(金)正午",
+      "usable_until_precision": "day",
+      "deadline_time": "12:00",
+      "printing_methods": [
+        "offset"
+      ],
+      "benefit_types": [
+        "novelty"
+      ],
+      "free_options": [
+        "大判ポスター",
+        "ポスタースタンド"
+      ],
+      "conditions_text": "冊子1種につきどちらか1つ（併用不可）。対象会場は東京ビッグサイト。大判ポスターはB1以下（壁配置はA0まで）で、入稿〆切はA0が2/2(火)正午・B1以下が2/6(土)正午（冊子の〆切とは別）。ポスタースタンドは2/12(金)正午までに冊子とスタンドを予約。対象はスタンダードコースのセット（カラーセット・色刷表紙セット・小説本セット・オールカラーセット・A4オールカラーセット・コミックスパック・上製本セット・オールカラー上製本セット・ふんわりモンテシオンセット・プレミアム箔押し×トポラスFセット）とカスタムコース。他社表紙持込は不可。新刊と一括で会場に直接搬入する場合のみ。自己申告制（予約時に申請）。"
+    }
+  ],
+  "issues": [],
+  "master_candidates": [],
+  "note": "2026-12-25 新規：2/21納品分。同じ企画の前の回（12月〜1/10納品）とは別の回。"
+}

@@ -1,0 +1,40 @@
+fair_id: ryokuyou-nijisousaku12-postcard-stand-free-2027
+slug: ryokuyou-nijisousaku12-postcard-stand-free-2027
+fair_name: 「#にじそうさく12」入稿応援フェア：デジタルポストカードorポスタースタンド無料
+printer_id: ryokuyou
+category: dojinshi
+summary: 4/25開催「#にじそうさく12」に納品する新刊に、冊子と同じ枚数（最大50枚）のポストカードか、ポスタースタンドのどちらかを無料で付ける。
+benefit_summary: ポストカードかポスタースタンドが無料
+sources:
+  - https://www.ryokuyou.co.jp/doujin/campaign/bu_nijisousaku.html
+source_type: official_fair
+end_date: 2027-04-25
+end_date_text: 2027.4.25納品限定
+end_date_precision: day
+deadline_type: event
+event_name: "#にじそうさく12"
+event_date: 2027-04-25
+event_delivery_only: true
+application_required: true
+benefit_types:
+  - novelty
+free_options:
+  - デジタルポストカード
+  - ポスタースタンド
+conditions_text: |-
+  どちらか1つ（併用不可）。
+  全セットが対象。
+  ポストカードは絵柄1種・表のみフルカラー。
+  どちらも〆切は後日公開（冊子の〆切とは別）。
+  新刊と一括で会場に搬入する場合のみ。
+  本文の入稿がない場合、ポストカードは代金を請求、ポスタースタンドは納品キャンセル。
+  4/25「#にじそうさく12」に納品する新刊が対象（ほかの納品先があっても、イベントへの分納があれば可）。
+  このフェアの5つの特典は併用できる。
+  自己申告制（予約時に申請）。
+published_at: 2026-12-25
+discovered_at: 2026-12-25
+verified_at: 2026-12-25
+verification_status: verified
+history:
+  - date: 2026-12-25
+    type: published

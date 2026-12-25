@@ -3,8 +3,9 @@ slug: kurieisha-allfullcolor-fair-2026
 fair_name: オールフルカラー本セット激安フェア
 printer_id: kurieisha
 category: dojinshi
-sources:
+sources: &a1
   - https://www.kurieisha.co.jp/allfullcolor_fair/
+  - https://www.kurieisha.co.jp/
 summary: 6日前入稿で、オールフルカラー本セット（オフセット）が30%OFF、オールフルカラーオンデマンドセットが50%OFFになる。表紙のホログラムPP・クラックドアイスも無料。
 benefit_summary: オールフルカラー本が最大50%OFF
 source_type: official_fair
@@ -29,7 +30,7 @@ combinable: false
 tags:
   - limited_time
 conditions_text: |-
-  コミックマーケット109合わせのオフセットのオールフルカラー本は受付満了。
+  コミックマーケット109合わせは、オフセットもオンデマンドも受付終了。
   オールフルカラー本セット（オフセット）は30%OFF、オールフルカラーオンデマンドセットは50%OFF（割引額の上限なし）。
   表紙加工のホログラムPP・クラックドアイスが無料。
   納期は入稿から6営業日後に発送（月曜締切なら日曜納品）。
@@ -37,7 +38,7 @@ conditions_text: |-
   早割・ジャン割・スーパープリント・他のフェアやキャンペーンとは併用不可。
 published_at: 2026-11-17
 discovered_at: 2026-11-17
-verified_at: 2026-12-22
+verified_at: 2026-12-25
 verification_status: verified
 history:
   - date: 2026-11-17
@@ -58,4 +59,27 @@ history:
       納期は入稿から6営業日後に発送（月曜締切なら日曜納品）。
       発注後に申込フォームで申請（ホログラムPPはフォームで選ぶ）。
       早割・ジャン割・スーパープリント・他のフェアやキャンペーンとは併用不可。
-updated_at: 2026-12-22
+  - date: 2026-12-25
+    type: updated
+    field: sources
+    old_value:
+      - https://www.kurieisha.co.jp/allfullcolor_fair/
+    new_value: *a1
+  - date: 2026-12-25
+    type: updated
+    field: conditions_text
+    old_value: |-
+      コミックマーケット109合わせのオフセットのオールフルカラー本は受付満了。
+      オールフルカラー本セット（オフセット）は30%OFF、オールフルカラーオンデマンドセットは50%OFF（割引額の上限なし）。
+      表紙加工のホログラムPP・クラックドアイスが無料。
+      納期は入稿から6営業日後に発送（月曜締切なら日曜納品）。
+      発注後に申込フォームで申請（ホログラムPPはフォームで選ぶ）。
+      早割・ジャン割・スーパープリント・他のフェアやキャンペーンとは併用不可。
+    new_value: |-
+      コミックマーケット109合わせは、オフセットもオンデマンドも受付終了。
+      オールフルカラー本セット（オフセット）は30%OFF、オールフルカラーオンデマンドセットは50%OFF（割引額の上限なし）。
+      表紙加工のホログラムPP・クラックドアイスが無料。
+      納期は入稿から6営業日後に発送（月曜締切なら日曜納品）。
+      発注後に申込フォームで申請（ホログラムPPはフォームで選ぶ）。
+      早割・ジャン割・スーパープリント・他のフェアやキャンペーンとは併用不可。
+updated_at: 2026-12-25

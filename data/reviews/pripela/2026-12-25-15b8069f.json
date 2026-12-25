@@ -1,0 +1,15 @@
+{
+  "source_url": "https://pripela.com/",
+  "printer_id": "pripela",
+  "content_hash": "sha256:3cdd0c34c59fa96b30a24a374970a543793f4e308892f2c6e376f917102b6a3c",
+  "content_chars": 4540,
+  "extractor": "manual",
+  "extracted_at": "2026-12-25T14:52:24+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-25 トップページ・お知らせ。新しいフェアの告知は見当たらない。"
+}

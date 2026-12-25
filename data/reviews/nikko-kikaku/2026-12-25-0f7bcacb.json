@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.nikko-pc.com/site/",
+  "printer_id": "nikko-kikaku",
+  "content_hash": "sha256:71b1660328a20388e88dc5d90b116b80b8883063a3e114e7308f226d0f46cab3",
+  "content_chars": 1922,
+  "extractor": "manual",
+  "extracted_at": "2026-12-25T14:52:24+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-25 トップページ。締切イベントの入れ替え。新しいフェアの告知は見当たらない。"
+}

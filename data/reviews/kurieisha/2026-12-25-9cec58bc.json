@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.kurieisha.co.jp/super-comic-city-kansai/",
+  "printer_id": "kurieisha",
+  "content_hash": "sha256:8686fa4dd87ccd89b542bf86ce01c96458f046e582e9b6ded9701fe4ea710044",
+  "content_chars": 2350,
+  "extractor": "manual",
+  "extracted_at": "2026-12-25T14:52:24+09:00",
+  "result": "no_fair",
+  "fairs": [],
+  "issues": [
+    "not_fair"
+  ],
+  "master_candidates": [],
+  "note": "2026-12-25 SUPER COMIC CITY 関西 2027の締切表。早割は登録済みのフェアで扱う。"
+}
