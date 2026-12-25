@@ -6,9 +6,11 @@ official_url: https://www.print-on.jp/doujin/doujin_index.htm
 fair_index_url: https://www.print-on.jp/doujin/doujin_index.htm
 follow_links: false
 # 2026冬フェア（10/26〜2027/1/29）・冬の企画商品（〜2027/2/26、内容は画像のみ）（2026-11-10確認）。季節ごとに番号が変わる
+# fair_98＝春フェア（2027/1/12〜3/31、2026-12-25確認。ページのタイトルは「2026 春フェア」のまま）
 watch_urls:
   - https://www.print-on.jp/doujin/fair/fair_120.htm
   - https://www.print-on.jp/doujin/fair/fair_97.htm
+  - https://www.print-on.jp/doujin/fair/fair_98.htm
 domains: [print-on.jp]
 # リンクはトップページ固定（運営方針）
 link_policy: top_page_only
